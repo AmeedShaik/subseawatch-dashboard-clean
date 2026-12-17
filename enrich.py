@@ -182,7 +182,12 @@ def ai_classify(items, batch=15, max_items=None):
     import requests
     url, key, model, is_gh = ep
     headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json",
-               "Accept": "application/json"}
+               "Accept": "application/vnd.github+json" if is_gh else "application/json"}
+    # alternative endpoints to try when the primary one returns a non-JSON body
+    alts = [(url, model)]
+    if is_gh:
+        alts.append(("https://models.inference.ai.azure.com/chat/completions",
+                     model.split("/", 1)[-1]))
     if is_gh:
         headers["X-GitHub-Api-Version"] = "2022-11-28"
     todo = [it for it in items if not it.get("ai")]
@@ -199,6 +204,8 @@ def ai_classify(items, batch=15, max_items=None):
         res = None
         for attempt in range(3):
             try:
+                url, model = alts[min(attempt, len(alts) - 1)]
+                body["model"] = model
                 r = requests.post(url, timeout=90, headers=headers, json=body)
                 if r.status_code == 429:
                     wait = int(r.headers.get("retry-after", "20"))
@@ -213,6 +220,9 @@ def ai_classify(items, batch=15, max_items=None):
                     raise RuntimeError(f"non-JSON HTTP body (status {r.status_code}): {r.text[:300]!r}")
                 content = data["choices"][0]["message"]["content"]
                 res = _parse_json_reply(content).get("items", [])
+                if alts[0][0] != url:
+                    log.info("AI: using alternative endpoint %s (%s)", url, model)
+                    alts = [(url, model)]          # stick with the one that works
                 break
             except Exception as exc:
                 log.warning("AI batch %d attempt %d failed: %s", i // batch + 1, attempt + 1, exc)
@@ -339,3 +349,4 @@ if __name__ == "__main__":
         print("NOISE:", i["co"], i["scope"][:90])
 
 # v2.1 patch applied
+# v2.2 patch applied
