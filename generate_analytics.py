@@ -97,7 +97,7 @@ footer{color:var(--mut);font-size:11px;border-top:1px solid var(--line);margin-t
 <div class="kpis" id="kpis"></div>
 <div class="grid">
  <div class="card wide"><h3>AWARDS PER QUARTER</h3><div class="h">Count of awards by competitor · stacked</div><div id="c_q"></div><div class="legend" id="lg"></div></div>
- <div class="card"><h3>MARKET SHARE</h3><div class="h">Share of awards (count) and estimated value · Δ vs previous equal period</div><div id="c_share"></div></div>
+ <div class="card"><h3>MARKET SHARE</h3><div class="h">Share of awards (count) and estimated value · Δ vs previous equal period<span id="vnote"></span></div><div id="c_share"></div></div>
  <div class="card"><h3>SCOPE MIX</h3><div class="h">Awards by scope type and competitor</div><div id="c_scope"></div></div>
  <div class="card wide"><h3>WIN / LOSS VS FTI BY OPERATOR</h3><div class="h">Per operator: awards to FTI vs competitors in the period. FTI win-rate = FTI ÷ all tracked awards from that operator. Click headers to sort.</div><div class="scroll" id="t_wl"></div></div>
  <div class="card wide"><h3>REGIONAL HEATMAP</h3><div class="h">Awards by region × competitor</div><div id="c_heat"></div></div>
@@ -127,9 +127,9 @@ function sel(offset){const n=+$("period").value,k=$("kind").value,cf=+$("conf").
 function kpis(it,prev){const v=it.reduce((s,i)=>s+(i.value_usd_m||0),0);const fti=it.filter(i=>i.co==="FTI").length;
  const ops={};it.forEach(i=>{if(i.operator&&i.operator!=="—")ops[i.operator]=(ops[i.operator]||0)+1});
  const top=Object.entries(ops).sort((a,b)=>b[1]-a[1])[0];
- const d=prev.length?Math.round((it.length-prev.length)/prev.length*100):null;
+ const thin=prev.length<it.length*0.5;const d=(prev.length&&!thin)?Math.round((it.length-prev.length)/prev.length*100):null;
  const box=(l,v,s)=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`;
- $("kpis").innerHTML=box("Tracked awards",it.length,d==null?"no prior period":`<span class="${d>=0?"up":"dn"}">${d>=0?"▲":"▼"} ${Math.abs(d)}%</span> vs prev. period`)
+ $("kpis").innerHTML=box("Tracked awards",it.length,d==null?(prev.length?"earlier period too thin to compare":"no prior period"):`<span class="${d>=0?"up":"dn"}">${d>=0?"▲":"▼"} ${Math.abs(d)}%</span> vs prev. period`)
  +box("Est. award value",fmt$(v),`${it.filter(i=>i.value_usd_m).length} with value`)
  +box("FTI share",it.length?Math.round(fti/it.length*100)+"%":"—",`${fti} of ${it.length} awards`)
  +box("Top operator",top?esc(top[0]):"—",top?top[1]+" awards":"")
@@ -145,9 +145,9 @@ function stacked(qs,it){const W=960,H=260,P=34,bw=(W-P-10)/Math.max(qs.length,1)
 
 function share(it,prev){const tot=it.length||1,tv=it.reduce((s,i)=>s+(i.value_usd_m||0),0)||1,pt=prev.length||1;
  let s='<table><tr><th>Competitor</th><th>Share (count)</th><th class="n">Awards</th><th class="n">Est. value</th><th class="n">Value share</th><th class="n">Δ share</th></tr>';
- COS.filter(c=>active.has(c)).map(c=>{const n=it.filter(i=>i.co===c).length,v=it.filter(i=>i.co===c).reduce((a,i)=>a+(i.value_usd_m||0),0),p=prev.filter(i=>i.co===c).length;return{c,n,v,sh:n/tot*100,d:prev.length?n/tot*100-p/pt*100:null}})
+ COS.filter(c=>active.has(c)).map(c=>{const n=it.filter(i=>i.co===c).length,v=it.filter(i=>i.co===c).reduce((a,i)=>a+(i.value_usd_m||0),0),p=prev.filter(i=>i.co===c).length;return{c,n,v,sh:n/tot*100,d:(prev.length>=it.length*0.5)?n/tot*100-p/pt*100:null}})
  .sort((a,b)=>b.n-a.n).forEach(r=>{s+=`<tr><td style="color:${CO[r.c].c}">${CO[r.c].n}</td><td><svg viewBox="0 0 100 8" style="width:120px"><rect width="100" height="8" fill="#1d2a2f"/><rect width="${r.sh}" height="8" fill="${CO[r.c].c}"/></svg> ${r.sh.toFixed(0)}%</td><td class="n">${r.n}</td><td class="n">${fmt$(r.v)}</td><td class="n">${(r.v/tv*100).toFixed(0)}%</td><td class="n ${r.d==null?"muted":r.d>=0?"up":"dn"}">${r.d==null?"—":(r.d>=0?"+":"")+r.d.toFixed(1)+" pp"}</td></tr>`});
- $("c_share").innerHTML=s+"</table>";}
+ $("c_share").innerHTML=s+"</table>";const nv=it.filter(i=>i.value_usd_m).length;$("vnote").innerHTML=` · <b style="color:#f97316">value share based on ${nv} of ${it.length} awards with a disclosed value</b> · Δ hidden when the earlier period has &lt;50% as many items`;}
 
 function scopeMix(it){const types=["SURF","SPS","Umbilicals","Flexibles","EPCI","Services","Other"];const W=480,rh=24;let s=`<svg viewBox="0 0 ${W} ${types.length*rh+6}">`;
  const mx=Math.max(1,...types.map(t=>it.filter(i=>i.scope_type===t).length));
@@ -189,3 +189,5 @@ if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname)s %(message)s")
     data = json.load(open(config.AWARDS_DB_PATH, encoding="utf-8"))
     print(render(enrich.enrich(data, use_ai=False)))
+
+# v2.1 patch applied

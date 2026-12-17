@@ -55,12 +55,20 @@ SUBSEA_WORDS = ["subsea", "umbilical", "riser", "flowline", "surf", "tree", "man
                 "flexible", "spool", "jumper", "compression", "boosting"]
 SCOPE_MAP = [
     ("Umbilicals", ["umbilical"]),
-    ("Flexibles", ["flexible pipe", "flexibles", "flexible riser"]),
-    ("SPS", ["tree", "trees", "manifold", "subsea production system", " sps", "wellhead",
-             "control system", "boosting", "compression"]),
-    ("SURF", ["surf", "pipelay", "installation", "lay vessel", "riser", "flowline", "pipeline", "spool", "jumper", "pipelay", "tieback", "tie-back"]),
-    ("EPCI", ["epci", "iepci", "integrated", "fpso", "epc "]),
-    ("Services", ["service", "intervention", "inspection", "maintenance", "decommission", "ihi", "imr"]),
+    ("Flexibles", ["flexible pipe", "flexibles", "flexible riser", "flexible flowline"]),
+    ("SPS", ["tree", "trees", "xmt", "manifold", "subsea production system", "production system",
+             " sps", "wellhead", "control system", "controls", "boosting", "compression",
+             "subsea system", "subsea systems", "subsea equipment", "subsea hardware",
+             "onesubsea", "connector", "subsea processing", "multiphase pump"]),
+    ("SURF", ["surf", "riser", "flowline", "pipeline", "pipelay", "pipe-lay", "spool", "jumper",
+              "tieback", "tie-back", "installation", "transport and installation", "t&i",
+              "lay vessel", "heavy lift", "subsea structures", "seven ", "castorone", "fds2",
+              "subsea construction", "offshore construction"]),
+    ("EPCI", ["epci", "iepci", "integrated", "fpso", "epc ", "engineering, procurement",
+              "topsides", "platform", "fixed facilities", "jacket", "lng", "floating",
+              "development", "greenfield", "brownfield", "hull"]),
+    ("Services", ["service", "services", "intervention", "inspection", "maintenance", "decommission",
+                  "imr", "life of field", "well ", "drilling", "survey", "vessel charter", "o&m"]),
 ]
 BAND_MID = {"<$50M": 25, "$50–100M": 75, "$100–250M": 175, "$250–500M": 375,
             "$500M–1B": 750, "$1B+": 1250}
@@ -125,16 +133,17 @@ def rule_classify(it):
     return "corporate", 0.5
 
 
-# ---------------------------------------------------------------- AI step
+# ---------------------------------------------------------------- AI step (v2.1: robust)
 AI_PROMPT = (
     "You classify subsea oil & gas news for a competitor-intelligence dashboard. "
     "Competitors: SLB (OneSubsea), BH (Baker Hughes), S7 (Subsea7), SAI (Saipem), FTI (TechnipFMC). "
     "For each item return JSON with keys: id, kind (award|merger|financial|corporate|noise), "
     "operator (client oil company or '—'), region (short), scope_type "
-    "(SURF|SPS|Umbilicals|Flexibles|EPCI|Services|Other), value_usd_m (number or null, only if stated), "
-    "confidence (0-1). 'award' = a commercial contract/order/LOI won by the competitor. "
-    "Prizes, people news, events, training and opinion are 'noise'. "
-    'Reply ONLY as {"items":[...]}.'
+    "(SURF|SPS|Umbilicals|Flexibles|EPCI|Services|Other), value_usd_m (number or null, only if stated "
+    "and only the contractor's share), confidence (0-1). 'award' = a commercial contract/order/LOI won "
+    "by the competitor. Prizes, people news, events, training and opinion are 'noise'. "
+    "Always pick the closest scope_type; use Other only if nothing fits. "
+    'Reply ONLY with raw JSON {"items":[...]} — no markdown, no code fences.'
 )
 
 
@@ -143,40 +152,77 @@ def _ai_endpoint():
         return None
     if os.getenv("OPENAI_API_KEY"):
         return ("https://api.openai.com/v1/chat/completions",
-                os.getenv("OPENAI_API_KEY"), os.getenv("AI_MODEL", "gpt-4o-mini"))
+                os.getenv("OPENAI_API_KEY"), os.getenv("AI_MODEL", "gpt-4o-mini"), False)
     if os.getenv("GITHUB_TOKEN"):
         return ("https://models.github.ai/inference/chat/completions",
-                os.getenv("GITHUB_TOKEN"), os.getenv("AI_MODEL", "openai/gpt-4o-mini"))
+                os.getenv("GITHUB_TOKEN"), os.getenv("AI_MODEL", "openai/gpt-4o-mini"), True)
     return None
 
 
-def ai_classify(items, batch=20, max_items=None):
+def _parse_json_reply(text):
+    """Accept raw JSON, ```json fenced JSON, or JSON embedded in prose."""
+    t = (text or "").strip()
+    if t.startswith("```"):
+        t = re.sub(r"^```[a-zA-Z]*\s*|\s*```$", "", t).strip()
+    try:
+        return json.loads(t)
+    except Exception:
+        m = re.search(r"\{.*\}", t, re.S)
+        if m:
+            return json.loads(m.group(0))
+        raise ValueError(f"no JSON in reply: {t[:200]!r}")
+
+
+def ai_classify(items, batch=15, max_items=None):
     ep = _ai_endpoint()
     if not ep:
         log.info("AI classification off (set AI_CLASSIFY=1 + GITHUB_TOKEN or OPENAI_API_KEY)")
         return 0
+    import time
     import requests
-    url, key, model = ep
+    url, key, model, is_gh = ep
+    headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+               "Accept": "application/json"}
+    if is_gh:
+        headers["X-GitHub-Api-Version"] = "2022-11-28"
     todo = [it for it in items if not it.get("ai")]
-    max_items = max_items or int(os.getenv("AI_MAX_ITEMS", "200"))
-    todo = todo[:max_items]
-    done = 0
+    todo = todo[:(max_items or int(os.getenv("AI_MAX_ITEMS", "200")))]
+    log.info("AI: %d items to classify with %s", len(todo), model)
+    done, fails = 0, 0
     for i in range(0, len(todo), batch):
         chunk = todo[i:i + batch]
         payload = [{"id": j, "co": it.get("co"), "date": it.get("date"),
                     "headline": it.get("scope") or it.get("project")} for j, it in enumerate(chunk)]
-        try:
-            r = requests.post(url, timeout=60, headers={
-                "Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-                json={"model": model, "temperature": 0,
-                      "response_format": {"type": "json_object"},
-                      "messages": [{"role": "system", "content": AI_PROMPT},
-                                   {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}]})
-            r.raise_for_status()
-            res = json.loads(r.json()["choices"][0]["message"]["content"]).get("items", [])
-        except Exception as exc:
-            log.warning("AI batch failed (%s) — keeping rule results", exc)
-            break
+        body = {"model": model, "temperature": 0,
+                "messages": [{"role": "system", "content": AI_PROMPT},
+                             {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}]}
+        res = None
+        for attempt in range(3):
+            try:
+                r = requests.post(url, timeout=90, headers=headers, json=body)
+                if r.status_code == 429:
+                    wait = int(r.headers.get("retry-after", "20"))
+                    log.warning("AI rate-limited, waiting %ss", wait)
+                    time.sleep(min(wait, 60))
+                    continue
+                if r.status_code >= 400:
+                    raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
+                try:
+                    data = r.json()
+                except Exception:
+                    raise RuntimeError(f"non-JSON HTTP body (status {r.status_code}): {r.text[:300]!r}")
+                content = data["choices"][0]["message"]["content"]
+                res = _parse_json_reply(content).get("items", [])
+                break
+            except Exception as exc:
+                log.warning("AI batch %d attempt %d failed: %s", i // batch + 1, attempt + 1, exc)
+                time.sleep(3)
+        if res is None:
+            fails += 1
+            if fails >= 2:
+                log.warning("AI: 2 batches failed - stopping, keeping rule results for the rest")
+                break
+            continue
         for row in res:
             try:
                 it = chunk[int(row["id"])]
@@ -186,16 +232,18 @@ def ai_classify(items, batch=20, max_items=None):
                 it["kind"] = row["kind"]
             if row.get("operator") and row["operator"] != "—" and it.get("operator") in ("", "—", None):
                 it["operator"] = row["operator"]
-            if row.get("scope_type"):
+            if row.get("scope_type") in ("SURF", "SPS", "Umbilicals", "Flexibles", "EPCI", "Services", "Other"):
                 it["scope_type"] = row["scope_type"]
-            if isinstance(row.get("value_usd_m"), (int, float)) and row["value_usd_m"] > 0:
+            if isinstance(row.get("value_usd_m"), (int, float)) and 0 < row["value_usd_m"] <= 5000:
                 it["value_usd_m"] = float(row["value_usd_m"])
+                it["value_stated"] = True
             try:
                 it["confidence"] = round(max(it.get("confidence", 0), float(row.get("confidence", 0))), 2)
             except Exception:
                 pass
             it["ai"] = True
             done += 1
+        time.sleep(1)
     log.info("AI classified %d items", done)
     return done
 
@@ -289,3 +337,5 @@ if __name__ == "__main__":
     print(collections.Counter(i["kind"] for i in out))
     for i in [x for x in out if x["kind"] == "noise"][:10]:
         print("NOISE:", i["co"], i["scope"][:90])
+
+# v2.1 patch applied
