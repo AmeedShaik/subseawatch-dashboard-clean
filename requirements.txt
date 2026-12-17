@@ -1,0 +1,16 @@
+# --- Core (always required) ---
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+
+# --- Recommended upgrade: adaptive + stealth fetching ---
+# Base install = adaptive parser (selectors that survive site redesigns).
+scrapling>=0.4
+# For the stealth/browser fetchers (Cloudflare Turnstile bypass, JS rendering)
+# also run the ONE-TIME browser download after installing:
+#     pip install "scrapling[fetchers]"
+#     scrapling install
+
+# --- Optional: production crawl engine (AutoThrottle, retries, monitoring) ---
+# Only needed if you use scrapy_spider.py instead of scrapers_pro.py
+scrapy>=2.17

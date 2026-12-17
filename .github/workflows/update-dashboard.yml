@@ -1,0 +1,74 @@
+name: Update SUBSEAWATCH dashboard
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["data/awards.json", "docs/**"]
+  schedule:
+    - cron: "0 */6 * * *"     # every 6 hours (UTC)
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: subseawatch-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements-ci.txt
+
+      - name: Self-test (offline)
+        run: python test_pipeline.py
+        continue-on-error: true
+
+      - name: Run pipeline (RSS) - fall back to re-render if scraping fails
+        run: python run_pipeline.py --source rss || python run_pipeline.py --no-scrape
+
+      - name: Verify dashboard was rendered
+        run: |
+          test -s output/dashboard.html
+          ! grep -q "__LIVE_AWARDS_JSON__" output/dashboard.html
+
+      - name: Prepare site
+        run: |
+          cp output/dashboard.html docs/index.html
+          cp output/favicon.ico docs/favicon.ico || true
+          touch docs/.nojekyll
+
+      - name: Save updated store + docs
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/awards.json docs/
+          git diff --cached --quiet || git commit -m "chore: refresh competitor intel $(date -u +'%Y-%m-%d %H:%M')"
+          git push || echo "Push skipped"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
