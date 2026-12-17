@@ -23,6 +23,8 @@ import config
 import classify
 import store
 import generate_dashboard
+import generate_analytics
+import enrich
 
 # Prefer the upgraded fetcher (Scrapling stealth + adaptive) when available;
 # it transparently falls back to the plain-requests scraper per source.
@@ -72,7 +74,13 @@ def run(scrape=True):
         log.info("--no-scrape: skipping fetch, re-rendering from store")
 
     merged = store.store(classified)
-    out = generate_dashboard.render(merged)
+
+    # Phase A: AI/rule classification + story clustering (upgrades whole store)
+    merged = enrich.enrich(merged, use_ai=os.getenv("AI_CLASSIFY", "0") == "1")
+    store.save_db(merged)
+
+    out = generate_dashboard.render(enrich.visible(merged))   # noise hidden from feed
+    generate_analytics.render(merged)                          # Phase B: analytics.html
     log.info("Pipeline complete -> %s", out)
     return out
 

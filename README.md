@@ -29,3 +29,15 @@ is already pre-rendered (275 items); refresh it with `publish_local.bat`.
 `python run_pipeline.py [--source rss|primary] [--no-scrape] [--serve 8000]`
 
 Fields are keyword-extracted first-pass values; verify against the source link.
+
+## v2 — AI classification + analytics
+- `enrich.py` runs after every scrape on the whole store:
+  `kind` (award/merger/financial/corporate/noise), `confidence`, `review`, `scope_type`,
+  `value_usd_m`, merged `sources` / `n_sources`. Noise (prizes, students, events) is hidden from the feed.
+- AI step: in GitHub Actions it uses **GitHub Models (free, `GITHUB_TOKEN`)**. Optional:
+  add repo secret `OPENAI_API_KEY` to use OpenAI instead. Locally: `set AI_CLASSIFY=1` + a token.
+  If AI is unavailable the rule engine result is kept.
+- `analytics.html` (button **ANALYTICS →** on the dashboard): awards per quarter, market share
+  with Δ vs previous period, scope mix, win/loss vs FTI by operator, regional heatmap, review queue.
+- Real tender win/loss: copy `data/fti_bids_TEMPLATE.csv` to `data/fti_bids.csv` and fill it.
+  Keep it in a **private** repo — bid outcomes are confidential.
