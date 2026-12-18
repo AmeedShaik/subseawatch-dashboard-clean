@@ -134,6 +134,7 @@
   .map-unmapped{font-size:10.5px; color:var(--text-faint); margin-top:12px; line-height:1.6;}
   .map-unmapped b{color:var(--text-dim);}
 </style>
+<script>window.SW_NEWS={"watch": [{"title": "SAIPEM7 MERGER", "severity": "high", "as_of": "2026-11-19", "text": "Saipem + Subsea7 have 13 of 16 antitrust approvals; completion targeted early 2027. Brazil (CADE) approved on 4 Nov 2026 on condition Seven Borealis is divested. EU review suspended pending information; Australia determination period ends 22 Dec; all conditions must be met or waived by 31 Dec 2026. Treat S7 and SAI rows as pre-merger baseline.", "source": "https://www.oedigital.com/news/544461-saipem-subsea7-target-early-2027-merger-completion"}], "facts": {"fti": {"as_of": "2026-10-29", "period": "Q3 2026", "source": "https://www.technipfmc.com/en/investors/financial-news-releases/press-release/technipfmc-announces-third-quarter-2026-results/", "tiles": [["Total backlog, Q3 2026", "$16.1B"], ["Q3 inbound (Subsea $2.1B)", "$2.3B"], ["2026 Subsea revenue guide (raised)", "$9.6–9.8B"]], "note": "Company expects at least $14.5B of Subsea inbound over the next five quarters (through Q4 2027). Q3 2026 adjusted EBITDA margin 21.7%. Backlog shown is total company, from the Q3 2026 release."}, "saipem7": {"as_of": "2026-11-19", "status": "13/16 approvals", "close": "Early 2027", "source": "https://www.oedigital.com/news/544461-saipem-subsea7-target-early-2027-merger-completion", "rows": [["Antitrust approvals", "13 of 16 secured"], ["Expected completion", "Early 2027"], ["Brazil (CADE), 4 Nov 2026", "Approved, on condition Seven Borealis is divested"], ["EU review", "Suspended pending further information"], ["Long-stop", "Conditions to be met or waived by 31 Dec 2026"], ["Deal value / headcount / backlog / CEO", "From earlier template - verify before use"]]}}, "run": "2026-12-18T04:53:31Z"};</script>
 </head>
 <body>
 <!--sw-nav--><style>.sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px var(--sw-mono);position:relative;z-index:1000}.sw-nav-brand{font:700 15px var(--sw-sans);color:#d7e3e6;margin-right:12px;letter-spacing:.5px}.sw-nav-brand b{color:#2dd4bf}.sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}.sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}.sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}.sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}</style><nav class="sw-nav" aria-label="SUBSEAWATCH sections"><span class="sw-nav-brand">SUBSEA<b>WATCH</b></span><a href="index.html" class="sw-nav-a sw-on" aria-current="page">NEWS FEED</a><a href="analytics.html" class="sw-nav-a">ANALYTICS</a><a href="technology.html" class="sw-nav-a">TECHNOLOGY</a><a href="bid-matrix.html" class="sw-nav-a">BID MATRIX</a></nav>
@@ -147,19 +148,12 @@
     <div><span class="pulse-dot"></span>LIVE FEED</div>
     <div class="clock" id="liveClock">--:--:--</div>
     <div id="liveDate">—</div>
+      <div id="swFresh" class="sw-fresh"></div>
   </div>
 </div>
 <div class="wrap">
-  <div class="alert merger-alert">
-    <b>WATCH ITEM —</b> Subsea7 / Saipem integration (announced 2025, ~$4.6B deal value) is on track to close H2 2026, forming "Saipem 7" — combined backlog reported near $45.2B and ~45,000 employees. Brazil antitrust clearance remains outstanding. This will collapse two of TFMC's four primary competitors into one entity — treat S7 and SAI rows below as pre-merger baseline.
-  </div>
-  <div class="kpi-row">
-    <div class="kpi"><div class="kpi-label">Tracked Awards (TTM)</div><div class="kpi-val">24</div><div class="kpi-sub">Across FTI · SLB · BH · S7 · SAI</div></div>
-    <div class="kpi"><div class="kpi-label">FTI Subsea Backlog</div><div class="kpi-val">$15.8B</div><div class="kpi-sub up">▲ Q1 2026, book-to-bill 0.9x</div></div>
-    <div class="kpi"><div class="kpi-label">Largest Single Award</div><div class="kpi-val">$1.0B+</div><div class="kpi-sub">Saipem · Greater PAJ, Angola</div></div>
-    <div class="kpi"><div class="kpi-label">Most Active Region</div><div class="kpi-val">Gulf of America</div><div class="kpi-sub">SLB, FTI, S7 all active</div></div>
-    <div class="kpi"><div class="kpi-label">Pending Mega-Deal</div><div class="kpi-val">S7 + SAI</div><div class="kpi-sub down">Closing H2 2026</div></div>
-  </div>
+  <div id="swWatch"></div>
+  <div class="kpi-row" id="swKpis"></div>
   <div class="tabs">
     <button class="tab-btn active" data-tab="feed">News Feed</button>
     <button class="tab-btn" data-tab="awards">Award Tracker</button>
@@ -182,7 +176,7 @@
     <div class="card">
       <div class="card-head">
         <div class="card-title">Award &amp; Corporate News — Reverse Chronological</div>
-        <div class="card-meta">280 items · live web search, Dec 2026</div>
+        <div class="card-meta">260 items · live web search, Dec 2026</div>
       </div>
       <div id="feedList"></div>
     </div>
@@ -224,27 +218,12 @@
           <div class="card-title">FTI Subsea — Quarterly Trajectory</div>
           <div class="card-meta">Self-reported, USD billions</div>
         </div>
-        <div class="grid grid-3" style="gap:10px;">
-          <div class="stat-tile"><div class="stat-tile-label">Backlog, Q1 2026</div><div class="stat-tile-val" style="color:var(--ftI-color)">$15.8B</div></div>
-          <div class="stat-tile"><div class="stat-tile-label">Q1 Inbound</div><div class="stat-tile-val" style="color:var(--ftI-color)">$1.90B</div></div>
-          <div class="stat-tile"><div class="stat-tile-label">2026 Subsea Rev. Guide</div><div class="stat-tile-val" style="color:var(--ftI-color)">$9.2–9.6B</div></div>
-        </div>
-        <div style="margin-top:14px; font-size:11px; color:var(--text-dim); line-height:1.6;">
-          TechnipFMC reports 5 of the 6 sanctioned 20K HPHT projects awarded to it to date, with iEPCI the largest single contributor to 2025–26 Subsea inbound. A separate widely cited figure of a "$29B" Subsea order backlog appears in market commentary alongside the $15.8B figure from TFMC's own Q1 2026 release — reconcile against the original 10-Q before external use.
-        </div>
+        <div id="swFti"></div>
       </div>
     </div>
     <div class="grid grid-2" style="margin-top:16px;">
       <div class="card">
-        <div class="card-head"><div class="card-title">Saipem 7 Integration — Key Facts</div></div>
-        <table>
-          <tr><td style="width:40%">Deal value</td><td class="num" style="text-align:left; color:var(--text)">~$4.6B (announced 2025)</td></tr>
-          <tr><td>Expected close</td><td style="color:var(--text)">H2 2026</td></tr>
-          <tr><td>Combined headcount</td><td style="color:var(--text)">~45,000</td></tr>
-          <tr><td>Combined backlog (reported)</td><td style="color:var(--text)">~$45.2B</td></tr>
-          <tr><td>New CEO (combined co.)</td><td style="color:var(--text)">Alessandro Pulitti (Saipem CEO)</td></tr>
-          <tr><td>Open risk</td><td style="color:var(--amber)">Brazil antitrust review pending</td></tr>
-        </table>
+        <div class="card-head"><div class="card-title">Saipem7 Integration — Key Facts</div></div><div id="swS7"></div>
       </div>
       <div class="card">
         <div class="card-head"><div class="card-title">Strategic Alliance Watch</div></div>
@@ -491,7 +470,6 @@
 // DATA
 const SEED_AWARDS = [
   {date:"2026-01-06", co:"FTI", operator:"bp", project:"Tiber (20K Paleogene)", region:"Gulf of America", scope:"iEPCI, 2nd major 20K HPHT program for bp after Kaskida", value:"Undisclosed", band:"n/a", tag:"award", url:"https://worldoil.com/news/2026/1/6/technipfmc-wins-subsea-work-for-bp-s-tiber-development-in-u-s-gulf/"},
-  {date:"2026-05-01", co:"SAI", operator:"—", project:"Subsea7 / Saipem integration update", region:"Global", scope:"Deal valued ~$4.6B; combined entity 'Saipem 7'; CEO Pulitti; closing H2 2026", value:"$4.6B", band:"deal", tag:"merger", url:"https://www.enr.com/articles/62965-subsea-7-wins-bay-du-nord-feed-award-as-big-saipem-merger-looms"},
 ];
 const LIVE_AWARDS = (typeof [
   {
@@ -505,66 +483,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02dnd1NFZnOEdmbzdIUGU4OXFjcjRpbzhNaFJlTHY0a0NBMkYxdktNYXNEUlZyUEQ5dWJ0OEZUdmdsamd4bmtaM3JZcXJFNVZDZTNZUDZoRmhCSjl4d0FhLWtKc0dycVdlSlR1V1JQeWNqUFZfY2dzYlpWQQ?oc=5"
-  },
-  {
-    "date": "2026-12-16",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "ExxonMobil awards Longtail umbilical contract to SLB OneSubsea",
-    "region": "Global",
-    "scope": "ExxonMobil awards Longtail umbilical contract to SLB OneSubsea - Offshore Technology",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnRVRGN4WXVuOUp6U25iS19jNTk5TXgwZUR3QXl3RVpYa0MyQnpNTFZpeU5PcUdYMW9JN0h0NmZza1hIbDhTNnNWTGJEUHhKd1ZqYjJUQVNCWEtQU2xrUk9hTkJSaVE1ajJOQ1NKQmNIelZEbUJYUkdpUDY2VDhyUDZ0RWdIRWFnem9VckxDbTVRRldIYTZtbHJR?oc=5"
-  },
-  {
-    "date": "2026-12-15",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail",
-    "region": "Guyana / Suriname",
-    "scope": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail - Oil & Gas Middle East",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81V3JSSVptRTVNdnRXVjlObllYSGVtR3pYc1A4M1ExaXlRNHFwbnVQS285OWloa3QyS1A5RHJyalE0Rk5iTVZ6M045bzJoWnB1NTBrc3c2dy1tbXlwYk52UEtWbzU5bHRzbDRoQ3piMENKR3ZxUnB3?oc=5"
-  },
-  {
-    "date": "2026-12-15",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "SLB OneSubsea wins contract for ExxonMobil’s latest Guyana project",
-    "region": "Guyana / Suriname",
-    "scope": "SLB OneSubsea wins contract for ExxonMobil’s latest Guyana project - Upstream Online",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVmtJMm11VVA5VWlNcXVIQ3F3WG9IU1JYM1BuR19OOU9LUnY5RHRFOVdCQVRBeHRpeHBxRXJzVkhjMk03YjdHZWlBR09qOTNhdUlRaWdtSEVIY3JnMU1ZUXB5a3NHYjZiMXBEWV8waklsMWQ5bHlVam9xbkxWLWtjaWkzdG9MaUpHRTZfV05ITnUtTnBoXzZaUUZoN0NxVG5vSVJwVjNVM1J2blRpT3llX0F3N2V3NEM4dE9sdVFrb3N2dXhZVUE?oc=5"
-  },
-  {
-    "date": "2026-12-15",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development",
-    "region": "Global",
-    "scope": "SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development - World Oil",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSnN3V2xRX0Q3VEtFU3dMdXk5bmE2LXU2OG5XMXpxYm1IN1ZXSXhWbVVjS1pjWFowOHlnRXQtRE56SFRLb2xCZHRUVUhkVjZhaXRkeS1DUUI2RlE3VjR0UlZrc01IMERCT0dPRzl4SlA5eUNVN3E3b3lIYmZnczN4QWRSQTJOYWdHMmRTbHNWS3JMamJNRkZRamhlaFllQU5CWThydXhRaVNid1lVVFZHdUpJRUE2aTBSb3YyWV85OGs?oc=5"
-  },
-  {
-    "date": "2026-12-15",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "Six in a Row for OneSubsea in ExxonMobil's Guyana Offshore Developments",
-    "region": "Guyana / Suriname",
-    "scope": "Six in a Row for OneSubsea in ExxonMobil's Guyana Offshore Developments - Offshore Engineer Magazine",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcVdFN3cyM19PMHl2bkJNTzNGcDJ2UHBidlBiaFlHeWZacVRlTGk2VnVzSF8tZmVnaEF3aVFRT09JTklzWE5yRmotVXBudHlJN0pQZVZvUmVoU2ZTZDZKNzdLZDZTZ0FYcjVsY3ZMSVlLSk5pZVczNU1lQTBBZllQdVowMDM0VWFjV01Zb0Q2XzBHWDY2M05GZUpwNnRtUzV5TVYtNTlyMlRQaWt4V0E?oc=5"
   },
   {
     "date": "2026-12-11",
@@ -627,18 +545,6 @@ const LIVE_AWARDS = (typeof [
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFMwTi1ETzJTYzNEVkJuNW02RW8zOWVuWkFET056NVd5SC13LVdpeU00bEd2Ukl6NGY4ODkxcFBwRTVod3FJcl9vcDNJaWJxWEZvaEJvMGFGS2xDYkdIcVhFS0o1Qm56NzBvam9IejdiMW5SdEpXS2hrVHZEVW9ZWFcxZVBCeWx3aE5mVkZQa01Pd1dwLXIyTg?oc=5"
   },
   {
-    "date": "2026-11-25",
-    "co": "SAI",
-    "operator": "Aramco",
-    "project": "Saipem secures $650m Saudi offshore EPCI work from Aramco",
-    "region": "Middle East",
-    "scope": "Saipem secures $650m Saudi offshore EPCI work from Aramco - Yahoo Finance",
-    "value": "$500M–1B",
-    "band": "value",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLXMtcHE2RWZyM205Rm9lLWFCTE9ZdEtBODlQcWZ3V1ItYXAzbkEzMHpxRFp1QzNoSFczTVVTbU9uSERtWWtZTVItRjRTbzcwTXZGUkl5TUhPZzNMM25raDlpQ1NhcnJZTVVBU3kwNVlySmlYb1p4ZVpqbDBhZUFBdE1rUzlzdWM?oc=5"
-  },
-  {
     "date": "2026-11-24",
     "co": "S7",
     "operator": "—",
@@ -689,18 +595,6 @@ const LIVE_AWARDS = (typeof [
   {
     "date": "2026-11-20",
     "co": "FTI",
-    "operator": "ExxonMobil",
-    "project": "ExxonMobil hands TechnipFMC fresh Guyana subsea work",
-    "region": "Guyana / Suriname",
-    "scope": "ExxonMobil hands TechnipFMC fresh Guyana subsea work - Splash247",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOENZcUlCNUpNLUxnWXdnQ2llUjVvVVU5OUZ1cllWNm9ESUt4ZmYtMkc0d1F2WHNldDNXSUR5OEdidU83Mm5hQ1ZsenRYY3F2YlNfZTZRUlpMLUNTQngxdzNvU0g4aXZLNTlPM0thTEdiMDdlcFNiN0Z0N0xTdTAtXw?oc=5"
-  },
-  {
-    "date": "2026-11-20",
-    "co": "FTI",
     "operator": "—",
     "project": "TechnipFMC (FTI) Stock May Be 43% Undervalued Following Guyana Contract Win",
     "region": "Guyana / Suriname",
@@ -709,18 +603,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb1doTnVLdkdLVjdCOHFkZlh4ejl0SDNmb3hOTGFTb2RrMzVDQ3UzX0x0OGNnZi1FanR3ZnpwdlhGRnNBMEZycVlrc0w1QnQ3bjlsck03WHdfeEVwZ2RSYWZmMXhLWW51OWRuSUhEbnFkTlhpRDlGMHdjRUVHam45Yl9BUy1xMWFQbXNlRkhLZE9Rc2ZGaWJz?oc=5"
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5"
   },
   {
     "date": "2026-11-19",
@@ -757,6 +639,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1J0Zk9TRnNhdDEzTDdhbVVXbGVNR0J4RWZ2d0RCWWlFSmFJVWc3TVFnek10b3k5ZFFTSjduZkF0UWM3VTBpbUZKTW5NMV8zeTg4NVRYLVpXZ0hXYnM2VTN4X2p1N0RybUNSQ01VRkdmLUtXSnU0b0J3RlkzOElZWHBqcUtEeHJUcXJxZkY0dw?oc=5"
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5"
   },
   {
     "date": "2026-11-19",
@@ -1047,18 +941,6 @@ const LIVE_AWARDS = (typeof [
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcUZuaTQya3NfZTJiaDh2NjdsT29UY3J1eTVubGtEdHNPOGxINVhQTVJEUUp6T254VkdfT2xHT2lqaUV1bUZNUGZtR3VoMUpEWDVTTDdMLUVPLVItcS1kRUlYTkx2bTN4MlZmZ2xVMWVBbU54dEJUMHpIc3JnOXFuaVFOblphclp4OGs4a2JSd0thcGZNaDFQSTB1dmJabTQ4RkRLTU9zM2VwSGU1TmR0Z0xQUV9iRnRhcUx1MkFMaVYzODNvZjFDS3BuNk82a1BnSVFWczdST0o0WkR3UXJ3MFpEMENDZjBIQVUydzBoUG56NDZjUUhr?oc=5"
   },
   {
-    "date": "2026-10-20",
-    "co": "FTI",
-    "operator": "bp",
-    "project": "bp, TechnipFMC sign MoU on 20K subsea trees for Paleogene",
-    "region": "Global",
-    "scope": "bp, TechnipFMC sign MoU on 20K subsea trees for Paleogene - World Oil",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWpCYzNtWDFxLXlNZkZ5Q1dmWG5BcHI3NC15YV9BUDFESUh3NnY1Qzl2SmJzVFcyYlVDN2VQWGFqZWpyOUlKdGNTT1o4RXVna3pwQ1RqaDM4ZkRjNHFjTFJYeHZrWUJwNHM5YkN4d3d0ZWZjNDVGWTRzVGF1QjAxVEtkYThfSmdaR015N2o2WlJZQTYxOEgySHp3?oc=5"
-  },
-  {
     "date": "2026-10-16",
     "co": "S7",
     "operator": "—",
@@ -1303,7 +1185,7 @@ const LIVE_AWARDS = (typeof [
     "co": "BH",
     "operator": "bp",
     "project": "Baker Hughes Awarded Offshore Production Enhancement and Stimulation Services Contract by bp",
-    "region": "Global",
+    "region": "North Sea",
     "scope": "Baker Hughes Awarded Offshore Production Enhancement and Stimulation Services Contract by bp - finance.yahoo.com",
     "value": "Undisclosed",
     "band": "n/a",
@@ -1333,18 +1215,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "merger",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhQmtiTHVDOTIyZGozNG53SDBRVEJXTkFaUTJya21lVW5paHFFWm9VamgwLVZkS2JqSGFBVUw4eWR6c20wU25idTN3MnlCR3dhNkQ3ZkMzSWNzX2dMQmtOX2hfOU5OcnF0WmROeTdGYkZYOUdXOXNj?oc=5"
-  },
-  {
-    "date": "2026-09-04",
-    "co": "BH",
-    "operator": "bp",
-    "project": "BP tasks Baker Hughes with production enhancement across UK North Sea assets",
-    "region": "North Sea",
-    "scope": "BP tasks Baker Hughes with production enhancement across UK North Sea assets - Offshore Energy",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjdkRXBxQ3lVRmhac0hQeS1PTHZ4clRucWV2U2RwVjRoeTFGWTFBc0o2Y2xDSktIUW1zalA3ODRNNlRiQ1N0eG5FMG9tRWlYUEFlZVoxdnhZMTRUOEQ2a2lzc3ZvaGRFQ1hzZ1J1dVVCdk5SU2VPOHBOVzdGTFlFRmpXa0ZVOXFSZmp6ZVVkZURPbXVoYVBad2l1SDd1VmFEa2RBLVhiSXZCNm5ZT2hNMmF4RXYySUNqc3lF?oc=5"
   },
   {
     "date": "2026-09-02",
@@ -1781,18 +1651,6 @@ const LIVE_AWARDS = (typeof [
   {
     "date": "2026-07-14",
     "co": "SLB",
-    "operator": "Equinor",
-    "project": "SLB OneSubsea Wins Equinor Subsea Production System Contracts For NCS Tie-Backs",
-    "region": "Global",
-    "scope": "SLB OneSubsea Wins Equinor Subsea Production System Contracts For NCS Tie-Backs - Ocean News & Technology",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXZCQVIzbUFFaGl5UlFYRzVCYVFTSWg4Z0ZxNWJwaWJUNjRjQ0tpbnpyUlFxTnVhNlNld0pNRXpaaHc4cU1JZjZRd1dGbHJKWHJRTlJEU0tRZ0l4RFhSNy1mdmJHWG1nS2Q3eTFQbm43bS1SU0JpM05tRVVid2Vvb0Rvcm13enNLMng2U0NCWk9CLXRIanp0eE9fLTkycXlhMTNRd1d5aTJnaWszd29pbXhBRi05c052NlRmblBkd1lpSm8?oc=5"
-  },
-  {
-    "date": "2026-07-14",
-    "co": "SLB",
     "operator": "—",
     "project": "SLB OneSubsea secures Baleine expansion contract, Kutei North umbilical award",
     "region": "Global",
@@ -1897,18 +1755,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMHJrb2xWMDl1bnpRMzlqSkJkQzlpekhFWGd0Y0xReWJyQ3ZKZjNDdlN6enU5NGtmQ0thb0w2eDFXV3U0MEZBSlhpV3B6VTh3WmF4a2JwS204bU1pQTl2Y290QkRxdUYyb29kSEFWbkNvb3c1RjhQZEt0a3Etc1ByT0wydm14OEZzUmJBMjhMZw?oc=5"
-  },
-  {
-    "date": "2026-07-09",
-    "co": "SLB",
-    "operator": "ENI",
-    "project": "Eni awards SLB OneSubsea major umbilical contract for Kutei North Hub",
-    "region": "Global",
-    "scope": "Eni awards SLB OneSubsea major umbilical contract for Kutei North Hub - World Oil",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVm9lekVOYWt0cUlWbi1fR25zMlpxTUwxNC1LVUtsMW9LUGNUX2piZXN0Q1M0VlFzaGZHcTQ5a1NxOGNla1ZMd0NqSkdfLWxyMGtJZkJzTFpuWDdOdTlha1lBZ1pEVlpxc0IzUjN2NDRYQlZPa1huTjVITS0yaEQ3Q0dEZWdCa2YySHpjcXJTbzR1anJiaVpOeUlGWWQxRzhjOUg1M1dwelU?oc=5"
   },
   {
     "date": "2026-07-09",
@@ -2022,13 +1868,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2026-06-25",
     "co": "BH",
     "operator": "—",
-    "project": "Baker Hughes wins Greater PAJ subsea systems contract",
-    "region": "Middle East",
-    "scope": "Baker Hughes wins Greater PAJ subsea systems contract - Oil & Gas Middle East",
+    "project": "Baker Hughes wins contract from Azule Energy for Greater PAJ project",
+    "region": "Global",
+    "scope": "Baker Hughes wins contract from Azule Energy for Greater PAJ project - Offshore Technology",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GWF9ycGlsNkNYOXhXbjk3NGd0WmlDU09aa3REZnhLcF80YmF1bGx1Ym42VlM0NC1nT0FPSTRsRHRKVVZyRmdSN3l1LU9Ta09IVTV1eUxLXzlIeHVzbmNxLXZVS0szWVhGeUdmc19QV1RzUkhXTjVqMGQ3Yw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOald3QlZUUFRWQlBQc3pJQXk2N1I3bEYxTXFyd0VpUjZ6NVF0bnJKQldnQkVtOVM3RkFmMmRwWkJCbjh3M1k3UXM0WXBqaDRUM1MwbEFyUFNaMWxDRWNIeE1wdENicENLQnBya2xnSlVES2tvTE15THZvUlljdmxzVlNBZlg4dzdrR0xVLTVYdnNLZw?oc=5"
   },
   {
     "date": "2026-06-25",
@@ -2041,6 +1887,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb282YnlJZXZaMFQ4MnF0N2VodnR0cndvZThuNXZ3MnF2RWRhMUlud0V1OVc2MEhDYU9mRWptZVZtSUxuZXhTLWlZOWtCOG55NnliOUhXRmc3VFl3Ql9rQ18xM1FhQnlSaUN1amw0d3E5Y3M2NGhJVUhKRGNVcXNZSGVYM0hUa0ZUZWdOVjhnV3dnalgwYzhrTmtFMUZBSWhTTHl6RkZBbEUta0c1QmFfb2dn?oc=5"
+  },
+  {
+    "date": "2026-06-25",
+    "co": "BH",
+    "operator": "—",
+    "project": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field",
+    "region": "West Africa",
+    "scope": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field - World Oil",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGdST2dRTHg3Q3BHNzBYOTIxWnRLQmNPekRPQWt4dGN1T1RBZDlFMUVLNjZMR2RwUnd5bFhxOUxMR1JlemRTUWZaZHlLNTQ5WWNPSXlpWkRTRWFITFYzVnlDejZoTWtBQ19qa2ZCeFBLUS1WWnVsUDFSR21HY3J4Nk5zM3NwcFo5Rk1yZ2Vld1VkTXZXSlZQRFJwM244WExpdDhfai1IR1p5RDJ1NnlpQWt3bw?oc=5"
   },
   {
     "date": "2026-06-25",
@@ -2149,18 +2007,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5"
-  },
-  {
-    "date": "2026-06-08",
-    "co": "SLB",
-    "operator": "bp",
-    "project": "BP taps SLB OneSubsea for Thunder Horse workover",
-    "region": "Global",
-    "scope": "BP taps SLB OneSubsea for Thunder Horse workover - Upstream Online",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVWFFSHZZRTE2bEVDRDVSa1JBZk5VR0JNVWZ6c19pdTNVRktuMVdlUG5jOG5XczlZMC1NMmp1TkNMaWpTY0VKU3NuNThCLW9fdHZkNjF6OGlORXFnSTk0WmVmb1V2NzFwNnNWSVYyZWpUckhQWG5zSFVoTWdQalBGUzNrc1lFUDU4MnV5WlJ4WVRBaVlseTVXbTR5bUQtVjNDNlQ2eklKRjQ0UnZHY0E?oc=5"
   },
   {
     "date": "2026-06-04",
@@ -2907,30 +2753,6 @@ const LIVE_AWARDS = (typeof [
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3pGdE50MmF6SGxzdDZCc01JVWdkWFRyY1prbHJ1QTlpWXNXNVZQTnh2M0g0ZDVLOWRwamcxdTBmN1p0UHRUdVdtUDdwOHAzem92UTkzdVY5ZXFlSmZNRUlXZE52OV9LMWpoMmx1d0FpQlB0bVZ0RTlSUk5hRlR5eUdpdGgxcjRnYXBYMjZZTG01Q3NBdFJfVmxXQ2JqU0xoZFd6TGZPZlZhVlBmTXdhUVprSlhpeXc?oc=5"
   },
   {
-    "date": "2025-12-30",
-    "co": "SAI",
-    "operator": "Aramco",
-    "project": "Aramco Taps Saipem For Offshore Work In $600M Deal",
-    "region": "Middle East",
-    "scope": "Aramco Taps Saipem For Offshore Work In $600M Deal - Marine News Magazine",
-    "value": "$500M–1B",
-    "band": "value",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOEE4bjAzdmpJV1R6c0tkdl9HUVRUZ3F6SG5EM2g3R1dNWHl6OHFwOEdhemtWcmZkc3c4Wmk2dXpIamtKbEx2RU5WZWt2MkNKQVBwU2lnVDRzWWVvcDV6S1drV3hLb01LZ1V6OUZmNjBfOWlwd1FmeFNOVEhuZm5wQVVUOEg?oc=5"
-  },
-  {
-    "date": "2025-12-30",
-    "co": "SAI",
-    "operator": "Aramco",
-    "project": "Saipem Wins Dual Offshore EPCI Contracts With Aramco In Saudi Arabia",
-    "region": "Middle East",
-    "scope": "Saipem Wins Dual Offshore EPCI Contracts With Aramco In Saudi Arabia - Ocean News & Technology",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3lYQmk4Z0NRRzJlOEZmV1Z0eHdSaWNLQnhqR3otclNMYUVfQWpuNThqQ19xczgxa1B3N1N0czNIaTdZaXB0SzZ2YS1FX2JNVWJUQmdTeVd6NmxfOWVlUlRwMWpIdGZmT0F2MHQzUWp6b25TaFpQNjEzdzNmekRvRWlrNVktRE5nbC11cWFwQzQ3RV8yUERHNWFxM1A2NlAwQWhSaEtlX3JnWGoydlBYa01lNXA?oc=5"
-  },
-  {
     "date": "2025-12-26",
     "co": "BH",
     "operator": "—",
@@ -2965,18 +2787,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMDRhOWNLMkd4ajBNSW12c193SS05VXdEODRsTjdya2pSTGdCS3VVcFFMUy0tZU85RnJHVkZ5d0xkTUdZMDIwZjg3MkVwNkcyN1JDNlRLQnVBWlBXVGV5WlhLYmY3MXNaX09EYkFfbGQxbWZua3EtMDYyQkVfcTdZcFBBY2hEMFJ4d0FodW5ISGtrYUsyMF9OTFpzM3Iyc0d5c08tNmlXMGhObmNZczZ1eTJreGF1ZkZXbi13?oc=5"
-  },
-  {
-    "date": "2025-12-22",
-    "co": "SAI",
-    "operator": "QatarEnergy",
-    "project": "Saipem wins $3.1bn offshore EPCI contract from QatarEnergy LNG",
-    "region": "Middle East",
-    "scope": "Saipem wins $3.1bn offshore EPCI contract from QatarEnergy LNG - Offshore Technology",
-    "value": "$1B+",
-    "band": "value",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMQXdaLXZYR2JOc0Rocl83Y3FoYnAzZkczbmdyS2JDYTVhWDZrSV9ONHQzV0RtT19ObmhMeDFBNzAxcFVXRTYteFFKY2hQQ1I2WHZFa1Qyb3R6V2NlSVpsLVlTdDNLR1dNMzA1VUhvTU1sOUp1NW9ZS3ZiUnU0Nkk?oc=5"
   },
   {
     "date": "2025-12-22",
@@ -3123,18 +2933,6 @@ const LIVE_AWARDS = (typeof [
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUZUNTFmc2hITVpOVmo4YlB6emRubTBBOUplV2tQRWxuQUh4LS1QSkJGWHBwdXZ1bzIwNnpzTWRFOFpVVzhwM3hLUkFvdUd3MGFYd3l4cHNtOXZ0MDh2cTYxbjI0ZHp5REY0blYxNWY1NzV4bTdzMWRmbXdHWVUySHEyOHNSNHlGckNTaXp6NGZ2Rk1acWVEWU55eWdETmRUdHBwNzg0UnI5bVEtckZZSEt3WUU2VFBPUzMwQmE1LW0?oc=5"
   },
   {
-    "date": "2025-12-11",
-    "co": "FTI",
-    "operator": "Shell",
-    "project": "TechnipFMC’s 100th Subsea 2.0 tree goes to Shell, the platform’s first customer",
-    "region": "Global",
-    "scope": "TechnipFMC’s 100th Subsea 2.0 tree goes to Shell, the platform’s first customer - offshore-energy.biz",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWx3SVlmaWVmT0pBdkpGTXN1OV8xbHRBWWJGc0tjLWhjTENGSEZMV2RfSGVuZ0RmZDNMS0tHYi1sMnB5TGZPQkNTRlY3WnZ1bXlNUVpBR2lqOUVZOE56M2NVNUJSc1ViUE5Dc3Z1dEE0WG9ON3lHMWZZck13aGFLM0tISXg2bG02MmswLU5YUGxiYThhRWNvNkNsQ3NQdVViWXhyUUJXUUxIOFZkb3c?oc=5"
-  },
-  {
     "date": "2025-12-08",
     "co": "FTI",
     "operator": "—",
@@ -3186,13 +2984,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2025-11-18",
     "co": "SLB",
     "operator": "bp",
-    "project": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America",
-    "region": "Gulf of America",
-    "scope": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America - SLB",
+    "project": "BP awards SLB OneSubsea boosting contract for Thunder Horse",
+    "region": "Global",
+    "scope": "BP awards SLB OneSubsea boosting contract for Thunder Horse - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQThBTEN5NzBzVXlsc2NpV09aTVphODJicGQ1RmJNY1c0bVR3a3dXSzNGeThLc1Fqc0lDUnRzbllqd1ZtSENKcW9BMlkzLTZLb2hjREVOc0hHbkxwYTV6OTM1RWNoYUdSc3hjRnJZdFNYRmlBc1QzZElHc1dxVTVHdXRNZHFOaWpW?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5"
   },
   {
     "date": "2025-11-18",
@@ -3220,6 +3018,18 @@ const LIVE_AWARDS = (typeof [
   },
   {
     "date": "2025-11-18",
+    "co": "SLB",
+    "operator": "bp",
+    "project": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America",
+    "region": "Gulf of America",
+    "scope": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America - SLB",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UOEFwOGMyZlI0NlBGOVYzU2NwY3hBTUhMdlNmbVlNSVJySFpJa3RENzhDeWtENHlJSG1teTFLVzctazFDOVhROUVxZUVBZXI2RzJxdy1kT3pDZTJiQi1abnJ5ZjJxbkxUcWRqNU16cmVGaUJTM1E?oc=5"
+  },
+  {
+    "date": "2025-11-18",
     "co": "FTI",
     "operator": "ENI",
     "project": "Eni awards iEPCI contract in Indonesia to TechnipFMC",
@@ -3229,18 +3039,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWRzMm9mUndETHhPRHhlSkVTTUtZRU8wQ3ZoOHE0d3ZtRTBlWXhiaTlGY1pTS3JvYU9QeThqUzJ0TlpCWXdkWGlIYjJ0X0N4WDZhRHlVSTNWSGxncmFreEoxZjVCbkp6WXpyY3ZsZkxFVmhfdWJSSE1GblZlbEZiM2V1djcwZkRvWGxjTHg0TQ?oc=5"
-  },
-  {
-    "date": "2025-11-18",
-    "co": "SLB",
-    "operator": "bp",
-    "project": "BP books SLB OneSubsea for work on its Gulf of America oil project",
-    "region": "Gulf of America",
-    "scope": "BP books SLB OneSubsea for work on its Gulf of America oil project - Offshore-Energy.biz",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdk5WQ05MbDFjeTl6QVBtVVFXWm9VSDJPc3NhT25naW9kR1VCZGxwa1FscFhFcTNwMjBCRVRtWGRQWXJqcnhjNWl3UFFvTi1tNmp5alNJdUtaa2hkVWQwVFg1X0lVR21yWmk3NVpnd1V4SWZhYUpkT000ZW16amJzRTRDY0FSaW03YUR2d0FkSWhGT3E5SUFUZXRpd2h3aFlm?oc=5"
   },
   {
     "date": "2025-11-12",
@@ -3366,18 +3164,6 @@ const LIVE_AWARDS = (typeof [
     "date": "2025-09-29",
     "co": "BH",
     "operator": "Petrobras",
-    "project": "Baker Hughes lands five-year job with Petrobras in Brazil",
-    "region": "Brazil",
-    "scope": "Baker Hughes lands five-year job with Petrobras in Brazil - Offshore Energy",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZU1DZlVWc3EwRm42X0hfRTlaMTJHUDVrMUVxRWVqSlRnSDV3TUh1RHFLdnJrMWNMcHdJYkNMQXdlWVVSRXNNdUVrUWQwNGR1NGNEZTBROTBHQlFnWGVheDZoaEZNRVNmcmxvcGRNSmJyWS1KTFJhOFJTRkZKNUJnQkJhQ3BST2FXcUNWTUF5SmlrTXJ2MF80VGEtTkVIUEVQNmc?oc=5"
-  },
-  {
-    "date": "2025-09-29",
-    "co": "BH",
-    "operator": "Petrobras",
     "project": "Baker Hughes wins Petrobras contract for up to 50 subsea trees in Brazil",
     "region": "Brazil",
     "scope": "Baker Hughes wins Petrobras contract for up to 50 subsea trees in Brazil - Splash247",
@@ -3409,42 +3195,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWk5ZM0MzRU5GQzRQS1JwOWw3cmxRazViZ1FYbHJVdDA0SFd4M2xFb3ZHSHNJTkQ0TFAzU1pELVZTRXgzbWFqS3JTVEtNUEg1ZGZNRGVsdEtoYXRleU5FaER4TXpyaHVuQTFma1FuSjJaWVJoLVQwQUQzSWZodnBGTVBTcktqenJJMHlNTWVkdUhzbWFJOFdkU3oyVDhjZnpaM1FfR2UzbG81R1Z5aVB2cA?oc=5"
-  },
-  {
-    "date": "2025-09-29",
-    "co": "BH",
-    "operator": "Petrobras",
-    "project": "Baker Hughes Expands Petrobras Contract for Santos Basin Offshore Drilling",
-    "region": "Brazil",
-    "scope": "Baker Hughes Expands Petrobras Contract for Santos Basin Offshore Drilling - Construction Owners",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXBEMHd6dng5U2RKX0lJZHB5dUJWaVNLdlRteTU3ZGNoVUZ0ZnZQMXJKc0I0RFV0UlFVcnJhcTJQb1UxcEozbzVKMERYV3R2ZFdTakEzYm5ucGdKZ3hrUXBCYWxRc2hPbmppTEZvNzZoc1k4bU82TkVuQ3E2LXBiaUwzM3ZqUHRhRXBLOW5WTUJIWkNuNVAzeTBzZUc2ZnpKUVdQNVg5RlRJNVUwNWJmMXNMQUljdS02dXc?oc=5"
-  },
-  {
-    "date": "2025-09-29",
-    "co": "BH",
-    "operator": "Petrobras",
-    "project": "Baker Hughes wins well service contract extension with Petrobras",
-    "region": "Brazil",
-    "scope": "Baker Hughes wins well service contract extension with Petrobras - Upstream Online",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUlRSmZHUVF5ck1xb3Z6NUMwVlZKanMzZk1MQkNLX0RGT0VpSzFjTjVMXzhKamxKeGFBb1ZieTJ4TXZ1US05cnFXODRQanR2NGUzdmFzR2czVmRJRUhHTGh4RHJEd1pxT0dyTG5tZ0FBUDA3bG1xRmNFRXBaYnltbmVsQVU0c0VtYzVzUDBsT2ZwM3M4SzBXQm0ybm9uRjNVcF9xemxnLThTbXJZTDlzMmlyN1pBQW41R0E?oc=5"
-  },
-  {
-    "date": "2025-09-29",
-    "co": "BH",
-    "operator": "Petrobras",
-    "project": "Petrobras books Baker Hughes’ subsea trees to power Brazil’s oil & gas future",
-    "region": "Brazil",
-    "scope": "Petrobras books Baker Hughes’ subsea trees to power Brazil’s oil & gas future - Offshore-Energy.biz",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTk8xNDJUMlNKVEcwS0RSUGpCU01vVS1MRzVyTUVYR3JDRC1HU3dJQ2o1SFQwZG4ydFh5TXBldDNKTkItbkZUYlZqdkxmb0lpZHhzQmdwYndWYWJOdW5zT3U2bXl6TDVIZXVJOXQ2QlFMeThqNlhLQXl6c25jNktVQ0tkVzgxdE1SaVMxWE9IM05TTW1sWDk2NEJhSnhsaVhsbzBzSFVOSms4UQ?oc=5"
   },
   {
     "date": "2025-09-26",
@@ -3757,18 +3507,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNGVWbGtNVFVOakVRNGgxcnNnWFE4WEFvbDVFcGxBemlJNml1S2hCakZpQkRMazFzdGlDNFhHY1JONFB3bXd1TGpnNGxydHRyMW4tMVpLTlJuWFRsVUNtYUNVNmpzM2g3ZUtPbVJXSF9CVjdhWVpGSmMwMjJBV1d5ZVB3YndPWUJSOWZkTVctckFSS2RTdXdkYThBWDlndGdoOFg0Snl6MTdIekVYNzEw?oc=5"
-  },
-  {
-    "date": "2025-07-30",
-    "co": "SAI",
-    "operator": "bp",
-    "project": "Saipem: third extension of contract with Aker BP for Scarabeo 8 for offshore drilling activities in Norway into 2028",
-    "region": "North Sea",
-    "scope": "Saipem: third extension of contract with Aker BP for Scarabeo 8 for offshore drilling activities in Norway into 2028 - saipem.com",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM0lzeHo0NW5Yb1ZyOTVpOXA3d1ZXQVd2V2trbVRQd0wxMDBfdThfanY1aldKWngzdkVEcWZXa0lUczd5X3NHREFENHZJVkViRnpnUlBQbmRWU29ZMXdpNVZiMGQzaHpmUVpLdlhFdDZXYXdMRXVLV19QTjZ0VElwbFN1U3V5ak9DcGExWTRVU05WLTI0U0hLSWxmMFV0UUZZVEhteXNwcE9MVGtEQlNzc1B3T3RnbjlGTXY1VnZuaWd5d3Q5QXI5NVRfU2Y1U1BCWi02bUJJYnJFQUc1?oc=5"
   },
   {
     "date": "2025-07-25",
@@ -3868,66 +3606,6 @@ const LIVE_AWARDS = (typeof [
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02dnd1NFZnOEdmbzdIUGU4OXFjcjRpbzhNaFJlTHY0a0NBMkYxdktNYXNEUlZyUEQ5dWJ0OEZUdmdsamd4bmtaM3JZcXJFNVZDZTNZUDZoRmhCSjl4d0FhLWtKc0dycVdlSlR1V1JQeWNqUFZfY2dzYlpWQQ?oc=5"
   },
   {
-    "date": "2026-12-16",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "ExxonMobil awards Longtail umbilical contract to SLB OneSubsea",
-    "region": "Global",
-    "scope": "ExxonMobil awards Longtail umbilical contract to SLB OneSubsea - Offshore Technology",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnRVRGN4WXVuOUp6U25iS19jNTk5TXgwZUR3QXl3RVpYa0MyQnpNTFZpeU5PcUdYMW9JN0h0NmZza1hIbDhTNnNWTGJEUHhKd1ZqYjJUQVNCWEtQU2xrUk9hTkJSaVE1ajJOQ1NKQmNIelZEbUJYUkdpUDY2VDhyUDZ0RWdIRWFnem9VckxDbTVRRldIYTZtbHJR?oc=5"
-  },
-  {
-    "date": "2026-12-15",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail",
-    "region": "Guyana / Suriname",
-    "scope": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail - Oil & Gas Middle East",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81V3JSSVptRTVNdnRXVjlObllYSGVtR3pYc1A4M1ExaXlRNHFwbnVQS285OWloa3QyS1A5RHJyalE0Rk5iTVZ6M045bzJoWnB1NTBrc3c2dy1tbXlwYk52UEtWbzU5bHRzbDRoQ3piMENKR3ZxUnB3?oc=5"
-  },
-  {
-    "date": "2026-12-15",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "SLB OneSubsea wins contract for ExxonMobil’s latest Guyana project",
-    "region": "Guyana / Suriname",
-    "scope": "SLB OneSubsea wins contract for ExxonMobil’s latest Guyana project - Upstream Online",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVmtJMm11VVA5VWlNcXVIQ3F3WG9IU1JYM1BuR19OOU9LUnY5RHRFOVdCQVRBeHRpeHBxRXJzVkhjMk03YjdHZWlBR09qOTNhdUlRaWdtSEVIY3JnMU1ZUXB5a3NHYjZiMXBEWV8waklsMWQ5bHlVam9xbkxWLWtjaWkzdG9MaUpHRTZfV05ITnUtTnBoXzZaUUZoN0NxVG5vSVJwVjNVM1J2blRpT3llX0F3N2V3NEM4dE9sdVFrb3N2dXhZVUE?oc=5"
-  },
-  {
-    "date": "2026-12-15",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development",
-    "region": "Global",
-    "scope": "SLB OneSubsea to supply 55 km of umbilicals for ExxonMobil's Longtail development - World Oil",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSnN3V2xRX0Q3VEtFU3dMdXk5bmE2LXU2OG5XMXpxYm1IN1ZXSXhWbVVjS1pjWFowOHlnRXQtRE56SFRLb2xCZHRUVUhkVjZhaXRkeS1DUUI2RlE3VjR0UlZrc01IMERCT0dPRzl4SlA5eUNVN3E3b3lIYmZnczN4QWRSQTJOYWdHMmRTbHNWS3JMamJNRkZRamhlaFllQU5CWThydXhRaVNid1lVVFZHdUpJRUE2aTBSb3YyWV85OGs?oc=5"
-  },
-  {
-    "date": "2026-12-15",
-    "co": "SLB",
-    "operator": "ExxonMobil",
-    "project": "Six in a Row for OneSubsea in ExxonMobil's Guyana Offshore Developments",
-    "region": "Guyana / Suriname",
-    "scope": "Six in a Row for OneSubsea in ExxonMobil's Guyana Offshore Developments - Offshore Engineer Magazine",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcVdFN3cyM19PMHl2bkJNTzNGcDJ2UHBidlBiaFlHeWZacVRlTGk2VnVzSF8tZmVnaEF3aVFRT09JTklzWE5yRmotVXBudHlJN0pQZVZvUmVoU2ZTZDZKNzdLZDZTZ0FYcjVsY3ZMSVlLSk5pZVczNU1lQTBBZllQdVowMDM0VWFjV01Zb0Q2XzBHWDY2M05GZUpwNnRtUzV5TVYtNTlyMlRQaWt4V0E?oc=5"
-  },
-  {
     "date": "2026-12-11",
     "co": "BH",
     "operator": "—",
@@ -3988,18 +3666,6 @@ const LIVE_AWARDS = (typeof [
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFMwTi1ETzJTYzNEVkJuNW02RW8zOWVuWkFET056NVd5SC13LVdpeU00bEd2Ukl6NGY4ODkxcFBwRTVod3FJcl9vcDNJaWJxWEZvaEJvMGFGS2xDYkdIcVhFS0o1Qm56NzBvam9IejdiMW5SdEpXS2hrVHZEVW9ZWFcxZVBCeWx3aE5mVkZQa01Pd1dwLXIyTg?oc=5"
   },
   {
-    "date": "2026-11-25",
-    "co": "SAI",
-    "operator": "Aramco",
-    "project": "Saipem secures $650m Saudi offshore EPCI work from Aramco",
-    "region": "Middle East",
-    "scope": "Saipem secures $650m Saudi offshore EPCI work from Aramco - Yahoo Finance",
-    "value": "$500M–1B",
-    "band": "value",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLXMtcHE2RWZyM205Rm9lLWFCTE9ZdEtBODlQcWZ3V1ItYXAzbkEzMHpxRFp1QzNoSFczTVVTbU9uSERtWWtZTVItRjRTbzcwTXZGUkl5TUhPZzNMM25raDlpQ1NhcnJZTVVBU3kwNVlySmlYb1p4ZVpqbDBhZUFBdE1rUzlzdWM?oc=5"
-  },
-  {
     "date": "2026-11-24",
     "co": "S7",
     "operator": "—",
@@ -4050,18 +3716,6 @@ const LIVE_AWARDS = (typeof [
   {
     "date": "2026-11-20",
     "co": "FTI",
-    "operator": "ExxonMobil",
-    "project": "ExxonMobil hands TechnipFMC fresh Guyana subsea work",
-    "region": "Guyana / Suriname",
-    "scope": "ExxonMobil hands TechnipFMC fresh Guyana subsea work - Splash247",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOENZcUlCNUpNLUxnWXdnQ2llUjVvVVU5OUZ1cllWNm9ESUt4ZmYtMkc0d1F2WHNldDNXSUR5OEdidU83Mm5hQ1ZsenRYY3F2YlNfZTZRUlpMLUNTQngxdzNvU0g4aXZLNTlPM0thTEdiMDdlcFNiN0Z0N0xTdTAtXw?oc=5"
-  },
-  {
-    "date": "2026-11-20",
-    "co": "FTI",
     "operator": "—",
     "project": "TechnipFMC (FTI) Stock May Be 43% Undervalued Following Guyana Contract Win",
     "region": "Guyana / Suriname",
@@ -4070,18 +3724,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb1doTnVLdkdLVjdCOHFkZlh4ejl0SDNmb3hOTGFTb2RrMzVDQ3UzX0x0OGNnZi1FanR3ZnpwdlhGRnNBMEZycVlrc0w1QnQ3bjlsck03WHdfeEVwZ2RSYWZmMXhLWW51OWRuSUhEbnFkTlhpRDlGMHdjRUVHam45Yl9BUy1xMWFQbXNlRkhLZE9Rc2ZGaWJz?oc=5"
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5"
   },
   {
     "date": "2026-11-19",
@@ -4118,6 +3760,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1J0Zk9TRnNhdDEzTDdhbVVXbGVNR0J4RWZ2d0RCWWlFSmFJVWc3TVFnek10b3k5ZFFTSjduZkF0UWM3VTBpbUZKTW5NMV8zeTg4NVRYLVpXZ0hXYnM2VTN4X2p1N0RybUNSQ01VRkdmLUtXSnU0b0J3RlkzOElZWHBqcUtEeHJUcXJxZkY0dw?oc=5"
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5"
   },
   {
     "date": "2026-11-19",
@@ -4408,18 +4062,6 @@ const LIVE_AWARDS = (typeof [
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcUZuaTQya3NfZTJiaDh2NjdsT29UY3J1eTVubGtEdHNPOGxINVhQTVJEUUp6T254VkdfT2xHT2lqaUV1bUZNUGZtR3VoMUpEWDVTTDdMLUVPLVItcS1kRUlYTkx2bTN4MlZmZ2xVMWVBbU54dEJUMHpIc3JnOXFuaVFOblphclp4OGs4a2JSd0thcGZNaDFQSTB1dmJabTQ4RkRLTU9zM2VwSGU1TmR0Z0xQUV9iRnRhcUx1MkFMaVYzODNvZjFDS3BuNk82a1BnSVFWczdST0o0WkR3UXJ3MFpEMENDZjBIQVUydzBoUG56NDZjUUhr?oc=5"
   },
   {
-    "date": "2026-10-20",
-    "co": "FTI",
-    "operator": "bp",
-    "project": "bp, TechnipFMC sign MoU on 20K subsea trees for Paleogene",
-    "region": "Global",
-    "scope": "bp, TechnipFMC sign MoU on 20K subsea trees for Paleogene - World Oil",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWpCYzNtWDFxLXlNZkZ5Q1dmWG5BcHI3NC15YV9BUDFESUh3NnY1Qzl2SmJzVFcyYlVDN2VQWGFqZWpyOUlKdGNTT1o4RXVna3pwQ1RqaDM4ZkRjNHFjTFJYeHZrWUJwNHM5YkN4d3d0ZWZjNDVGWTRzVGF1QjAxVEtkYThfSmdaR015N2o2WlJZQTYxOEgySHp3?oc=5"
-  },
-  {
     "date": "2026-10-16",
     "co": "S7",
     "operator": "—",
@@ -4664,7 +4306,7 @@ const LIVE_AWARDS = (typeof [
     "co": "BH",
     "operator": "bp",
     "project": "Baker Hughes Awarded Offshore Production Enhancement and Stimulation Services Contract by bp",
-    "region": "Global",
+    "region": "North Sea",
     "scope": "Baker Hughes Awarded Offshore Production Enhancement and Stimulation Services Contract by bp - finance.yahoo.com",
     "value": "Undisclosed",
     "band": "n/a",
@@ -4694,18 +4336,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "merger",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhQmtiTHVDOTIyZGozNG53SDBRVEJXTkFaUTJya21lVW5paHFFWm9VamgwLVZkS2JqSGFBVUw4eWR6c20wU25idTN3MnlCR3dhNkQ3ZkMzSWNzX2dMQmtOX2hfOU5OcnF0WmROeTdGYkZYOUdXOXNj?oc=5"
-  },
-  {
-    "date": "2026-09-04",
-    "co": "BH",
-    "operator": "bp",
-    "project": "BP tasks Baker Hughes with production enhancement across UK North Sea assets",
-    "region": "North Sea",
-    "scope": "BP tasks Baker Hughes with production enhancement across UK North Sea assets - Offshore Energy",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjdkRXBxQ3lVRmhac0hQeS1PTHZ4clRucWV2U2RwVjRoeTFGWTFBc0o2Y2xDSktIUW1zalA3ODRNNlRiQ1N0eG5FMG9tRWlYUEFlZVoxdnhZMTRUOEQ2a2lzc3ZvaGRFQ1hzZ1J1dVVCdk5SU2VPOHBOVzdGTFlFRmpXa0ZVOXFSZmp6ZVVkZURPbXVoYVBad2l1SDd1VmFEa2RBLVhiSXZCNm5ZT2hNMmF4RXYySUNqc3lF?oc=5"
   },
   {
     "date": "2026-09-02",
@@ -5142,18 +4772,6 @@ const LIVE_AWARDS = (typeof [
   {
     "date": "2026-07-14",
     "co": "SLB",
-    "operator": "Equinor",
-    "project": "SLB OneSubsea Wins Equinor Subsea Production System Contracts For NCS Tie-Backs",
-    "region": "Global",
-    "scope": "SLB OneSubsea Wins Equinor Subsea Production System Contracts For NCS Tie-Backs - Ocean News & Technology",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZXZCQVIzbUFFaGl5UlFYRzVCYVFTSWg4Z0ZxNWJwaWJUNjRjQ0tpbnpyUlFxTnVhNlNld0pNRXpaaHc4cU1JZjZRd1dGbHJKWHJRTlJEU0tRZ0l4RFhSNy1mdmJHWG1nS2Q3eTFQbm43bS1SU0JpM05tRVVid2Vvb0Rvcm13enNLMng2U0NCWk9CLXRIanp0eE9fLTkycXlhMTNRd1d5aTJnaWszd29pbXhBRi05c052NlRmblBkd1lpSm8?oc=5"
-  },
-  {
-    "date": "2026-07-14",
-    "co": "SLB",
     "operator": "—",
     "project": "SLB OneSubsea secures Baleine expansion contract, Kutei North umbilical award",
     "region": "Global",
@@ -5258,18 +4876,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMHJrb2xWMDl1bnpRMzlqSkJkQzlpekhFWGd0Y0xReWJyQ3ZKZjNDdlN6enU5NGtmQ0thb0w2eDFXV3U0MEZBSlhpV3B6VTh3WmF4a2JwS204bU1pQTl2Y290QkRxdUYyb29kSEFWbkNvb3c1RjhQZEt0a3Etc1ByT0wydm14OEZzUmJBMjhMZw?oc=5"
-  },
-  {
-    "date": "2026-07-09",
-    "co": "SLB",
-    "operator": "ENI",
-    "project": "Eni awards SLB OneSubsea major umbilical contract for Kutei North Hub",
-    "region": "Global",
-    "scope": "Eni awards SLB OneSubsea major umbilical contract for Kutei North Hub - World Oil",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVm9lekVOYWt0cUlWbi1fR25zMlpxTUwxNC1LVUtsMW9LUGNUX2piZXN0Q1M0VlFzaGZHcTQ5a1NxOGNla1ZMd0NqSkdfLWxyMGtJZkJzTFpuWDdOdTlha1lBZ1pEVlpxc0IzUjN2NDRYQlZPa1huTjVITS0yaEQ3Q0dEZWdCa2YySHpjcXJTbzR1anJiaVpOeUlGWWQxRzhjOUg1M1dwelU?oc=5"
   },
   {
     "date": "2026-07-09",
@@ -5383,13 +4989,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2026-06-25",
     "co": "BH",
     "operator": "—",
-    "project": "Baker Hughes wins Greater PAJ subsea systems contract",
-    "region": "Middle East",
-    "scope": "Baker Hughes wins Greater PAJ subsea systems contract - Oil & Gas Middle East",
+    "project": "Baker Hughes wins contract from Azule Energy for Greater PAJ project",
+    "region": "Global",
+    "scope": "Baker Hughes wins contract from Azule Energy for Greater PAJ project - Offshore Technology",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GWF9ycGlsNkNYOXhXbjk3NGd0WmlDU09aa3REZnhLcF80YmF1bGx1Ym42VlM0NC1nT0FPSTRsRHRKVVZyRmdSN3l1LU9Ta09IVTV1eUxLXzlIeHVzbmNxLXZVS0szWVhGeUdmc19QV1RzUkhXTjVqMGQ3Yw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOald3QlZUUFRWQlBQc3pJQXk2N1I3bEYxTXFyd0VpUjZ6NVF0bnJKQldnQkVtOVM3RkFmMmRwWkJCbjh3M1k3UXM0WXBqaDRUM1MwbEFyUFNaMWxDRWNIeE1wdENicENLQnBya2xnSlVES2tvTE15THZvUlljdmxzVlNBZlg4dzdrR0xVLTVYdnNLZw?oc=5"
   },
   {
     "date": "2026-06-25",
@@ -5402,6 +5008,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb282YnlJZXZaMFQ4MnF0N2VodnR0cndvZThuNXZ3MnF2RWRhMUlud0V1OVc2MEhDYU9mRWptZVZtSUxuZXhTLWlZOWtCOG55NnliOUhXRmc3VFl3Ql9rQ18xM1FhQnlSaUN1amw0d3E5Y3M2NGhJVUhKRGNVcXNZSGVYM0hUa0ZUZWdOVjhnV3dnalgwYzhrTmtFMUZBSWhTTHl6RkZBbEUta0c1QmFfb2dn?oc=5"
+  },
+  {
+    "date": "2026-06-25",
+    "co": "BH",
+    "operator": "—",
+    "project": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field",
+    "region": "West Africa",
+    "scope": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field - World Oil",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGdST2dRTHg3Q3BHNzBYOTIxWnRLQmNPekRPQWt4dGN1T1RBZDlFMUVLNjZMR2RwUnd5bFhxOUxMR1JlemRTUWZaZHlLNTQ5WWNPSXlpWkRTRWFITFYzVnlDejZoTWtBQ19qa2ZCeFBLUS1WWnVsUDFSR21HY3J4Nk5zM3NwcFo5Rk1yZ2Vld1VkTXZXSlZQRFJwM244WExpdDhfai1IR1p5RDJ1NnlpQWt3bw?oc=5"
   },
   {
     "date": "2026-06-25",
@@ -5510,18 +5128,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5"
-  },
-  {
-    "date": "2026-06-08",
-    "co": "SLB",
-    "operator": "bp",
-    "project": "BP taps SLB OneSubsea for Thunder Horse workover",
-    "region": "Global",
-    "scope": "BP taps SLB OneSubsea for Thunder Horse workover - Upstream Online",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVWFFSHZZRTE2bEVDRDVSa1JBZk5VR0JNVWZ6c19pdTNVRktuMVdlUG5jOG5XczlZMC1NMmp1TkNMaWpTY0VKU3NuNThCLW9fdHZkNjF6OGlORXFnSTk0WmVmb1V2NzFwNnNWSVYyZWpUckhQWG5zSFVoTWdQalBGUzNrc1lFUDU4MnV5WlJ4WVRBaVlseTVXbTR5bUQtVjNDNlQ2eklKRjQ0UnZHY0E?oc=5"
   },
   {
     "date": "2026-06-04",
@@ -6268,30 +5874,6 @@ const LIVE_AWARDS = (typeof [
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3pGdE50MmF6SGxzdDZCc01JVWdkWFRyY1prbHJ1QTlpWXNXNVZQTnh2M0g0ZDVLOWRwamcxdTBmN1p0UHRUdVdtUDdwOHAzem92UTkzdVY5ZXFlSmZNRUlXZE52OV9LMWpoMmx1d0FpQlB0bVZ0RTlSUk5hRlR5eUdpdGgxcjRnYXBYMjZZTG01Q3NBdFJfVmxXQ2JqU0xoZFd6TGZPZlZhVlBmTXdhUVprSlhpeXc?oc=5"
   },
   {
-    "date": "2025-12-30",
-    "co": "SAI",
-    "operator": "Aramco",
-    "project": "Aramco Taps Saipem For Offshore Work In $600M Deal",
-    "region": "Middle East",
-    "scope": "Aramco Taps Saipem For Offshore Work In $600M Deal - Marine News Magazine",
-    "value": "$500M–1B",
-    "band": "value",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOEE4bjAzdmpJV1R6c0tkdl9HUVRUZ3F6SG5EM2g3R1dNWHl6OHFwOEdhemtWcmZkc3c4Wmk2dXpIamtKbEx2RU5WZWt2MkNKQVBwU2lnVDRzWWVvcDV6S1drV3hLb01LZ1V6OUZmNjBfOWlwd1FmeFNOVEhuZm5wQVVUOEg?oc=5"
-  },
-  {
-    "date": "2025-12-30",
-    "co": "SAI",
-    "operator": "Aramco",
-    "project": "Saipem Wins Dual Offshore EPCI Contracts With Aramco In Saudi Arabia",
-    "region": "Middle East",
-    "scope": "Saipem Wins Dual Offshore EPCI Contracts With Aramco In Saudi Arabia - Ocean News & Technology",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3lYQmk4Z0NRRzJlOEZmV1Z0eHdSaWNLQnhqR3otclNMYUVfQWpuNThqQ19xczgxa1B3N1N0czNIaTdZaXB0SzZ2YS1FX2JNVWJUQmdTeVd6NmxfOWVlUlRwMWpIdGZmT0F2MHQzUWp6b25TaFpQNjEzdzNmekRvRWlrNVktRE5nbC11cWFwQzQ3RV8yUERHNWFxM1A2NlAwQWhSaEtlX3JnWGoydlBYa01lNXA?oc=5"
-  },
-  {
     "date": "2025-12-26",
     "co": "BH",
     "operator": "—",
@@ -6326,18 +5908,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMDRhOWNLMkd4ajBNSW12c193SS05VXdEODRsTjdya2pSTGdCS3VVcFFMUy0tZU85RnJHVkZ5d0xkTUdZMDIwZjg3MkVwNkcyN1JDNlRLQnVBWlBXVGV5WlhLYmY3MXNaX09EYkFfbGQxbWZua3EtMDYyQkVfcTdZcFBBY2hEMFJ4d0FodW5ISGtrYUsyMF9OTFpzM3Iyc0d5c08tNmlXMGhObmNZczZ1eTJreGF1ZkZXbi13?oc=5"
-  },
-  {
-    "date": "2025-12-22",
-    "co": "SAI",
-    "operator": "QatarEnergy",
-    "project": "Saipem wins $3.1bn offshore EPCI contract from QatarEnergy LNG",
-    "region": "Middle East",
-    "scope": "Saipem wins $3.1bn offshore EPCI contract from QatarEnergy LNG - Offshore Technology",
-    "value": "$1B+",
-    "band": "value",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMQXdaLXZYR2JOc0Rocl83Y3FoYnAzZkczbmdyS2JDYTVhWDZrSV9ONHQzV0RtT19ObmhMeDFBNzAxcFVXRTYteFFKY2hQQ1I2WHZFa1Qyb3R6V2NlSVpsLVlTdDNLR1dNMzA1VUhvTU1sOUp1NW9ZS3ZiUnU0Nkk?oc=5"
   },
   {
     "date": "2025-12-22",
@@ -6484,18 +6054,6 @@ const LIVE_AWARDS = (typeof [
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUZUNTFmc2hITVpOVmo4YlB6emRubTBBOUplV2tQRWxuQUh4LS1QSkJGWHBwdXZ1bzIwNnpzTWRFOFpVVzhwM3hLUkFvdUd3MGFYd3l4cHNtOXZ0MDh2cTYxbjI0ZHp5REY0blYxNWY1NzV4bTdzMWRmbXdHWVUySHEyOHNSNHlGckNTaXp6NGZ2Rk1acWVEWU55eWdETmRUdHBwNzg0UnI5bVEtckZZSEt3WUU2VFBPUzMwQmE1LW0?oc=5"
   },
   {
-    "date": "2025-12-11",
-    "co": "FTI",
-    "operator": "Shell",
-    "project": "TechnipFMC’s 100th Subsea 2.0 tree goes to Shell, the platform’s first customer",
-    "region": "Global",
-    "scope": "TechnipFMC’s 100th Subsea 2.0 tree goes to Shell, the platform’s first customer - offshore-energy.biz",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWx3SVlmaWVmT0pBdkpGTXN1OV8xbHRBWWJGc0tjLWhjTENGSEZMV2RfSGVuZ0RmZDNMS0tHYi1sMnB5TGZPQkNTRlY3WnZ1bXlNUVpBR2lqOUVZOE56M2NVNUJSc1ViUE5Dc3Z1dEE0WG9ON3lHMWZZck13aGFLM0tISXg2bG02MmswLU5YUGxiYThhRWNvNkNsQ3NQdVViWXhyUUJXUUxIOFZkb3c?oc=5"
-  },
-  {
     "date": "2025-12-08",
     "co": "FTI",
     "operator": "—",
@@ -6547,13 +6105,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2025-11-18",
     "co": "SLB",
     "operator": "bp",
-    "project": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America",
-    "region": "Gulf of America",
-    "scope": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America - SLB",
+    "project": "BP awards SLB OneSubsea boosting contract for Thunder Horse",
+    "region": "Global",
+    "scope": "BP awards SLB OneSubsea boosting contract for Thunder Horse - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQThBTEN5NzBzVXlsc2NpV09aTVphODJicGQ1RmJNY1c0bVR3a3dXSzNGeThLc1Fqc0lDUnRzbllqd1ZtSENKcW9BMlkzLTZLb2hjREVOc0hHbkxwYTV6OTM1RWNoYUdSc3hjRnJZdFNYRmlBc1QzZElHc1dxVTVHdXRNZHFOaWpW?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5"
   },
   {
     "date": "2025-11-18",
@@ -6581,6 +6139,18 @@ const LIVE_AWARDS = (typeof [
   },
   {
     "date": "2025-11-18",
+    "co": "SLB",
+    "operator": "bp",
+    "project": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America",
+    "region": "Gulf of America",
+    "scope": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America - SLB",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UOEFwOGMyZlI0NlBGOVYzU2NwY3hBTUhMdlNmbVlNSVJySFpJa3RENzhDeWtENHlJSG1teTFLVzctazFDOVhROUVxZUVBZXI2RzJxdy1kT3pDZTJiQi1abnJ5ZjJxbkxUcWRqNU16cmVGaUJTM1E?oc=5"
+  },
+  {
+    "date": "2025-11-18",
     "co": "FTI",
     "operator": "ENI",
     "project": "Eni awards iEPCI contract in Indonesia to TechnipFMC",
@@ -6590,18 +6160,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWRzMm9mUndETHhPRHhlSkVTTUtZRU8wQ3ZoOHE0d3ZtRTBlWXhiaTlGY1pTS3JvYU9QeThqUzJ0TlpCWXdkWGlIYjJ0X0N4WDZhRHlVSTNWSGxncmFreEoxZjVCbkp6WXpyY3ZsZkxFVmhfdWJSSE1GblZlbEZiM2V1djcwZkRvWGxjTHg0TQ?oc=5"
-  },
-  {
-    "date": "2025-11-18",
-    "co": "SLB",
-    "operator": "bp",
-    "project": "BP books SLB OneSubsea for work on its Gulf of America oil project",
-    "region": "Gulf of America",
-    "scope": "BP books SLB OneSubsea for work on its Gulf of America oil project - Offshore-Energy.biz",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdk5WQ05MbDFjeTl6QVBtVVFXWm9VSDJPc3NhT25naW9kR1VCZGxwa1FscFhFcTNwMjBCRVRtWGRQWXJqcnhjNWl3UFFvTi1tNmp5alNJdUtaa2hkVWQwVFg1X0lVR21yWmk3NVpnd1V4SWZhYUpkT000ZW16amJzRTRDY0FSaW03YUR2d0FkSWhGT3E5SUFUZXRpd2h3aFlm?oc=5"
   },
   {
     "date": "2025-11-12",
@@ -6727,18 +6285,6 @@ const LIVE_AWARDS = (typeof [
     "date": "2025-09-29",
     "co": "BH",
     "operator": "Petrobras",
-    "project": "Baker Hughes lands five-year job with Petrobras in Brazil",
-    "region": "Brazil",
-    "scope": "Baker Hughes lands five-year job with Petrobras in Brazil - Offshore Energy",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZU1DZlVWc3EwRm42X0hfRTlaMTJHUDVrMUVxRWVqSlRnSDV3TUh1RHFLdnJrMWNMcHdJYkNMQXdlWVVSRXNNdUVrUWQwNGR1NGNEZTBROTBHQlFnWGVheDZoaEZNRVNmcmxvcGRNSmJyWS1KTFJhOFJTRkZKNUJnQkJhQ3BST2FXcUNWTUF5SmlrTXJ2MF80VGEtTkVIUEVQNmc?oc=5"
-  },
-  {
-    "date": "2025-09-29",
-    "co": "BH",
-    "operator": "Petrobras",
     "project": "Baker Hughes wins Petrobras contract for up to 50 subsea trees in Brazil",
     "region": "Brazil",
     "scope": "Baker Hughes wins Petrobras contract for up to 50 subsea trees in Brazil - Splash247",
@@ -6770,42 +6316,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWk5ZM0MzRU5GQzRQS1JwOWw3cmxRazViZ1FYbHJVdDA0SFd4M2xFb3ZHSHNJTkQ0TFAzU1pELVZTRXgzbWFqS3JTVEtNUEg1ZGZNRGVsdEtoYXRleU5FaER4TXpyaHVuQTFma1FuSjJaWVJoLVQwQUQzSWZodnBGTVBTcktqenJJMHlNTWVkdUhzbWFJOFdkU3oyVDhjZnpaM1FfR2UzbG81R1Z5aVB2cA?oc=5"
-  },
-  {
-    "date": "2025-09-29",
-    "co": "BH",
-    "operator": "Petrobras",
-    "project": "Baker Hughes Expands Petrobras Contract for Santos Basin Offshore Drilling",
-    "region": "Brazil",
-    "scope": "Baker Hughes Expands Petrobras Contract for Santos Basin Offshore Drilling - Construction Owners",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXBEMHd6dng5U2RKX0lJZHB5dUJWaVNLdlRteTU3ZGNoVUZ0ZnZQMXJKc0I0RFV0UlFVcnJhcTJQb1UxcEozbzVKMERYV3R2ZFdTakEzYm5ucGdKZ3hrUXBCYWxRc2hPbmppTEZvNzZoc1k4bU82TkVuQ3E2LXBiaUwzM3ZqUHRhRXBLOW5WTUJIWkNuNVAzeTBzZUc2ZnpKUVdQNVg5RlRJNVUwNWJmMXNMQUljdS02dXc?oc=5"
-  },
-  {
-    "date": "2025-09-29",
-    "co": "BH",
-    "operator": "Petrobras",
-    "project": "Baker Hughes wins well service contract extension with Petrobras",
-    "region": "Brazil",
-    "scope": "Baker Hughes wins well service contract extension with Petrobras - Upstream Online",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUlRSmZHUVF5ck1xb3Z6NUMwVlZKanMzZk1MQkNLX0RGT0VpSzFjTjVMXzhKamxKeGFBb1ZieTJ4TXZ1US05cnFXODRQanR2NGUzdmFzR2czVmRJRUhHTGh4RHJEd1pxT0dyTG5tZ0FBUDA3bG1xRmNFRXBaYnltbmVsQVU0c0VtYzVzUDBsT2ZwM3M4SzBXQm0ybm9uRjNVcF9xemxnLThTbXJZTDlzMmlyN1pBQW41R0E?oc=5"
-  },
-  {
-    "date": "2025-09-29",
-    "co": "BH",
-    "operator": "Petrobras",
-    "project": "Petrobras books Baker Hughes’ subsea trees to power Brazil’s oil & gas future",
-    "region": "Brazil",
-    "scope": "Petrobras books Baker Hughes’ subsea trees to power Brazil’s oil & gas future - Offshore-Energy.biz",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTk8xNDJUMlNKVEcwS0RSUGpCU01vVS1MRzVyTUVYR3JDRC1HU3dJQ2o1SFQwZG4ydFh5TXBldDNKTkItbkZUYlZqdkxmb0lpZHhzQmdwYndWYWJOdW5zT3U2bXl6TDVIZXVJOXQ2QlFMeThqNlhLQXl6c25jNktVQ0tkVzgxdE1SaVMxWE9IM05TTW1sWDk2NEJhSnhsaVhsbzBzSFVOSms4UQ?oc=5"
   },
   {
     "date": "2025-09-26",
@@ -7118,18 +6628,6 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNGVWbGtNVFVOakVRNGgxcnNnWFE4WEFvbDVFcGxBemlJNml1S2hCakZpQkRMazFzdGlDNFhHY1JONFB3bXd1TGpnNGxydHRyMW4tMVpLTlJuWFRsVUNtYUNVNmpzM2g3ZUtPbVJXSF9CVjdhWVpGSmMwMjJBV1d5ZVB3YndPWUJSOWZkTVctckFSS2RTdXdkYThBWDlndGdoOFg0Snl6MTdIekVYNzEw?oc=5"
-  },
-  {
-    "date": "2025-07-30",
-    "co": "SAI",
-    "operator": "bp",
-    "project": "Saipem: third extension of contract with Aker BP for Scarabeo 8 for offshore drilling activities in Norway into 2028",
-    "region": "North Sea",
-    "scope": "Saipem: third extension of contract with Aker BP for Scarabeo 8 for offshore drilling activities in Norway into 2028 - saipem.com",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM0lzeHo0NW5Yb1ZyOTVpOXA3d1ZXQVd2V2trbVRQd0wxMDBfdThfanY1aldKWngzdkVEcWZXa0lUczd5X3NHREFENHZJVkViRnpnUlBQbmRWU29ZMXdpNVZiMGQzaHpmUVpLdlhFdDZXYXdMRXVLV19QTjZ0VElwbFN1U3V5ak9DcGExWTRVU05WLTI0U0hLSWxmMFV0UUZZVEhteXNwcE9MVGtEQlNzc1B3T3RnbjlGTXY1VnZuaWd5d3Q5QXI5NVRfU2Y1U1BCWi02bUJJYnJFQUc1?oc=5"
   },
   {
     "date": "2025-07-25",
@@ -7234,7 +6732,7 @@ function tick(){
   document.getElementById('liveDate').textContent = now.toLocaleDateString('en-US', {weekday:'short', year:'numeric', month:'short', day:'numeric'});
 }
 tick(); setInterval(tick, 1000);
-document.getElementById('footTimestamp').textContent = "Last scraper run: 2026-12-18 04:33:14 · Page rendered: " + new Date().toLocaleString('en-US');
+document.getElementById('footTimestamp').textContent = "Last scraper run: 2026-12-18 04:53:31 · Page rendered: " + new Date().toLocaleString('en-US');
 
 // TABS
 document.querySelectorAll('.tab-btn').forEach(btn=>{
@@ -7461,5 +6959,44 @@ function renderRegionMap(){
 }
 renderRegionMap();
 </script>
+<style>
+.feed-tag.new{color:#0a0f11;background:var(--teal);border-color:var(--teal);font-weight:700;margin-left:6px}
+.sw-fresh{font-size:11px;padding:2px 8px;border:1px solid var(--line)}.sw-fresh.ok{color:var(--green)}.sw-fresh.bad{color:var(--red);border-color:var(--red)}
+.sw-asof{font-size:10px;color:var(--text-faint);margin-top:8px}.sw-asof a{color:var(--text-dim)}
+.alert .sw-stale{color:var(--red);font-weight:700;margin-left:8px}
+</style>
+<script>
+(function(){
+const N=window.SW_NEWS||{watch:[],facts:{},run:null};const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const today=new Date();const ago=d=>Math.floor((today-new Date(d+'T00:00:00Z'))/864e5);
+const asof=(o)=>o&&o.as_of?'<div class="sw-asof">As of '+esc(o.as_of)+(o.source?' · <a href="'+esc(o.source)+'" target="_blank" rel="noopener">source</a>':'')+(ago(o.as_of)>100?' · <span style="color:var(--red)">over a quarter old — update data/company_facts.json</span>':'')+'</div>':'';
+// watch banner
+const w=$('swWatch');if(w)w.innerHTML=(N.watch||[]).map(x=>'<div class="alert '+(x.severity==='high'?'merger-alert':'')+'"><b>'+esc(x.title)+' —</b> '+esc(x.text)+' <span class="sw-asof" style="display:inline">(as of '+esc(x.as_of)+(x.source?', <a href="'+esc(x.source)+'" target="_blank" rel="noopener">source</a>':'')+')</span>'+(ago(x.as_of)>30?'<span class="sw-stale">STALE — review data/watch_items.json</span>':'')+'</div>').join('');
+// KPI cards from data
+const A=(typeof AWARDS!=='undefined'?AWARDS:[]).filter(a=>/^\d{4}-\d{2}-\d{2}$/.test(a.date||''));
+const aw=A.filter(a=>a.tag==='award');const ttm=aw.filter(a=>ago(a.date)<=365);const wk=aw.filter(a=>ago(a.date)<=7);
+const RANK={"$1B+":6,"$500M–1B":5,"$250–500M":4,"$100–250M":3,"$50–100M":2,"<$50M":1};
+const big=ttm.filter(a=>RANK[a.value]).sort((a,b)=>RANK[b.value]-RANK[a.value]||b.date.localeCompare(a.date))[0];
+const reg={};aw.filter(a=>ago(a.date)<=90&&a.region&&a.region!=='Global').forEach(a=>{reg[a.region]=reg[a.region]||{n:0,co:{}};reg[a.region].n++;reg[a.region].co[a.co]=1});
+const top=Object.entries(reg).sort((a,b)=>b[1].n-a[1].n)[0];
+const F=(N.facts||{}).fti||{},S=(N.facts||{}).saipem7||{};
+const k=(l,v,s,c)=>'<div class="kpi"><div class="kpi-label">'+l+'</div><div class="kpi-val">'+v+'</div><div class="kpi-sub '+(c||'')+'">'+s+'</div></div>';
+const kp=$('swKpis');if(kp)kp.innerHTML=
+ k('Tracked Awards (TTM)',ttm.length,'+'+wk.length+' in last 7 days · FTI '+ttm.filter(a=>a.co==='FTI').length,wk.length?'up':'')+
+ k('FTI Backlog',esc((F.tiles&&F.tiles[0]&&F.tiles[0][1])||'—'),esc(F.period||'update company_facts.json'))+
+ k('Largest Award (12m)',big?esc(big.value):'—',big?esc(big.co+' · '+(big.operator&&big.operator!=='—'?big.operator+' · ':'')+big.date):'no disclosed value')+
+ k('Most Active Region (90d)',top?esc(top[0]):'—',top?top[1].n+' awards · '+Object.keys(top[1].co).join(', '):'')+
+ k('Saipem7 Merger',esc(S.status||'—'),esc(S.close?'Completion '+S.close:''),'down');
+// FTI tiles + Saipem7 table
+const ft=$('swFti');if(ft)ft.innerHTML='<div class="grid grid-3" style="gap:10px;">'+(F.tiles||[]).map(t=>'<div class="stat-tile"><div class="stat-tile-label">'+esc(t[0])+'</div><div class="stat-tile-val" style="color:var(--ftI-color)">'+esc(t[1])+'</div></div>').join('')+'</div><div style="margin-top:14px;font-size:11px;color:var(--text-dim);line-height:1.6;">'+esc(F.note||'')+'</div>'+asof(F);
+const s7=$('swS7');if(s7)s7.innerHTML='<table>'+(S.rows||[]).map(r=>'<tr><td style="width:40%">'+esc(r[0])+'</td><td style="color:var(--text)">'+esc(r[1])+'</td></tr>').join('')+'</table>'+asof(S);
+// freshness badge + NEW tags
+const fr=$('swFresh');if(fr&&N.run){const h=Math.floor((today-new Date(N.run))/36e5);fr.className='sw-fresh '+(h>12?'bad':'ok');fr.textContent=h>12?'STALE · last update '+h+'h ago':'Updated '+(h<1?'<1':h)+'h ago';}
+function tagNew(){document.querySelectorAll('#feedList .feed-item').forEach(el=>{const d=el.querySelector('.feed-date');if(d&&ago(d.textContent.trim())<=1&&!el.querySelector('.feed-tag.new')){const t=el.querySelector('.feed-tag');if(t)t.insertAdjacentHTML('afterend','<span class="feed-tag new">NEW</span>');}});}
+tagNew();const fl=$('feedList');if(fl)new MutationObserver(tagNew).observe(fl,{childList:true});
+})();
+</script>
+<!--sw-v2.8-->
 </body>
 </html>
