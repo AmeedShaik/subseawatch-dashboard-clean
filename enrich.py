@@ -329,6 +329,8 @@ def enrich(items, use_ai=True):
             it["tag"] = it["kind"]
         it["review"] = it["kind"] == "noise" or it.get("confidence", 0) < 0.6
     items = cluster(items)
+    import news_extras
+    items = news_extras.merge_same_story(items)   # v2.8
     items.sort(key=lambda x: x.get("date", ""), reverse=True)
     return items
 

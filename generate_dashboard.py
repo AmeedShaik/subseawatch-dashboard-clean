@@ -85,6 +85,8 @@ def render(items, template_path=None, output_path=None):
     import generate_pages
     html = generate_pages.inject_nav(html, "feed")
 
+    import news_extras                  # v2.8: watch items + company facts
+    html = news_extras.inject(html)
     out_dir = os.path.dirname(output_path)
     os.makedirs(out_dir, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as fh:

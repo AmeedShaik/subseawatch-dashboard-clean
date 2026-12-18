@@ -143,19 +143,12 @@
     <div><span class="pulse-dot"></span>LIVE FEED</div>
     <div class="clock" id="liveClock">--:--:--</div>
     <div id="liveDate">—</div>
+      <div id="swFresh" class="sw-fresh"></div>
   </div>
 </div>
 <div class="wrap">
-  <div class="alert merger-alert">
-    <b>WATCH ITEM —</b> Subsea7 / Saipem integration (announced 2025, ~$4.6B deal value) is on track to close H2 2026, forming "Saipem 7" — combined backlog reported near $45.2B and ~45,000 employees. Brazil antitrust clearance remains outstanding. This will collapse two of TFMC's four primary competitors into one entity — treat S7 and SAI rows below as pre-merger baseline.
-  </div>
-  <div class="kpi-row">
-    <div class="kpi"><div class="kpi-label">Tracked Awards (TTM)</div><div class="kpi-val">24</div><div class="kpi-sub">Across FTI · SLB · BH · S7 · SAI</div></div>
-    <div class="kpi"><div class="kpi-label">FTI Subsea Backlog</div><div class="kpi-val">$15.8B</div><div class="kpi-sub up">▲ Q1 2026, book-to-bill 0.9x</div></div>
-    <div class="kpi"><div class="kpi-label">Largest Single Award</div><div class="kpi-val">$1.0B+</div><div class="kpi-sub">Saipem · Greater PAJ, Angola</div></div>
-    <div class="kpi"><div class="kpi-label">Most Active Region</div><div class="kpi-val">Gulf of America</div><div class="kpi-sub">SLB, FTI, S7 all active</div></div>
-    <div class="kpi"><div class="kpi-label">Pending Mega-Deal</div><div class="kpi-val">S7 + SAI</div><div class="kpi-sub down">Closing H2 2026</div></div>
-  </div>
+  <div id="swWatch"></div>
+  <div class="kpi-row" id="swKpis"></div>
   <div class="tabs">
     <button class="tab-btn active" data-tab="feed">News Feed</button>
     <button class="tab-btn" data-tab="awards">Award Tracker</button>
@@ -220,27 +213,12 @@
           <div class="card-title">FTI Subsea — Quarterly Trajectory</div>
           <div class="card-meta">Self-reported, USD billions</div>
         </div>
-        <div class="grid grid-3" style="gap:10px;">
-          <div class="stat-tile"><div class="stat-tile-label">Backlog, Q1 2026</div><div class="stat-tile-val" style="color:var(--ftI-color)">$15.8B</div></div>
-          <div class="stat-tile"><div class="stat-tile-label">Q1 Inbound</div><div class="stat-tile-val" style="color:var(--ftI-color)">$1.90B</div></div>
-          <div class="stat-tile"><div class="stat-tile-label">2026 Subsea Rev. Guide</div><div class="stat-tile-val" style="color:var(--ftI-color)">$9.2–9.6B</div></div>
-        </div>
-        <div style="margin-top:14px; font-size:11px; color:var(--text-dim); line-height:1.6;">
-          TechnipFMC reports 5 of the 6 sanctioned 20K HPHT projects awarded to it to date, with iEPCI the largest single contributor to 2025–26 Subsea inbound. A separate widely cited figure of a "$29B" Subsea order backlog appears in market commentary alongside the $15.8B figure from TFMC's own Q1 2026 release — reconcile against the original 10-Q before external use.
-        </div>
+        <div id="swFti"></div>
       </div>
     </div>
     <div class="grid grid-2" style="margin-top:16px;">
       <div class="card">
-        <div class="card-head"><div class="card-title">Saipem 7 Integration — Key Facts</div></div>
-        <table>
-          <tr><td style="width:40%">Deal value</td><td class="num" style="text-align:left; color:var(--text)">~$4.6B (announced 2025)</td></tr>
-          <tr><td>Expected close</td><td style="color:var(--text)">H2 2026</td></tr>
-          <tr><td>Combined headcount</td><td style="color:var(--text)">~45,000</td></tr>
-          <tr><td>Combined backlog (reported)</td><td style="color:var(--text)">~$45.2B</td></tr>
-          <tr><td>New CEO (combined co.)</td><td style="color:var(--text)">Alessandro Pulitti (Saipem CEO)</td></tr>
-          <tr><td>Open risk</td><td style="color:var(--amber)">Brazil antitrust review pending</td></tr>
-        </table>
+        <div class="card-head"><div class="card-title">Saipem7 Integration — Key Facts</div></div><div id="swS7"></div>
       </div>
       <div class="card">
         <div class="card-head"><div class="card-title">Strategic Alliance Watch</div></div>
@@ -487,7 +465,6 @@
 // DATA
 const SEED_AWARDS = [
   {date:"2026-01-06", co:"FTI", operator:"bp", project:"Tiber (20K Paleogene)", region:"Gulf of America", scope:"iEPCI, 2nd major 20K HPHT program for bp after Kaskida", value:"Undisclosed", band:"n/a", tag:"award", url:"https://worldoil.com/news/2026/1/6/technipfmc-wins-subsea-work-for-bp-s-tiber-development-in-u-s-gulf/"},
-  {date:"2026-05-01", co:"SAI", operator:"—", project:"Subsea7 / Saipem integration update", region:"Global", scope:"Deal valued ~$4.6B; combined entity 'Saipem 7'; CEO Pulitti; closing H2 2026", value:"$4.6B", band:"deal", tag:"merger", url:"https://www.enr.com/articles/62965-subsea-7-wins-bay-du-nord-feed-award-as-big-saipem-merger-looms"},
 ];
 const LIVE_AWARDS = (typeof __LIVE_AWARDS_JSON__ !== 'undefined') ? __LIVE_AWARDS_JSON__ : [];
 const AWARDS = [...SEED_AWARDS, ...LIVE_AWARDS];
@@ -735,5 +712,44 @@ function renderRegionMap(){
 }
 renderRegionMap();
 </script>
+<style>
+.feed-tag.new{color:#0a0f11;background:var(--teal);border-color:var(--teal);font-weight:700;margin-left:6px}
+.sw-fresh{font-size:11px;padding:2px 8px;border:1px solid var(--line)}.sw-fresh.ok{color:var(--green)}.sw-fresh.bad{color:var(--red);border-color:var(--red)}
+.sw-asof{font-size:10px;color:var(--text-faint);margin-top:8px}.sw-asof a{color:var(--text-dim)}
+.alert .sw-stale{color:var(--red);font-weight:700;margin-left:8px}
+</style>
+<script>
+(function(){
+const N=window.SW_NEWS||{watch:[],facts:{},run:null};const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const today=new Date();const ago=d=>Math.floor((today-new Date(d+'T00:00:00Z'))/864e5);
+const asof=(o)=>o&&o.as_of?'<div class="sw-asof">As of '+esc(o.as_of)+(o.source?' · <a href="'+esc(o.source)+'" target="_blank" rel="noopener">source</a>':'')+(ago(o.as_of)>100?' · <span style="color:var(--red)">over a quarter old — update data/company_facts.json</span>':'')+'</div>':'';
+// watch banner
+const w=$('swWatch');if(w)w.innerHTML=(N.watch||[]).map(x=>'<div class="alert '+(x.severity==='high'?'merger-alert':'')+'"><b>'+esc(x.title)+' —</b> '+esc(x.text)+' <span class="sw-asof" style="display:inline">(as of '+esc(x.as_of)+(x.source?', <a href="'+esc(x.source)+'" target="_blank" rel="noopener">source</a>':'')+')</span>'+(ago(x.as_of)>30?'<span class="sw-stale">STALE — review data/watch_items.json</span>':'')+'</div>').join('');
+// KPI cards from data
+const A=(typeof AWARDS!=='undefined'?AWARDS:[]).filter(a=>/^\d{4}-\d{2}-\d{2}$/.test(a.date||''));
+const aw=A.filter(a=>a.tag==='award');const ttm=aw.filter(a=>ago(a.date)<=365);const wk=aw.filter(a=>ago(a.date)<=7);
+const RANK={"$1B+":6,"$500M–1B":5,"$250–500M":4,"$100–250M":3,"$50–100M":2,"<$50M":1};
+const big=ttm.filter(a=>RANK[a.value]).sort((a,b)=>RANK[b.value]-RANK[a.value]||b.date.localeCompare(a.date))[0];
+const reg={};aw.filter(a=>ago(a.date)<=90&&a.region&&a.region!=='Global').forEach(a=>{reg[a.region]=reg[a.region]||{n:0,co:{}};reg[a.region].n++;reg[a.region].co[a.co]=1});
+const top=Object.entries(reg).sort((a,b)=>b[1].n-a[1].n)[0];
+const F=(N.facts||{}).fti||{},S=(N.facts||{}).saipem7||{};
+const k=(l,v,s,c)=>'<div class="kpi"><div class="kpi-label">'+l+'</div><div class="kpi-val">'+v+'</div><div class="kpi-sub '+(c||'')+'">'+s+'</div></div>';
+const kp=$('swKpis');if(kp)kp.innerHTML=
+ k('Tracked Awards (TTM)',ttm.length,'+'+wk.length+' in last 7 days · FTI '+ttm.filter(a=>a.co==='FTI').length,wk.length?'up':'')+
+ k('FTI Backlog',esc((F.tiles&&F.tiles[0]&&F.tiles[0][1])||'—'),esc(F.period||'update company_facts.json'))+
+ k('Largest Award (12m)',big?esc(big.value):'—',big?esc(big.co+' · '+(big.operator&&big.operator!=='—'?big.operator+' · ':'')+big.date):'no disclosed value')+
+ k('Most Active Region (90d)',top?esc(top[0]):'—',top?top[1].n+' awards · '+Object.keys(top[1].co).join(', '):'')+
+ k('Saipem7 Merger',esc(S.status||'—'),esc(S.close?'Completion '+S.close:''),'down');
+// FTI tiles + Saipem7 table
+const ft=$('swFti');if(ft)ft.innerHTML='<div class="grid grid-3" style="gap:10px;">'+(F.tiles||[]).map(t=>'<div class="stat-tile"><div class="stat-tile-label">'+esc(t[0])+'</div><div class="stat-tile-val" style="color:var(--ftI-color)">'+esc(t[1])+'</div></div>').join('')+'</div><div style="margin-top:14px;font-size:11px;color:var(--text-dim);line-height:1.6;">'+esc(F.note||'')+'</div>'+asof(F);
+const s7=$('swS7');if(s7)s7.innerHTML='<table>'+(S.rows||[]).map(r=>'<tr><td style="width:40%">'+esc(r[0])+'</td><td style="color:var(--text)">'+esc(r[1])+'</td></tr>').join('')+'</table>'+asof(S);
+// freshness badge + NEW tags
+const fr=$('swFresh');if(fr&&N.run){const h=Math.floor((today-new Date(N.run))/36e5);fr.className='sw-fresh '+(h>12?'bad':'ok');fr.textContent=h>12?'STALE · last update '+h+'h ago':'Updated '+(h<1?'<1':h)+'h ago';}
+function tagNew(){document.querySelectorAll('#feedList .feed-item').forEach(el=>{const d=el.querySelector('.feed-date');if(d&&ago(d.textContent.trim())<=1&&!el.querySelector('.feed-tag.new')){const t=el.querySelector('.feed-tag');if(t)t.insertAdjacentHTML('afterend','<span class="feed-tag new">NEW</span>');}});}
+tagNew();const fl=$('feedList');if(fl)new MutationObserver(tagNew).observe(fl,{childList:true});
+})();
+</script>
+<!--sw-v2.8-->
 </body>
 </html>

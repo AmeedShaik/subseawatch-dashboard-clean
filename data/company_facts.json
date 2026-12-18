@@ -1,0 +1,13 @@
+{
+ "fti": {"as_of": "2026-10-29", "period": "Q3 2026",
+  "source": "https://www.technipfmc.com/en/investors/financial-news-releases/press-release/technipfmc-announces-third-quarter-2026-results/",
+  "tiles": [["Total backlog, Q3 2026", "$16.1B"], ["Q3 inbound (Subsea $2.1B)", "$2.3B"], ["2026 Subsea revenue guide (raised)", "$9.6–9.8B"]],
+  "note": "Company expects at least $14.5B of Subsea inbound over the next five quarters (through Q4 2027). Q3 2026 adjusted EBITDA margin 21.7%. Backlog shown is total company, from the Q3 2026 release."},
+ "saipem7": {"as_of": "2026-11-19", "status": "13/16 approvals", "close": "Early 2027",
+  "source": "https://www.oedigital.com/news/544461-saipem-subsea7-target-early-2027-merger-completion",
+  "rows": [["Antitrust approvals", "13 of 16 secured"], ["Expected completion", "Early 2027"],
+           ["Brazil (CADE), 4 Nov 2026", "Approved, on condition Seven Borealis is divested"],
+           ["EU review", "Suspended pending further information"],
+           ["Long-stop", "Conditions to be met or waived by 31 Dec 2026"],
+           ["Deal value / headcount / backlog / CEO", "From earlier template - verify before use"]]}
+}
