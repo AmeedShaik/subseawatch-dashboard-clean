@@ -11,7 +11,9 @@ To add another tab: drop an .html file in pages/ and add a row to TABS.
 To update content: edit the file in pages/ and push - the workflow republishes it.
 
 v2.3.1: no backslashes inside f-string expressions (Python 3.11 compatible).
+v2.4  : live panels - TECHNOLOGY (tech news per competitor) and BID MATRIX (regional awards).
 """
+import json
 import logging
 import os
 import re
@@ -33,9 +35,9 @@ NAV_MARK = "<!--sw-nav-->"
 NAV_CSS = (
     "<style>"
     ".sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;"
-    "background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px ui-monospace,Consolas,monospace;"
+    "background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px var(--sw-mono);"
     "position:relative;z-index:1000}"
-    ".sw-nav-brand{font:700 14px Georgia,serif;color:#d7e3e6;margin-right:12px;letter-spacing:.5px}"
+    ".sw-nav-brand{font:700 15px var(--sw-sans);color:#d7e3e6;margin-right:12px;letter-spacing:.5px}"
     ".sw-nav-brand b{color:#2dd4bf}"
     ".sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}"
     ".sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}"
@@ -59,19 +61,118 @@ def nav_html(active, note=""):
             + "".join(parts) + note_html + '</nav>')
 
 
+# ------------------------------------------------------------------ v2.5 shared typography
+# One font system on every page:
+#   --sw-sans  body text + headings   (Segoe UI on Windows, system UI elsewhere)
+#   --sw-mono  labels, nav, tags, numbers
+# Every font declaration in a page is remapped to one of these two, keeping the page's own
+# intent (mono stays mono, everything else becomes sans). External web fonts are removed.
+SW_SANS = '"Segoe UI", "Segoe UI Variable", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif'
+SW_MONO = '"Cascadia Mono", "Cascadia Code", Consolas, "SF Mono", Menlo, "DejaVu Sans Mono", monospace'
+THEME_MARK = "<!--sw-theme-->"
+THEME_CSS = (THEME_MARK + '<style id="sw-theme">'
+             ':root{--sw-sans:' + SW_SANS + ';--sw-mono:' + SW_MONO + '}'
+             'html,body{font-family:var(--sw-sans)}'
+             'h1,h2,h3,h4,h5,h6{font-family:var(--sw-sans);letter-spacing:-.01em}'
+             'code,kbd,pre,samp{font-family:var(--sw-mono)}'
+             'button,input,select,textarea{font-family:inherit}'
+             '</style>')
+
+_MONO_HINTS = ("mono", "consolas", "courier", "menlo", "code")
+_GENERIC = r"(?:serif|sans-serif|monospace|system-ui|ui-monospace|ui-sans-serif|cursive|fantasy)"
+_SIZE = re.compile(r"(?:^|\s)(?:[\d.]+(?:px|em|rem|pt|%)|xx?-small|small|medium|large|xx?-large|smaller|larger)(?:/\S+)?\s+")
+_BODY_SEL = re.compile(r"(?:^|[\s,>])(?:html|body|:root)(?=$|[\s,.:{\[>])")
+
+
+def _family_var(families, force_sans=False):
+    low = families.lower()
+    if force_sans or not any(h in low for h in _MONO_HINTS):
+        return "var(--sw-sans)"
+    return "var(--sw-mono)"
+
+
+def _fix_decls(decls, force_sans=False):
+    # font-family: a, b, generic   and   --custom-prop: 'X', generic
+    def fam(m):
+        val = m.group(2).strip()
+        if val.startswith("var(") or val in ("inherit", "initial", "unset"):
+            return m.group(0)
+        return m.group(1) + ":" + _family_var(val, force_sans)
+    decls = re.sub(r"(font-family)\s*:\s*([^;}\"]+)", fam, decls)
+    decls = re.sub(r"(--[\w-]+)\s*:\s*([^;}\"]*?,\s*" + _GENERIC + r")\s*(?=;|}|$)", fam, decls)
+
+    # font: [style weight] size[/lh] families
+    def short(m):
+        val = m.group(1)
+        sz = _SIZE.search(" " + val)
+        if not sz:
+            return m.group(0)
+        cut = sz.end() - 1
+        return "font:" + val[:cut].rstrip() + " " + _family_var(val[cut:], force_sans)
+    decls = re.sub(r"(?<![\w-])font\s*:\s*([^;}\"]+)", short, decls)
+    return decls
+
+
+def _fix_css(css):
+    def rule(m):
+        sel, body = m.group(1), m.group(2)
+        if "@font-face" in sel:
+            return m.group(0)
+        return sel + "{" + _fix_decls(body, bool(_BODY_SEL.search(sel.strip()))) + "}"
+    css = re.sub(r"@import\s+url\([^)]*fonts\.(?:googleapis|gstatic)\.com[^)]*\)\s*;?", "", css)
+    return re.sub(r"([^{}]+)\{([^{}]*)\}", rule, css)
+
+
+def apply_theme(html):
+    """Remap all page fonts to the shared SUBSEAWATCH typography. Idempotent."""
+    if THEME_MARK in html:
+        return html
+    html = re.sub(r"<link[^>]+fonts\.(?:googleapis|gstatic)\.com[^>]*>\s*", "", html, flags=re.I)
+    html = re.sub(r"(<style[^>]*>)(.*?)(</style>)",
+                  lambda m: m.group(1) + _fix_css(m.group(2)) + m.group(3), html, flags=re.S | re.I)
+    html = re.sub(r'(\sstyle=")([^"]*)(")',
+                  lambda m: m.group(1) + _fix_decls(m.group(2)) + m.group(3), html)
+    head = re.search(r"<head[^>]*>", html, re.I)
+    if head:
+        return html[:head.end()] + "\n" + THEME_CSS + html[head.end():]
+    return THEME_CSS + html
+
+
+def adopt_page(html, active, note=""):
+    """For generated pages with their own header (analytics): drop it, add shared nav + theme."""
+    html = re.sub(r"<header>.*?</header>", "", html, count=1, flags=re.S)
+    return inject_nav(html, active, note)
+
+
 def inject_nav(html, active, note=""):
     """Insert the shared nav right after <body>; idempotent."""
     if NAV_MARK in html:
         html = re.sub(re.escape(NAV_MARK) + r".*?</nav>", "", html, count=1, flags=re.S)
     m = re.search(r"<body[^>]*>", html, re.I)
     if not m:
-        return nav_html(active, note) + html
-    return html[:m.end()] + "\n" + nav_html(active, note) + "\n" + html[m.end():]
+        html = nav_html(active, note) + html
+    else:
+        html = html[:m.end()] + "\n" + nav_html(active, note) + "\n" + html[m.end():]
+    return apply_theme(html)          # v2.5: same fonts on every page
 
 
-def render_all(output_dir=None):
+def _load_awards():
+    try:
+        with open(config.AWARDS_DB_PATH, encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:
+        return []
+
+
+def render_all(output_dir=None, items=None, scrape=False):
+    """Render static tabs + live panels. items = award store; scrape = refresh tech signals."""
+    import tech_intel
+    from datetime import datetime
     output_dir = output_dir or config.OUTPUT_DIR
     os.makedirs(output_dir, exist_ok=True)
+    items = items if items is not None else _load_awards()
+    db = tech_intel.update(scrape_now=scrape)
+    stamp = datetime.now().strftime("%Y-%m-%d %H:%M")
     written = []
     for key, label, href, src in TABS:
         if not src:
@@ -82,12 +183,20 @@ def render_all(output_dir=None):
             continue
         with open(path, encoding="utf-8") as fh:
             html = fh.read()
-        html = inject_nav(html, key, note="REFERENCE REPORT · NOT LIVE DATA")
+        try:
+            if key == "technology":
+                html = tech_intel.inject_technology(html, db, stamp)
+            elif key == "bids":
+                html = tech_intel.inject_bid_matrix(html, items, stamp)
+        except Exception as exc:
+            log.warning("Live panel for %s failed (%s) - publishing report without it", label, exc)
+        html = inject_nav(html, key, note="REPORT: STATIC · LIVE PANELS: " + stamp)
         out = os.path.join(output_dir, href)
         with open(out, "w", encoding="utf-8") as fh:
             fh.write(html)
         written.append(out)
-    log.info("Rendered %d static tab(s): %s", len(written), ", ".join(os.path.basename(w) for w in written))
+    log.info("Rendered %d tab(s) with live panels: %s", len(written),
+             ", ".join(os.path.basename(w) for w in written))
     return written
 
 

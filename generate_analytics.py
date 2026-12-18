@@ -45,6 +45,8 @@ def render(items, output_path=None):
                           "generated": datetime.now().strftime("%Y-%m-%d %H:%M")},
                          ensure_ascii=False).replace("</", "<\\/")
     html = TEMPLATE.replace("__ANALYTICS_DATA__", payload)
+    import generate_pages                                   # v2.5: shared top bar + fonts
+    html = generate_pages.adopt_page(html, "analytics")
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as fh:
         fh.write(html)
@@ -193,3 +195,5 @@ if __name__ == "__main__":
 # v2.1 patch applied
 
 # v2.3 patch applied
+
+# v2.5 patch applied

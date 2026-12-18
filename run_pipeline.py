@@ -82,7 +82,7 @@ def run(scrape=True):
 
     out = generate_dashboard.render(enrich.visible(merged))   # noise hidden from feed
     generate_analytics.render(merged)                          # Phase B: analytics.html
-    generate_pages.render_all()                                 # v2.3: static tabs
+    generate_pages.render_all(items=merged, scrape=scrape)                                 # v2.3: static tabs
     log.info("Pipeline complete -> %s", out)
     return out
 
