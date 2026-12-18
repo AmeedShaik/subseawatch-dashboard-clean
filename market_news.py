@@ -220,13 +220,22 @@ UI = r"""<style>
 .swm .m{color:var(--text-faint,#6f8a91);font-size:11px;margin-top:3px}.swm .cat{font-size:10px;letter-spacing:1px;border:1px solid var(--line,#1d2a2f);padding:1px 6px;margin-right:6px;color:var(--text-dim,#7c9290)}
 .swm .co{font-size:10px;border:1px solid var(--line,#1d2a2f);padding:0 5px;margin-left:4px}.swm .top{border-left:3px solid var(--teal,#2dd4bf);padding:8px 12px;margin-bottom:12px}
 .swm .top .it{grid-template-columns:96px 1fr;border-top:0;padding:4px 0}.swm .more{margin-top:10px}
+/* v2.10 side-by-side layout */
+.swm-cols{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:18px;align-items:start}
+.swm-cols>.card{margin:0}
+.swm-cols .swm{margin:0;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto;scrollbar-width:thin;box-sizing:border-box}
+.swm-cols .swm .it,.swm-cols .swm .top .it{grid-template-columns:1fr;gap:2px;padding:9px 0}
+.swm-cols .swm .top .it{padding:5px 0}
+.swm-cols .swm .d{font-size:11px}
+.swm-cols .swm input{min-width:0;width:100%;flex:1 1 100%}
+@media(max-width:1100px){.swm-cols{grid-template-columns:1fr}.swm-cols .swm{position:static;max-height:none;margin-top:18px}}
 @media(max-width:600px){.swm .it{grid-template-columns:1fr;gap:2px}}
 </style>
 <script>
 (function(){
 const M=window.SW_MARKET||{items:[]};const fl=document.getElementById('feedList');
 const host=fl?(fl.closest('.card')||fl.parentNode):null;const root=document.createElement('section');root.className='swm';root.id='swMarket';
-if(host&&host.parentNode)host.parentNode.insertBefore(root,host.nextSibling);else(document.querySelector('.wrap')||document.body).appendChild(root);
+if(host&&host.parentNode){const cols=document.createElement('div');cols.className='swm-cols';host.parentNode.insertBefore(cols,host);cols.appendChild(host);cols.appendChild(root);}else(document.querySelector('.wrap')||document.body).appendChild(root);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ago=d=>Math.floor((new Date()-new Date(d+'T00:00:00Z'))/864e5);
 const COL={"TechnipFMC":"#2dd4bf","SLB / OneSubsea":"#60a5fa","Baker Hughes":"#a78bfa","Subsea7":"#f59e0b","Saipem":"#f472b6"};
