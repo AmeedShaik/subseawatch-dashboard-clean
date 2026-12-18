@@ -80,6 +80,8 @@ def run(scrape=True):
     merged = enrich.enrich(merged, use_ai=os.getenv("AI_CLASSIFY", "0") == "1")
     store.save_db(merged)
 
+    import market_news                     # v2.9
+    market_news.update(scrape_now=scrape)
     out = generate_dashboard.render(enrich.visible(merged))   # noise hidden from feed
     generate_analytics.render(merged)                          # Phase B: analytics.html
     generate_pages.render_all(items=merged, scrape=scrape)                                 # v2.3: static tabs

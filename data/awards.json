@@ -5498,7 +5498,7 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "award",
-    "confidence": 0.9,
+    "confidence": 0.95,
     "scope_type": "SPS",
     "value_usd_m": null,
     "quarter": "2025-Q4",
@@ -5906,8 +5906,13 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSG9BdG5pNEx1WFM0ejhJaDVXaTNEUGlRR19XRHBGakdaNlloTFBJNXlkWC0zeGxXWkhNdGFTbmxsV0RfaXRLNFN1QTFOZ2R0X3NqZnpwS2ZLWFlkSW9nVnhmMlpfV0Q0aXRaV05qSG43ZkpJYldGNlI0dmpFa3hCUXVoTm96QzZCejdEenV0Y05zZnZ0OFVaeEczNA?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)",
     "kind": "award",
+<<<<<<< HEAD
     "confidence": 0.9,
     "scope_type": "SPS",
+=======
+    "confidence": 0.99,
+    "scope_type": "Other",
+>>>>>>> 27a4d23 (v2.9: TechnipFMC labels + worldwide subsea market news)
     "value_usd_m": null,
     "quarter": "2025-Q3",
     "review": false,

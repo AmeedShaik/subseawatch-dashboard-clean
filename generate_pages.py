@@ -153,7 +153,8 @@ def inject_nav(html, active, note=""):
         html = nav_html(active, note) + html
     else:
         html = html[:m.end()] + "\n" + nav_html(active, note) + "\n" + html[m.end():]
-    return apply_theme(html)          # v2.5: same fonts on every page
+    import sw_labels                     # v2.9: FTI -> TechnipFMC on every page
+    return sw_labels.relabel(apply_theme(html))
 
 
 def _load_awards():
