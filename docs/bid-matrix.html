@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>TechnipFMC — Regional Bid Strategy Matrix</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #07111F;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #E2E8F0;
+    min-height: 100vh;
+  }
+
+  /* HEADER */
+  .header {
+    background: linear-gradient(135deg, #0D1F35 0%, #07111F 100%);
+    border-bottom: 1px solid rgba(245,166,35,0.25);
+    padding: 24px 28px 20px;
+  }
+  .header-eyebrow { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+  .eyebrow-label { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: #F5A623; font-weight: 700; }
+  .eyebrow-div { width: 1px; height: 12px; background: rgba(245,166,35,0.3); }
+  .eyebrow-sub { font-size: 11px; color: #64748B; letter-spacing: 0.08em; }
+  .header-title { font-size: 22px; font-weight: 700; color: #F8FAFC; letter-spacing: -0.02em; }
+  .header-sub { font-size: 13px; color: #94A3B8; margin-top: 4px; }
+
+  /* TABS */
+  .tabs {
+    display: flex; gap: 0; overflow-x: auto; padding: 0 28px;
+    background: #0A1828; border-bottom: 1px solid rgba(255,255,255,0.07);
+    scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    background: none; border: none; cursor: pointer;
+    padding: 14px 18px 12px;
+    border-bottom: 2px solid transparent;
+    color: #64748B; font-size: 13px; font-weight: 400;
+    white-space: nowrap; transition: all 0.2s;
+    font-family: inherit;
+  }
+  .tab.active { font-weight: 700; }
+
+  /* BODY */
+  .body { padding: 24px 28px; display: flex; flex-direction: column; gap: 20px; }
+
+  /* REGION HEADER */
+  .region-header {
+    display: flex; align-items: flex-start; justify-content: space-between;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .region-name { font-size: 20px; font-weight: 700; }
+  .region-tag { font-size: 13px; color: #94A3B8; margin-top: 3px; }
+  .operators-badge { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .op-label { font-size: 11px; color: #475569; text-transform: uppercase; letter-spacing: 0.08em; margin-right: 2px; }
+  .op-pill {
+    background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px; padding: 3px 10px;
+    font-size: 11px; color: #94A3B8; font-weight: 500;
+  }
+
+  /* POSITION CARD */
+  .position-card {
+    background: #0D1F35; border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.07);
+    padding: 14px 18px;
+    display: flex; gap: 12px; align-items: flex-start;
+  }
+  .position-icon { font-size: 18px; margin-top: 1px; flex-shrink: 0; }
+  .position-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #475569; margin-bottom: 4px; font-weight: 700; }
+  .position-text { font-size: 13px; color: #CBD5E1; line-height: 1.6; }
+
+  /* THREAT GRID */
+  .threat-grid {
+    background: #0D1F35; border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.07); overflow: hidden;
+  }
+  .threat-header {
+    display: grid; grid-template-columns: 1.4fr 0.8fr 1fr;
+    background: #07111F; border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 10px 20px;
+  }
+  .threat-header-cell { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #475569; }
+  .threat-header-cell.center { text-align: center; }
+  .threat-row {
+    display: grid; grid-template-columns: 1.4fr 0.8fr 1fr;
+    padding: 13px 20px; align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: background 0.2s;
+  }
+  .threat-row:last-child { border-bottom: none; }
+  .comp-name-cell { font-size: 13px; font-weight: 600; }
+  .comp-sub-cell { font-size: 11px; color: #475569; margin-top: 2px; }
+  .threat-score-cell { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .dots { display: flex; gap: 4px; align-items: center; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.12); }
+  .score-label { font-size: 11px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
+  .note-cell { font-size: 12px; color: #64748B; line-height: 1.5; padding-left: 8px; }
+
+  /* CAPABILITY GRID */
+  .cap-grid {
+    background: #0D1F35; border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.07); overflow: hidden;
+  }
+  .cap-header {
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+    background: #07111F; border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 10px 20px;
+  }
+  .cap-header-cell { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #475569; }
+  .cap-header-cell.center { text-align: center; }
+  .cap-row {
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+    padding: 14px 20px; align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: background 0.2s;
+  }
+  .cap-row:last-child { border-bottom: none; }
+  .dim-name { font-size: 13px; font-weight: 600; color: #CBD5E1; }
+  .dim-sub  { font-size: 11px; color: #475569; margin-top: 2px; }
+  .score-cell { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .gap-tag { font-size: 10px; font-weight: 700; }
+
+  /* PANELS */
+  .panel { border-radius: 12px; padding: 18px 20px; }
+  .panel-label {
+    font-size: 12px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.1em; margin-bottom: 12px;
+  }
+  .panel-items { display: flex; flex-direction: column; gap: 8px; }
+  .panel-item { display: flex; gap: 10px; align-items: flex-start; }
+  .panel-bullet { font-size: 14px; margin-top: 1px; flex-shrink: 0; }
+  .panel-text { font-size: 13px; color: #CBD5E1; line-height: 1.6; }
+
+  .panel-edge { background: rgba(245,166,35,0.06); border: 1px solid rgba(245,166,35,0.2); }
+  .panel-warn { background: rgba(239,68,68,0.05); border: 1px solid rgba(239,68,68,0.18); }
+  .panel-win {
+    background: linear-gradient(135deg, #0D2940 0%, #071828 100%);
+    border: 1px solid rgba(45,212,191,0.25);
+  }
+  .win-text { font-size: 14px; color: #E2E8F0; line-height: 1.7; font-weight: 500; }
+
+  /* LEGEND */
+  .legend {
+    display: flex; gap: 20px; flex-wrap: wrap;
+    border-top: 1px solid rgba(255,255,255,0.07); padding-top: 16px;
+    align-items: center;
+  }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  .legend-dot { width: 8px; height: 8px; border-radius: 50%; }
+  .legend-label { font-size: 11px; color: #475569; }
+  .legend-footer { margin-left: auto; font-size: 11px; color: #334155; }
+
+  @media (max-width: 600px) {
+    .header { padding: 18px 16px 16px; }
+    .tabs { padding: 0 8px; }
+    .body { padding: 16px; gap: 16px; }
+    .threat-header, .threat-row { grid-template-columns: 1.2fr 0.8fr; padding: 10px 12px; }
+    .cap-header, .cap-row { grid-template-columns: 1fr 1fr 1fr; padding: 10px 12px; }
+    .note-cell { display: none; }
+    .legend-footer { display: none; }
+  }
+</style>
+</head>
+<body>
+<!--sw-nav--><style>.sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px ui-monospace,Consolas,monospace;position:relative;z-index:1000}.sw-nav-brand{font:700 14px Georgia,serif;color:#d7e3e6;margin-right:12px;letter-spacing:.5px}.sw-nav-brand b{color:#2dd4bf}.sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}.sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}.sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}.sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}</style><nav class="sw-nav" aria-label="SUBSEAWATCH sections"><span class="sw-nav-brand">SUBSEA<b>WATCH</b></span><a href="index.html" class="sw-nav-a">NEWS FEED</a><a href="analytics.html" class="sw-nav-a">ANALYTICS</a><a href="technology.html" class="sw-nav-a">TECHNOLOGY</a><a href="bid-matrix.html" class="sw-nav-a sw-on" aria-current="page">BID MATRIX</a><span class="sw-nav-note">REFERENCE REPORT · NOT LIVE DATA</span></nav>
+
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-eyebrow">
+    <span class="eyebrow-label">Bid Intelligence</span>
+    <div class="eyebrow-div"></div>
+    <span class="eyebrow-sub">SUBSEA EPCI / iEPCI — REGIONAL VIEW</span>
+  </div>
+  <div class="header-title">TechnipFMC — Regional Bid Strategy Matrix</div>
+  <div class="header-sub">Competitive threat by region · TFMC differentiators · Regional win conditions</div>
+</div>
+
+<!-- TABS -->
+<div class="tabs" id="tabs"></div>
+
+<!-- BODY -->
+<div class="body" id="body"></div>
+
+<script>
+const THREAT_LABELS = ["","Minimal","Limited","Moderate","Strong","Dominant"];
+const THREAT_COLORS = ["","#475569","#f97316","#eab308","#22c55e","#ef4444"];
+
+const COMP_META = {
+  SLB:  { full:"SLB / OneSubsea",  color:"#00B8D9" },
+  BKR:  { full:"Baker Hughes",      color:"#2DD4BF" },
+  SPM:  { full:"Saipem",            color:"#F59E0B" },
+  S7:   { full:"Subsea 7",          color:"#A78BFA" },
+  AKSO: { full:"Aker Solutions",    color:"#34D399" },
+  MDR:  { full:"McDermott",         color:"#FB923C" },
+};
+
+const TFMC_SCORES = { iEPCI:5, SPS:5, SURF:4, Installation:4, Services:4, Digital:4, Financial:4 };
+const TFMC_NOTES  = {
+  iEPCI:"Pioneer — only player with fully integrated SPS+SURF+LOF under one P&L and one contract",
+  SPS:"Full tree, manifold, controls, umbilical terminations — Subsea 2.0 standardisation",
+  SURF:"Technip heritage, pipelay + flexibles factory (Le Trait), strong deepwater track record",
+  Installation:"Deep Energy, North Ocean 102, Wellservicer — mid-tier fleet, supplemented by charters",
+  Services:"iComplete, life-of-field, brownfield interventions, riser lifecycle",
+  Digital:"Schilling robotics, Genesis design, remote monitoring, digital twin programs",
+  Financial:"~$8B revenue, strong order intake, improving margins post-spin of Technip Energies",
+};
+const DIMS = [
+  { key:"iEPCI",        label:"iEPCI / Integration" },
+  { key:"SPS",          label:"Subsea Production Systems" },
+  { key:"SURF",         label:"SURF / Flexibles" },
+  { key:"Installation", label:"Marine Installation" },
+  { key:"Services",     label:"Life-of-Field / Services" },
+  { key:"Digital",      label:"Technology / Digital" },
+  { key:"Financial",    label:"Financial Strength" },
+];
+const SCORE_LABELS = ["","Minimal","Limited","Moderate","Strong","Best-in-Class"];
+const SCORE_COLORS = ["","#ef4444","#f97316","#eab308","#22c55e","#34d399"];
+const TFMC_COLOR   = "#F5A623";
+
+const COMP_SCORES = {
+  SLB:  { iEPCI:3, SPS:5, SURF:4, Installation:4, Services:5, Digital:5, Financial:5 },
+  BKR:  { iEPCI:2, SPS:4, SURF:2, Installation:2, Services:4, Digital:4, Financial:5 },
+  SPM:  { iEPCI:3, SPS:1, SURF:5, Installation:5, Services:3, Digital:3, Financial:3 },
+  S7:   { iEPCI:3, SPS:2, SURF:5, Installation:5, Services:4, Digital:3, Financial:4 },
+  AKSO: { iEPCI:2, SPS:4, SURF:3, Installation:2, Services:4, Digital:4, Financial:3 },
+  MDR:  { iEPCI:2, SPS:1, SURF:4, Installation:4, Services:2, Digital:3, Financial:2 },
+};
+
+const REGIONS = [
+  {
+    name:"Norway / North Sea",
+    shortName:"NOR",
+    color:"#00B8D9",
+    primaryRival:"S7",
+    tagline:"Equinor-Led · Local Content Intensive · Mature Basin",
+    tfmcPosition:"Strong — Technip and FMC legacy deeply rooted on the NCS; local engineering hubs in Stavanger and Kongsberg underpin local content compliance and field execution.",
+    operators:["Equinor","Aker BP","TotalEnergies","Shell","ConocoPhillips"],
+    threats:[
+      { id:"AKSO", threat:5, note:"Home ground — deepest Equinor relationships, Omni SPS standardisation, Norwegian local workforce" },
+      { id:"S7",   threat:5, note:"HQ in Stavanger; Borealis/Arctic vessels home-ported; preferred SURF partner for Equinor NCS" },
+      { id:"SLB",  threat:4, note:"Cameron SPS strong; Delfi digital platform resonates with Equinor's digitalisation agenda" },
+      { id:"BKR",  threat:3, note:"Vetco heritage on NCS — WH/XT incumbent positions but limited full EPCI track record in Norway" },
+      { id:"SPM",  threat:1, note:"Minimal Norwegian footprint; not preferred for local content or regulatory familiarity" },
+      { id:"MDR",  threat:1, note:"No relevant Norwegian North Sea presence" },
+    ],
+    tfmcEdge:[
+      "Technip's long NCS heritage — Asgard, Johan Sverdrup, Ormen Lange references are landmark credentials",
+      "FMC Kongsberg legacy provides local SPS manufacturing credibility and Norwegian content compliance",
+      "Subsea 2.0 standardisation directly answers Equinor's NCS cost-reduction agenda — quantify CAPEX savings in bid",
+      "iEPCI single-contract model reduces Equinor's supplier management complexity on complex brownfield tie-backs",
+      "TFMC's Stavanger and Oslo footprint demonstrates genuine in-country commitment vs fly-in/fly-out competitors",
+    ],
+    watchOut:[
+      "AKSO + Subsea 7 alliance bids are structurally dominant on purely Norwegian projects — local preference is very real",
+      "Equinor's Supplier Development Programme actively measures local content percentages — any slip gets scored against TFMC",
+      "Norwegian labour law and HSE standards are exceptionally strict — any incident involving TFMC's non-Norwegian personnel gets amplified",
+      "Equinor may split SPS and SURF specifically to support AKSO and S7 separately as strategic regional suppliers",
+    ],
+    winCondition:"Lead with Stavanger/Kongsberg presence, quantified local content percentage, and the full NCS reference list. Subsea 2.0 standardisation is the cost and schedule answer to Norway's inflationary environment. The iEPCI contract model maps directly onto Equinor's supplier simplification strategy — stress single P&L, one project manager, no interface disputes.",
+  },
+  {
+    name:"Brazil / Deepwater Americas",
+    shortName:"BRZ",
+    color:"#34D399",
+    primaryRival:"SPM",
+    tagline:"Petrobras Pre-Salt · Ultra-Deepwater · iEPCI Birthplace",
+    tfmcPosition:"Very Strong — TFMC pioneered the iEPCI model in Brazil; Rio de Janeiro engineering hub and local SPS assembly provide the strongest local content position of any integrated contractor.",
+    operators:["Petrobras","Shell Brasil","TotalEnergies Brasil","Equinor Brasil","CNOOC Brasil"],
+    threats:[
+      { id:"SPM",  threat:5, note:"Castorone regularly deployed; Saipem Brasil entity; long TotalEnergies and Eni pre-salt relationship" },
+      { id:"S7",   threat:4, note:"Seven Borealis and vessels frequently in-country; active in Buzios and Mero SURF scopes" },
+      { id:"SLB",  threat:4, note:"Growing Petrobras SPS presence; Subsea 7 alliance gives SURF coverage; Delfi digital is attractive" },
+      { id:"BKR",  threat:3, note:"Vetco WH strong in Brazil; some SPS but not full EPCI track record at deepwater scale" },
+      { id:"AKSO", threat:2, note:"Limited Brazil footprint relative to North Sea home market" },
+      { id:"MDR",  threat:1, note:"GoM-heavy; not a primary Brazil player" },
+    ],
+    tfmcEdge:[
+      "TFMC is the pioneer of iEPCI in Brazil — Mero, Buzios tie-back, and pre-salt references are unmatched by any integrated competitor",
+      "Local content: TFMC's Brazilian entity, local SPS assembly capability, and supply chain directly meet Petrobras Conteudo Local requirements",
+      "Ultra-deepwater (2,000m+) track record for pre-salt field architectures is best-in-class among integrated contractors",
+      "iEPCI model compresses Petrobras FEED-to-FID timeline — critical for their aggressive 2030 production growth targets",
+      "TFMC's Rio de Janeiro engineering and project management teams reduce cost and time-zone coordination vs competitors operating from Europe",
+    ],
+    watchOut:[
+      "Saipem's fleet scale and long Brazilian presence make them formidable on SURF-heavy or large pipelay scopes",
+      "Conteudo Local requirements penalise TFMC heavily if local manufacturing ratios slip — monitor continuously",
+      "Petrobras may split SPS and SURF contracts to diversify supply chain — the iEPCI value case must be re-proven on every bid",
+      "Chinese contractors (COOEC) are growing Brazilian presence — may undercut on straight installation day-rate",
+    ],
+    winCondition:"Own the pioneer narrative — TFMC invented iEPCI for Petrobras and that history compounds with every additional pre-salt reference. Quantify Subsea 2.0 CAPEX savings across Petrobras' 50+ planned tree count on Buzios Phase 6+. Local content compliance and the Rio engineering hub are non-negotiable differentiators. Frame every competing bid as a step back from the model Petrobras itself helped create.",
+  },
+  {
+    name:"West Africa",
+    shortName:"WAF",
+    color:"#F59E0B",
+    primaryRival:"SPM",
+    tagline:"TotalEnergies and Eni Deepwater · Angola and Nigeria",
+    tfmcPosition:"Established — strong Angola and Nigeria presence; Technip SURF legacy on Blocks 17/31 and FMC SPS installed base across TotalEnergies and Eni portfolios provide solid incumbent footing.",
+    operators:["TotalEnergies","Eni","Shell","CNOOC","BP Angola","NGAS"],
+    threats:[
+      { id:"SPM",  threat:5, note:"Historically dominant — Castorone and FDS2 regularly deployed; deep TotalEnergies and Eni Angola relationships; local entities" },
+      { id:"S7",   threat:4, note:"Active on Blocks 17/32 SURF history with TotalEnergies; Seven Borealis regular deployments in-region" },
+      { id:"SLB",  threat:4, note:"Extensive WAF operational footprint; OneSubsea SPS strong where Cameron installed base exists in Angola" },
+      { id:"BKR",  threat:3, note:"WH/XT presence especially in Nigeria; less dominant on full EPCI but WH services pull-through is real" },
+      { id:"MDR",  threat:2, note:"Sporadic WAF construction presence; not a primary regional market" },
+      { id:"AKSO", threat:1, note:"Minimal dedicated WAF EPCI capability or local presence" },
+    ],
+    tfmcEdge:[
+      "Integrated SPS + SURF under TFMC avoids TotalEnergies managing Saipem (SURF) and a separate SPS vendor simultaneously",
+      "TFMC's deepwater flexible pipe capability from the Le Trait factory is critical for WAF deepwater field architectures where flexible risers dominate",
+      "TFMC entities in Angola and Nigeria support local hiring, in-country value compliance, and national content requirements",
+      "Brownfield and tie-back market in mature Blocks 17/31/32 is growing — TFMC's iComplete life-of-field model captures this opportunity exclusively",
+      "Subsea 2.0 standardisation aligns with TotalEnergies' LEAP cost-reduction program across the entire WAF portfolio",
+    ],
+    watchOut:[
+      "Saipem's political and commercial relationships in Angola and Nigeria are decades deep — hard to displace on merit alone; engage at senior level early",
+      "Chinese contractor presence (COOEC, CNOOC Engineering) growing rapidly — may undercut on day-rate for straight installation scope",
+      "TotalEnergies can split SPS and SURF deliberately to manage Saipem concentration risk — iEPCI value case must be quantified explicitly",
+      "National content laws (Angolan Decree 127/03, Nigerian NCDMB) require genuine local employment and manufacturing — document carefully",
+    ],
+    winCondition:"Position as the fully integrated alternative to the Saipem/SPS-vendor split that TotalEnergies currently manages. TotalEnergies' LEAP and TFMC's Subsea 2.0 are aligned — make that alignment explicit with CAPEX numbers. For brownfield tie-backs in the mature blocks, iComplete is the only cradle-to-grave service offering in the market. Engage national oil company partners (Sonangol, NNPC) early for content sponsorship.",
+  },
+  {
+    name:"Gulf of Mexico",
+    shortName:"GoM",
+    color:"#A78BFA",
+    primaryRival:"SLB",
+    tagline:"Chevron, Shell and BP Ultra-Deepwater · Brownfield Growth",
+    tfmcPosition:"Competitive — FMC SPS installed base in GoM is the largest of any SPS manufacturer; Schilling robotics leads subsea intervention; iEPCI penetration growing on new deepwater tie-backs.",
+    operators:["Chevron","Shell","BP","Equinor GoM","Murphy Oil","CNOOC Nexen"],
+    threats:[
+      { id:"SLB",  threat:5, note:"Cameron SPS dominates GoM installed base — incumbent WH/XT position on nearly every major field; Delfi strong with Shell and BP" },
+      { id:"BKR",  threat:4, note:"Vetco deeply embedded in legacy GoM wellheads; strong Chevron and Murphy relationships; switching cost is real" },
+      { id:"MDR",  threat:4, note:"US-flag vessel capability; DLV2000 and Amazon for GoM installation; cost-competitive on rigid pipeline scope" },
+      { id:"S7",   threat:3, note:"Active GoM SURF work; Seven Oceans regular deployment but less dominant than in North Sea or Brazil" },
+      { id:"SPM",  threat:2, note:"Sporadic GoM presence; not a primary market; fleet not home-ported in region" },
+      { id:"AKSO", threat:1, note:"No meaningful US Gulf of Mexico footprint or local entity" },
+    ],
+    tfmcEdge:[
+      "FMC's GoM SPS heritage is the largest installed base in the region — drives brownfield service and intervention pull-through at scale",
+      "Schilling Robotics (TFMC) is the GoM market leader for subsea tooling and intervention — no competitor matches depth of capability",
+      "iEPCI integration advantage on complex deepwater tie-backs where Chevron/Shell seek to compress development cycle from FEED to first oil",
+      "TFMC's Subsea 2.0 standardised tie-back solutions directly address GoM operators' drive to reduce per-barrel development cost on stranded accumulations",
+      "No Jones Act exposure on TFMC's subsea scope — vessel and tooling strategy is optimised for GoM regulatory environment",
+    ],
+    watchOut:[
+      "SLB/Cameron's GoM installed base is enormous — incumbent advantage on SPS upgrades, interventions, and brownfield modifications is very difficult to break",
+      "McDermott's Jones Act-compliant US-flagged vessels give regulatory preference on certain inshore and shallow scopes",
+      "Baker Hughes' Vetco technology is embedded in legacy GoM wellhead equipment — operator switching cost to TFMC SPS on brownfield work is a real barrier",
+      "Chevron Anchor/Whale class is the prime new deepwater opportunity — SLB will compete aggressively; win/loss here sets the tone for 5 years",
+    ],
+    winCondition:"Use FMC's GoM installed base as the launchpad. Push Schilling intervention and brownfield iEPCI packages as the most capital-efficient path for operators unlocking stranded GoM accumulations. For new deepwater fields (Anchor, Whale class), the iEPCI schedule compression and single-contract risk transfer argument is strongest with Chevron's FID-driven culture. Lock in Schilling as the preferred intervention tool early to create stickiness across the full lifecycle.",
+  },
+  {
+    name:"Middle East and Asia Pacific",
+    shortName:"MEA",
+    color:"#FB923C",
+    primaryRival:"MDR",
+    tagline:"Saudi Aramco, ADNOC and Petronas · Offshore Gas Growth",
+    tfmcPosition:"Growing — FMC SPS presence in Malaysia (Petronas) and Australia (Woodside) provides an Asia Pacific base; ME footprint is early-stage but Subsea 2.0 standardisation and ADNOC gas development create clear entry points.",
+    operators:["Saudi Aramco","ADNOC","QatarEnergy","Petronas","Woodside","INPEX"],
+    threats:[
+      { id:"BKR",  threat:5, note:"Decades-deep Saudi Aramco and ADNOC relationships at government level; major Vetco WH/XT installed base across the Gulf" },
+      { id:"MDR",  threat:5, note:"Home market for MDR — Saudi Aramco relationship foundational; Jebel Ali fabrication yard; ME-optimised fleet" },
+      { id:"SLB",  threat:4, note:"SLB's ME operational presence is massive; government-level Saudi Aramco and ADNOC partnerships beyond commercial" },
+      { id:"SPM",  threat:3, note:"ME offshore construction history with Saudi Aramco; less dominant post-financial restructuring but still present" },
+      { id:"S7",   threat:2, note:"Asia Pacific growing (Australia LNG) but not a dominant Middle East player" },
+      { id:"AKSO", threat:2, note:"Limited ME/APAC dedicated presence or major installed base" },
+    ],
+    tfmcEdge:[
+      "FMC's established SPS presence in Malaysia (Petronas EPCC references) and Australia (Woodside) provides an APAC reference base to build from",
+      "Subsea 2.0 standardisation directly supports Saudi Aramco's Vendor Development Program and ADNOC's cost-reduction mandates",
+      "iEPCI model is compelling for ADNOC's offshore gas deepening program — reduces contractor management complexity for a rapidly scaling operator",
+      "Qatar's North Field LNG expansion creates large-scale umbilical and SURF opportunities where TFMC's integrated scope is a clear advantage",
+      "TFMC's Subsea 2.0 aligns well with Petronas' RAPID and CARIGALI subsea cost-out programs — growing deepwater pipeline in Malaysia and Brunei",
+    ],
+    watchOut:[
+      "MDR and BKR have relationships built over decades with Saudi Aramco — access and senior-level advocacy matter enormously and cannot be shortcut",
+      "In-Country Value (ICV) requirements in UAE and Saudi Arabia require genuine localisation programs — not token compliance; build the plan before bidding",
+      "ADNOC's offshore development is transitioning from shallow to deepwater — early positioning now (FEED, pre-FEED awards) determines who wins EPCI later",
+      "Chinese NOC contractors (COOEC, ZPMC) are aggressively entering ME offshore market, particularly through CNOOC relationships in the UAE",
+    ],
+    winCondition:"Lead with Subsea 2.0 standardisation as the direct cost answer to ME operators' value engineering mandates — translate into AED/SAR savings per well. Build ICV programs proactively with local entities before the bid cycle opens. In APAC, leverage Petronas and Woodside SPS reference base and pitch integrated iEPCI as the natural deepwater evolution as Malaysia and Australia move into more complex fields. Qatar's North Field expansion is the single largest near-term opportunity — position now.",
+  },
+];
+
+let current = 0;
+
+function dots(score, color) {
+  return Array.from({length:5}, (_,i) =>
+    `<div class="dot" style="background:${i<score?color:'rgba(255,255,255,0.12)'}"></div>`
+  ).join('');
+}
+
+function render() {
+  const r = REGIONS[current];
+
+  document.getElementById('tabs').innerHTML = REGIONS.map((reg,i) =>
+    `<button class="tab${i===current?' active':''}" data-i="${i}"
+      style="color:${i===current?reg.color:'#64748B'};border-bottom-color:${i===current?reg.color:'transparent'}"
+    >${reg.shortName}</button>`
+  ).join('');
+
+  const opPills = r.operators.map(o => `<span class="op-pill">${o}</span>`).join('');
+
+  const threatRows = r.threats.map(t => {
+    const meta = COMP_META[t.id];
+    const bg = t.threat >= 5 ? 'rgba(239,68,68,0.04)'
+             : t.threat >= 4 ? 'rgba(234,179,8,0.03)'
+             : t.threat <= 2 ? 'rgba(34,197,94,0.02)' : 'transparent';
+    return `
+      <div class="threat-row" style="background:${bg}">
+        <div>
+          <div class="comp-name-cell" style="color:${meta.color}">${meta.full}</div>
+          <div class="comp-sub-cell">${t.id}</div>
+        </div>
+        <div class="threat-score-cell">
+          <div class="dots">${dots(t.threat, THREAT_COLORS[t.threat])}</div>
+          <span class="score-label" style="color:${THREAT_COLORS[t.threat]}">${THREAT_LABELS[t.threat]}</span>
+        </div>
+        <div class="note-cell">${t.note}</div>
+      </div>`;
+  }).join('');
+
+  const rival     = COMP_META[r.primaryRival];
+  const rivalScores = COMP_SCORES[r.primaryRival];
+
+  const capRows = DIMS.map(({key, label}) => {
+    const ts = TFMC_SCORES[key], cs = rivalScores[key], delta = ts - cs;
+    const bg = delta < 0 ? 'rgba(239,68,68,0.04)' : delta > 0 ? 'rgba(34,197,94,0.03)' : 'transparent';
+    const gapTag = delta > 0
+      ? `<span class="gap-tag" style="color:#22c55e">&#9650; TFMC</span>`
+      : delta < 0
+      ? `<span class="gap-tag" style="color:#ef4444">&#9660; Gap</span>`
+      : '';
+    return `
+      <div class="cap-row" style="background:${bg}">
+        <div><div class="dim-name">${key}</div><div class="dim-sub">${label}</div></div>
+        <div class="score-cell">
+          <div class="dots">${dots(ts, TFMC_COLOR)}</div>
+          <span class="score-label" style="color:${SCORE_COLORS[ts]}">${SCORE_LABELS[ts]}</span>
+        </div>
+        <div class="score-cell">
+          <div class="dots">${dots(cs, rival.color)}</div>
+          <div style="display:flex;align-items:center;gap:6px">
+            <span class="score-label" style="color:${SCORE_COLORS[cs]}">${SCORE_LABELS[cs]}</span>
+            ${gapTag}
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+
+  const edgeItems = r.tfmcEdge.map(e =>
+    `<div class="panel-item"><div class="panel-bullet" style="color:#F5A623">&#8594;</div><div class="panel-text">${e}</div></div>`
+  ).join('');
+
+  const warnItems = r.watchOut.map(w =>
+    `<div class="panel-item"><div class="panel-bullet" style="color:#f87171">!</div><div class="panel-text">${w}</div></div>`
+  ).join('');
+
+  document.getElementById('body').innerHTML = `
+    <div class="region-header">
+      <div>
+        <div class="region-name" style="color:${r.color}">${r.name}</div>
+        <div class="region-tag">${r.tagline}</div>
+      </div>
+      <div class="operators-badge">
+        <span class="op-label">Key Operators</span>
+        ${opPills}
+      </div>
+    </div>
+
+    <div class="position-card">
+      <div class="position-icon">&#128205;</div>
+      <div>
+        <div class="position-label">TFMC Regional Position</div>
+        <div class="position-text">${r.tfmcPosition}</div>
+      </div>
+    </div>
+
+    <div class="cap-grid">
+      <div class="cap-header">
+        <div class="cap-header-cell">Capability</div>
+        <div class="cap-header-cell center" style="color:${TFMC_COLOR}">TechnipFMC</div>
+        <div class="cap-header-cell center" style="color:${rival.color}">${rival.full} (Primary Rival)</div>
+      </div>
+      ${capRows}
+    </div>
+
+    <div class="threat-grid">
+      <div class="threat-header">
+        <div class="threat-header-cell">Competitor</div>
+        <div class="threat-header-cell center">Regional Threat</div>
+        <div class="threat-header-cell">Regional Context</div>
+      </div>
+      ${threatRows}
+    </div>
+
+    <div class="panel panel-edge">
+      <div class="panel-label" style="color:#F5A623">&#10022; TFMC Bid Advantages &mdash; ${r.name}</div>
+      <div class="panel-items">${edgeItems}</div>
+    </div>
+
+    <div class="panel panel-warn">
+      <div class="panel-label" style="color:#f87171">&#9888; Watch Out &mdash; Regional Threats</div>
+      <div class="panel-items">${warnItems}</div>
+    </div>
+
+    <div class="panel panel-win">
+      <div class="panel-label" style="color:#2DD4BF">&#127919; Regional Win Condition</div>
+      <div class="win-text">${r.winCondition}</div>
+    </div>
+
+    <div class="legend">
+      ${[["Minimal","#ef4444"],["Limited","#f97316"],["Moderate","#eab308"],["Strong","#22c55e"],["Best-in-Class","#34d399"]]
+        .map(([l,col]) => `<div class="legend-item"><div class="legend-dot" style="background:${col}"></div><span class="legend-label">${l}</span></div>`)
+        .join('')}
+      <div class="legend-footer">For internal bid strategy use only</div>
+    </div>
+  `;
+
+  document.querySelectorAll('.tab').forEach(btn => {
+    btn.addEventListener('click', () => { current = +btn.dataset.i; render(); });
+  });
+}
+
+render();
+</script>
+</body>
+</html>
