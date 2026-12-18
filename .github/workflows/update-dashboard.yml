@@ -53,6 +53,7 @@ jobs:
         run: |
           cp output/dashboard.html docs/index.html
           cp output/analytics.html docs/analytics.html
+          cp output/technology.html output/bid-matrix.html docs/
           cp output/favicon.ico docs/favicon.ico || true
           touch docs/.nojekyll
 

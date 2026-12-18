@@ -81,12 +81,9 @@ def render(items, template_path=None, output_path=None):
     # inject a browser auto-refresh so the page reloads after each regeneration
     html = _inject_auto_refresh(html, config.AUTO_REFRESH_SECONDS)
 
-    # link to analytics page
-    nav = ('<a href="analytics.html" style="position:fixed;right:18px;bottom:18px;z-index:999;'
-           'background:#0f1619;color:#2dd4bf;border:1px solid #2dd4bf;padding:8px 14px;'
-           'font:11px ui-monospace,monospace;letter-spacing:2px;text-decoration:none">ANALYTICS →</a>')
-    if "analytics.html" not in html:
-        html = html.replace("</body>", nav + "\n</body>", 1)
+    # shared navigation bar (NEWS FEED / ANALYTICS / TECHNOLOGY / BID MATRIX)
+    import generate_pages
+    html = generate_pages.inject_nav(html, "feed")
 
     out_dir = os.path.dirname(output_path)
     os.makedirs(out_dir, exist_ok=True)
@@ -126,3 +123,5 @@ def main():
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname)s %(message)s")
     main()
+
+# v2.3 patch applied

@@ -24,6 +24,7 @@ import classify
 import store
 import generate_dashboard
 import generate_analytics
+import generate_pages
 import enrich
 
 # Prefer the upgraded fetcher (Scrapling stealth + adaptive) when available;
@@ -81,6 +82,7 @@ def run(scrape=True):
 
     out = generate_dashboard.render(enrich.visible(merged))   # noise hidden from feed
     generate_analytics.render(merged)                          # Phase B: analytics.html
+    generate_pages.render_all()                                 # v2.3: static tabs
     log.info("Pipeline complete -> %s", out)
     return out
 
@@ -109,3 +111,5 @@ if __name__ == "__main__":
     run(scrape=not args.no_scrape)
     if args.serve:
         serve(args.serve)
+
+# v2.3 patch applied

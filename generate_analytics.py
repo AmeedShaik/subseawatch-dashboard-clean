@@ -86,7 +86,7 @@ footer{color:var(--mut);font-size:11px;border-top:1px solid var(--line);margin-t
 @media(max-width:600px){.grid{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="logo">SUBSEA<b>WATCH</b></div><div class="sub">Analytics · market intelligence</div>
-<nav><a href="index.html">NEWS FEED</a><a class="on" href="analytics.html">ANALYTICS</a></nav></header>
+<nav><a href="index.html">NEWS FEED</a><a class="on" href="analytics.html">ANALYTICS</a><a href="technology.html">TECHNOLOGY</a><a href="bid-matrix.html">BID MATRIX</a></nav></header>
 <main>
 <div class="bar">
  <label>PERIOD</label><select id="period"><option value="4">Last 4 quarters</option><option value="8" selected>Last 8 quarters</option><option value="0">All</option></select>
@@ -191,3 +191,5 @@ if __name__ == "__main__":
     print(render(enrich.enrich(data, use_ai=False)))
 
 # v2.1 patch applied
+
+# v2.3 patch applied
