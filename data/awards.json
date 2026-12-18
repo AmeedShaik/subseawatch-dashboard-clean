@@ -72,7 +72,7 @@
     "n_sources": 1
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-10",
     "co": "BH",
     "operator": "—",
     "project": "Baker Hughes wins subsea pipe contract for South China Sea project",
@@ -93,6 +93,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObVNVZlBkLXhXT0FadXo1S0RFZGwwQUN1RlJ6cWRCQV9oaEFnbTBjZDV5NExpQVIwUTRKT0xLOEhwd0FjSFRzLTlMajVoR2dESE5hWXFUNUU2QTVFaEk0a3ZQbkhtV2k2MzZtOENGb2NvXzBoMmhrNWNjZzlSU1Iwb0J2LUlEVlpsUTJiRXZ2N1hPQlk5SXdqTlJYdG10WmFYdW1GVUNkci1CU0E1ODk5RGo5ZHJ3Vm5YTkNySExfV3lMeFZFb3c?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-12-04",
+    "co": "SLB",
+    "operator": "—",
+    "project": "SLB OneSubsea lands Timor-Leste subsea deal",
+    "region": "Asia Pacific",
+    "scope": "SLB OneSubsea lands Timor-Leste subsea deal - Splash247",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aR1ozd2FFb0QxM19Bd1JpNEFLUTFRRkI5bmtYNXBxLWl5SGpqcnYtVGw3V0pSREFJSWVhSzVDSEo5SzdacUhiaDczd1p5TWctWjlqeEkwVW96aGJwVjF3cUFDNlR1bkI2cWVNNXVsd2w1UFp0?oc=5",
+    "source": "SLB Newsroom (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.75,
+    "scope_type": "SPS",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aR1ozd2FFb0QxM19Bd1JpNEFLUTFRRkI5bmtYNXBxLWl5SGpqcnYtVGw3V0pSREFJSWVhSzVDSEo5SzdacUhiaDczd1p5TWctWjlqeEkwVW96aGJwVjF3cUFDNlR1bkI2cWVNNXVsd2w1UFp0?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
     "n_sources": 1
@@ -897,31 +923,27 @@
     "date": "2026-10-28",
     "co": "BH",
     "operator": "ENI",
-    "project": "Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s Cronos Gas Development",
-    "region": "Mediterranean",
-    "scope": "Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s Cronos Gas Development - Yahoo Finance",
+    "project": "Baker Hughes Wins Major Subsea Contract From Eni for Cronos Gas",
+    "region": "Global",
+    "scope": "Baker Hughes Wins Major Subsea Contract From Eni for Cronos Gas - Eastern Progress",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkRWZi1DaEdoS2F4aVU1VVg2ZUtSMlNNMHVhcFFLQzZRc0FJYXFuTnh4X2pWTWFnRnluSnBkSnE1c29aU0pMOFBiRm1QZWJRNzl2el9Nano1NmpfMzJIWWg3QURnbGRocnN3OGRnS0FfLThCTUJ4ZkFMMU8tamdQeVJNUTdtWG1XbXpfN0hpSWNidGxWdG93Vw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSGpLbnlOWXhQTkZ0cS1PdXdnX1ZFU3NqbFcwSktRZlI0QkxQdEVWNVplbFJFZmtBdVdwYmdsVE9tWS1QU2NBODFMTzNmazQzVFlFYU1GN3ZlY0VPQXRueUdZdF93cG5JQlF6aHd1Qm4xYVdYcl9QelVxWWpVc3A0Q2hMSWhpVjlZMnlyS3BadFBKT21OZ1E3ZGZvLTVXQUhWb282X2tDbUdjanViU3VfblA1bmdPclF3dHBoS2dROEs3NlduRHh5WU12TTNwM2V1dUpTUFBPNUc1SVJlWmc?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)",
     "kind": "award",
-    "confidence": 0.95,
-    "scope_type": "SPS",
+    "confidence": 0.9,
+    "scope_type": "Other",
     "value_usd_m": null,
     "quarter": "2026-Q4",
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkRWZi1DaEdoS2F4aVU1VVg2ZUtSMlNNMHVhcFFLQzZRc0FJYXFuTnh4X2pWTWFnRnluSnBkSnE1c29aU0pMOFBiRm1QZWJRNzl2el9Nano1NmpfMzJIWWg3QURnbGRocnN3OGRnS0FfLThCTUJ4ZkFMMU8tamdQeVJNUTdtWG1XbXpfN0hpSWNidGxWdG93Vw?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYmxYRDIwWFdvemtyWXB5Q1J2NGJWOS1fZ1BEM2FHVUM4bzlEeWctV1R0TlBRblBGYzctTGx0bVVUNjRQWFF5WGVrN1FIeHhuOEQxX2NLOENOUDV5WWpKQkxxYTZkVjVfZXJKay03ZDVMVEtwdTdnQzdMTmlFVExGMk9nZ1B4Z2luRGExQktJWVVrTEtoaXZIeks3VzI1d1EwQ3hLdmIzaV80UElJSktjVG1vTndjaF85LVh4cENrOGpqN2ozeW5rT3g5eThHcWRnUUNCWFJ3?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSGpLbnlOWXhQTkZ0cS1PdXdnX1ZFU3NqbFcwSktRZlI0QkxQdEVWNVplbFJFZmtBdVdwYmdsVE9tWS1QU2NBODFMTzNmazQzVFlFYU1GN3ZlY0VPQXRueUdZdF93cG5JQlF6aHd1Qm4xYVdYcl9QelVxWWpVc3A0Q2hMSWhpVjlZMnlyS3BadFBKT21OZ1E3ZGZvLTVXQUhWb282X2tDbUdjanViU3VfblA1bmdPclF3dHBoS2dROEs3NlduRHh5WU12TTNwM2V1dUpTUFBPNUc1SVJlWmc?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
-    "n_sources": 2
+    "n_sources": 1
   },
   {
     "date": "2026-10-28",
@@ -1027,9 +1049,39 @@
       {
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWpCYzNtWDFxLXlNZkZ5Q1dmWG5BcHI3NC15YV9BUDFESUh3NnY1Qzl2SmJzVFcyYlVDN2VQWGFqZWpyOUlKdGNTT1o4RXVna3pwQ1RqaDM4ZkRjNHFjTFJYeHZrWUJwNHM5YkN4d3d0ZWZjNDVGWTRzVGF1QjAxVEtkYThfSmdaR015N2o2WlJZQTYxOEgySHp3?oc=5",
         "source": "TechnipFMC (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQTY3ekhzY0JGWVZOTDMzMjBKaW9SUGNWN0MxYVloQWRJcnN0SkUwREVDc2pIbk51am5yaTMzejRwNEc2azB4OThWXzNxcVNQVFBickNtRjJRb2RXTnc5a3dQcjZCV3daZ0VDazFkQUJWamd6TlFDNFdFdU5GdUs1WXlESWJDazJDbUtwQlNBVFk4RkxLT0ZjWTktNldRWnM?oc=5",
+        "source": "TechnipFMC (Google News RSS)"
       }
     ],
-    "n_sources": 2
+    "n_sources": 3
+  },
+  {
+    "date": "2026-10-21",
+    "co": "FTI",
+    "operator": "bp",
+    "project": "BP taps TechnipFMC for high-pressure subsea work",
+    "region": "Global",
+    "scope": "BP taps TechnipFMC for high-pressure subsea work - Splash247",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XTjFwQVZUTmdSOHJ5RjQyVFJVTnNhLWpNakttSDBNZ0RLd0V2b2tESFZXLUpSejIzVUpDNmJ3aWFsUl95YVRCUFV4bWdzdUZxNWdMNkxzb0FNUjV0akdGNy16M3ZYRnJQUkt0WTZoQm1YSjNtUThTOEZHbw?oc=5",
+    "source": "TechnipFMC (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.8,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XTjFwQVZUTmdSOHJ5RjQyVFJVTnNhLWpNakttSDBNZ0RLd0V2b2tESFZXLUpSejIzVUpDNmJ3aWFsUl95YVRCUFV4bWdzdUZxNWdMNkxzb0FNUjV0akdGNy16M3ZYRnJQUkt0WTZoQm1YSjNtUThTOEZHbw?oc=5",
+        "source": "TechnipFMC (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
   },
   {
     "date": "2026-10-21",
@@ -1524,6 +1576,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVkNJRUd0QUJmd004eDFoZUp6YVZ5blU4bG9lWUhvMWc4N1BaVFpSUUE3aHUzbTJwc0RZWk85N3daRGtIdnNNVTZPb2ZSeHpqVjB1aHhLUlJ2Rjc5dHlUX3o3UHBCOTFaaUp0SHpXRjFCaHlTc1NzckxHVlJ4OU03VWx2WXVlZUE0VGxteWdaTE9QdTllVFR2aQ?oc=5",
+        "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-09-02",
+    "co": "S7",
+    "operator": "—",
+    "project": "Subsea7 wins ‘sizeable’ contract for Who Dat project in US",
+    "region": "Global",
+    "scope": "Subsea7 wins ‘sizeable’ contract for Who Dat project in US - Offshore Energy",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3NfLU8zVFNTZTVLZzlEZjBVWndEUW1LdDZMdDhhUFNuYjRfNzhFMWFVeFp5Smt1UlYyRlJGRy1VcnF6Y2ZzOWJFcWc2T0NWNXBJU1lrdXhoNjltQ2hmRFpoT1ZLME5JYnJ4UTB1elZENkgzUWh1andkTTk2VzJzX0ZNM3RXcjQ0bVBBV2tjTWpSc01iWnotOTc2cTNlNDZM?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.75,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa3NfLU8zVFNTZTVLZzlEZjBVWndEUW1LdDZMdDhhUFNuYjRfNzhFMWFVeFp5Smt1UlYyRlJGRy1VcnF6Y2ZzOWJFcWc2T0NWNXBJU1lrdXhoNjltQ2hmRFpoT1ZLME5JYnJ4UTB1elZENkgzUWh1andkTTk2VzJzX0ZNM3RXcjQ0bVBBV2tjTWpSc01iWnotOTc2cTNlNDZM?oc=5",
         "source": "Subsea7 (Google News RSS)"
       }
     ],
@@ -2547,13 +2625,13 @@
     "date": "2026-06-08",
     "co": "SLB",
     "operator": "bp",
-    "project": "BP, ExxonMobil Award Thunder Horse EPC Contract to SLB OneSubsea",
+    "project": "BP awards SLB OneSubsea boosting contract for Thunder Horse",
     "region": "Global",
-    "scope": "BP, ExxonMobil Award Thunder Horse EPC Contract to SLB OneSubsea - JPT Homepage",
+    "scope": "BP awards SLB OneSubsea boosting contract for Thunder Horse - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "award",
     "confidence": 0.9,
@@ -2563,11 +2641,11 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       },
       {
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       }
     ],
@@ -3310,6 +3388,32 @@
     "n_sources": 1
   },
   {
+    "date": "2025-12-22",
+    "co": "FTI",
+    "operator": "—",
+    "project": "TechnipFMC Notches Build Contract for Coral North LNG in Mozambique",
+    "region": "Global",
+    "scope": "TechnipFMC Notches Build Contract for Coral North LNG in Mozambique - Rigzone",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONmpJYzRfanAwNnRjY3JPSWl0cG1reGFEWjlfenZxcjdIdnRWenJtbUZma1p1RnFpODNKb0JQSjJsLVVJWGFhelV4bEwzLXEwNWhLaDdNdjVyejdObVg1NlBLOHJLM002YnBkWnBvVEhCODlMS1g4RkY3MFh6R21QQ0JveXVkanVKMnNxMlhGOEhIY0NtdTJmNDVDZ0hQdGZMZ2t3a0tXUW41c1ZIOVhSQjM5OUNRTzJ5U2NyVzkzS2tLZw?oc=5",
+    "source": "TechnipFMC (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.55,
+    "scope_type": "EPCI",
+    "value_usd_m": null,
+    "quarter": "2025-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONmpJYzRfanAwNnRjY3JPSWl0cG1reGFEWjlfenZxcjdIdnRWenJtbUZma1p1RnFpODNKb0JQSjJsLVVJWGFhelV4bEwzLXEwNWhLaDdNdjVyejdObVg1NlBLOHJLM002YnBkWnBvVEhCODlMS1g4RkY3MFh6R21QQ0JveXVkanVKMnNxMlhGOEhIY0NtdTJmNDVDZ0hQdGZMZ2t3a0tXUW41c1ZIOVhSQjM5OUNRTzJ5U2NyVzkzS2tLZw?oc=5",
+        "source": "TechnipFMC (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2025-12-21",
     "co": "SAI",
     "operator": "—",
@@ -3653,32 +3757,6 @@
   },
   {
     "date": "2025-10-02",
-    "co": "BH",
-    "operator": "Petrobras",
-    "project": "Baker Hughes to supply subsea tree systems, services for Petrobras",
-    "region": "Brazil",
-    "scope": "Baker Hughes to supply subsea tree systems, services for Petrobras - Drilling Contractor",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHJBUUVDME1rY3NjMl8yZXplYnFFNXZ3Y1FKTFBDNGNVUTVEYTlTWGZnSmg3cnlSN0tHRTJ2bjJPelBZSkw3S19GNDg1WHJvRmNKUFVkX283MFdLRnZFVldCQ2FHYkFUZG16OXdXTkFsT0tUclh2MTVXWS1GMTloN1h1TTd2aVlvWkQ2Szg1US1OZGVhcVJBZGctNE9xVWZDNW9IUg?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.9,
-    "scope_type": "SPS",
-    "value_usd_m": null,
-    "quarter": "2025-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHJBUUVDME1rY3NjMl8yZXplYnFFNXZ3Y1FKTFBDNGNVUTVEYTlTWGZnSmg3cnlSN0tHRTJ2bjJPelBZSkw3S19GNDg1WHJvRmNKUFVkX283MFdLRnZFVldCQ2FHYkFUZG16OXdXTkFsT0tUclh2MTVXWS1GMTloN1h1TTd2aVlvWkQ2Szg1US1OZGVhcVJBZGctNE9xVWZDNW9IUg?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2025-10-02",
     "co": "S7",
     "operator": "—",
     "project": "Why I Like Saipem7: Analyzing The Saipem-Subsea 7 Merger",
@@ -3732,6 +3810,32 @@
       }
     ],
     "n_sources": 2
+  },
+  {
+    "date": "2025-09-29",
+    "co": "BH",
+    "operator": "Petrobras",
+    "project": "Baker Hughes to supply subsea tree systems, services for Petrobras",
+    "region": "Brazil",
+    "scope": "Baker Hughes to supply subsea tree systems, services for Petrobras - Drilling Contractor",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHJBUUVDME1rY3NjMl8yZXplYnFFNXZ3Y1FKTFBDNGNVUTVEYTlTWGZnSmg3cnlSN0tHRTJ2bjJPelBZSkw3S19GNDg1WHJvRmNKUFVkX283MFdLRnZFVldCQ2FHYkFUZG16OXdXTkFsT0tUclh2MTVXWS1GMTloN1h1TTd2aVlvWkQ2Szg1US1OZGVhcVJBZGctNE9xVWZDNW9IUg?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.9,
+    "scope_type": "SPS",
+    "value_usd_m": null,
+    "quarter": "2025-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHJBUUVDME1rY3NjMl8yZXplYnFFNXZ3Y1FKTFBDNGNVUTVEYTlTWGZnSmg3cnlSN0tHRTJ2bjJPelBZSkw3S19GNDg1WHJvRmNKUFVkX283MFdLRnZFVldCQ2FHYkFUZG16OXdXTkFsT0tUclh2MTVXWS1GMTloN1h1TTd2aVlvWkQ2Szg1US1OZGVhcVJBZGctNE9xVWZDNW9IUg?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
   },
   {
     "date": "2025-09-29",
