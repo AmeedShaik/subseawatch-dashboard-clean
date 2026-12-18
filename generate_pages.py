@@ -9,6 +9,8 @@ Tabs:
 
 To add another tab: drop an .html file in pages/ and add a row to TABS.
 To update content: edit the file in pages/ and push - the workflow republishes it.
+
+v2.3.1: no backslashes inside f-string expressions (Python 3.11 compatible).
 """
 import logging
 import os
@@ -28,27 +30,33 @@ TABS = [
 ]
 NAV_MARK = "<!--sw-nav-->"
 
+NAV_CSS = (
+    "<style>"
+    ".sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;"
+    "background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px ui-monospace,Consolas,monospace;"
+    "position:relative;z-index:1000}"
+    ".sw-nav-brand{font:700 14px Georgia,serif;color:#d7e3e6;margin-right:12px;letter-spacing:.5px}"
+    ".sw-nav-brand b{color:#2dd4bf}"
+    ".sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}"
+    ".sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}"
+    ".sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}"
+    ".sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}"
+    "</style>"
+)
+
 
 def nav_html(active, note=""):
-    links = "".join(
-        f'<a href="{href}" class="sw-nav-a{" sw-on" if key == active else ""}"'
-        f'{" aria-current=\"page\"" if key == active else ""}>{label}</a>'
-        for key, label, href, _ in TABS)
-    note_html = f'<span class="sw-nav-note">{note}</span>' if note else ""
-    return (NAV_MARK +
-            '<style>'
-            '.sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;'
-            'background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px ui-monospace,Consolas,monospace;'
-            'position:relative;z-index:1000}'
-            '.sw-nav-brand{font:700 14px Georgia,serif;color:#d7e3e6;margin-right:12px;letter-spacing:.5px}'
-            '.sw-nav-brand b{color:#2dd4bf}'
-            '.sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}'
-            '.sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}'
-            '.sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}'
-            '.sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}'
-            '</style>'
-            f'<nav class="sw-nav" aria-label="SUBSEAWATCH sections">'
-            f'<span class="sw-nav-brand">SUBSEA<b>WATCH</b></span>{links}{note_html}</nav>')
+    parts = []
+    for key, label, href, _src in TABS:
+        on = key == active
+        cls = "sw-nav-a sw-on" if on else "sw-nav-a"
+        cur = ' aria-current="page"' if on else ""
+        parts.append('<a href="' + href + '" class="' + cls + '"' + cur + '>' + label + '</a>')
+    note_html = '<span class="sw-nav-note">' + note + '</span>' if note else ""
+    return (NAV_MARK + NAV_CSS +
+            '<nav class="sw-nav" aria-label="SUBSEAWATCH sections">'
+            '<span class="sw-nav-brand">SUBSEA<b>WATCH</b></span>'
+            + "".join(parts) + note_html + '</nav>')
 
 
 def inject_nav(html, active, note=""):
