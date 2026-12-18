@@ -174,7 +174,7 @@
     <span class="eyebrow-sub">SUBSEA EPCI / iEPCI — REGIONAL VIEW</span>
   </div>
   <div class="header-title">TechnipFMC — Regional Bid Strategy Matrix</div>
-  <div class="header-sub">Competitive threat by region · TFMC differentiators · Regional win conditions</div>
+  <div class="header-sub">Competitive threat by region · TFMC differentiators · Regional win conditions · Last reviewed <span class="sw-rev">__SW_BID_REVIEWED__</span></div>
 </div>
 
 <!-- TABS -->
@@ -190,8 +190,8 @@ const THREAT_COLORS = ["","#475569","#f97316","#eab308","#22c55e","#ef4444"];
 const COMP_META = {
   SLB:  { full:"SLB / OneSubsea",  color:"#00B8D9" },
   BKR:  { full:"Baker Hughes",      color:"#2DD4BF" },
-  SPM:  { full:"Saipem",            color:"#F59E0B" },
-  S7:   { full:"Subsea 7",          color:"#A78BFA" },
+  SPM:  { full:"Saipem (→ Saipem7)",            color:"#F59E0B" },
+  S7:   { full:"Subsea 7 (→ Saipem7)",          color:"#A78BFA" },
   AKSO: { full:"Aker Solutions",    color:"#34D399" },
   MDR:  { full:"McDermott",         color:"#FB923C" },
 };
@@ -204,7 +204,7 @@ const TFMC_NOTES  = {
   Installation:"Deep Energy, North Ocean 102, Wellservicer — mid-tier fleet, supplemented by charters",
   Services:"iComplete, life-of-field, brownfield interventions, riser lifecycle",
   Digital:"Schilling robotics, Genesis design, remote monitoring, digital twin programs",
-  Financial:"~$8B revenue, strong order intake, improving margins post-spin of Technip Energies",
+  Financial:"$9.9B revenue in FY2025 (~$10.7B trailing 12 months to Q3 2026); strong order intake and margin growth since the Technip Energies spin-off",
 };
 const DIMS = [
   { key:"iEPCI",        label:"iEPCI / Integration" },
@@ -238,8 +238,8 @@ const REGIONS = [
     tfmcPosition:"Strong — Technip and FMC legacy deeply rooted on the NCS; local engineering hubs in Stavanger and Kongsberg underpin local content compliance and field execution.",
     operators:["Equinor","Aker BP","TotalEnergies","Shell","ConocoPhillips"],
     threats:[
-      { id:"AKSO", threat:5, note:"Home ground — deepest Equinor relationships, Omni SPS standardisation, Norwegian local workforce" },
-      { id:"S7",   threat:5, note:"HQ in Stavanger; Borealis/Arctic vessels home-ported; preferred SURF partner for Equinor NCS" },
+      { id:"AKSO", threat:5, note:"Home ground — deepest Equinor relationships and Norwegian workforce; its subsea SPS business has been inside the OneSubsea JV (SLB-led) since Oct 2023, so SPS competition now comes via OneSubsea" },
+      { id:"S7",   threat:5, note:"HQ in Stavanger; Arctic and reel-lay vessels home-ported (Seven Borealis to be divested); preferred SURF partner for Equinor NCS" },
       { id:"SLB",  threat:4, note:"Cameron SPS strong; Delfi digital platform resonates with Equinor's digitalisation agenda" },
       { id:"BKR",  threat:3, note:"Vetco heritage on NCS — WH/XT incumbent positions but limited full EPCI track record in Norway" },
       { id:"SPM",  threat:1, note:"Minimal Norwegian footprint; not preferred for local content or regulatory familiarity" },
@@ -253,7 +253,8 @@ const REGIONS = [
       "TFMC's Stavanger and Oslo footprint demonstrates genuine in-country commitment vs fly-in/fly-out competitors",
     ],
     watchOut:[
-      "AKSO + Subsea 7 alliance bids are structurally dominant on purely Norwegian projects — local preference is very real",
+      "Saipem7 (Saipem + Subsea 7): 13 of 16 antitrust approvals secured and completion targeted for early 2027 — plan for one combined fleet and bid team; Seven Borealis is to be divested under Brazil's CADE condition",
+        "AKSO + Subsea 7 alliance bids are structurally dominant on purely Norwegian projects — local preference is very real",
       "Equinor's Supplier Development Programme actively measures local content percentages — any slip gets scored against TFMC",
       "Norwegian labour law and HSE standards are exceptionally strict — any incident involving TFMC's non-Norwegian personnel gets amplified",
       "Equinor may split SPS and SURF specifically to support AKSO and S7 separately as strategic regional suppliers",
@@ -270,7 +271,7 @@ const REGIONS = [
     operators:["Petrobras","Shell Brasil","TotalEnergies Brasil","Equinor Brasil","CNOOC Brasil"],
     threats:[
       { id:"SPM",  threat:5, note:"Castorone regularly deployed; Saipem Brasil entity; long TotalEnergies and Eni pre-salt relationship" },
-      { id:"S7",   threat:4, note:"Seven Borealis and vessels frequently in-country; active in Buzios and Mero SURF scopes" },
+      { id:"S7",   threat:4, note:"Vessels frequently in-country; active in Buzios and Mero SURF scopes — Seven Borealis must be divested under the CADE merger condition (Nov 2026)" },
       { id:"SLB",  threat:4, note:"Growing Petrobras SPS presence; Subsea 7 alliance gives SURF coverage; Delfi digital is attractive" },
       { id:"BKR",  threat:3, note:"Vetco WH strong in Brazil; some SPS but not full EPCI track record at deepwater scale" },
       { id:"AKSO", threat:2, note:"Limited Brazil footprint relative to North Sea home market" },
@@ -284,7 +285,8 @@ const REGIONS = [
       "TFMC's Rio de Janeiro engineering and project management teams reduce cost and time-zone coordination vs competitors operating from Europe",
     ],
     watchOut:[
-      "Saipem's fleet scale and long Brazilian presence make them formidable on SURF-heavy or large pipelay scopes",
+      "Saipem7 (Saipem + Subsea 7): 13 of 16 antitrust approvals secured and completion targeted for early 2027 — plan for one combined fleet and bid team; Seven Borealis is to be divested under Brazil's CADE condition",
+        "Saipem's fleet scale and long Brazilian presence make them formidable on SURF-heavy or large pipelay scopes",
       "Conteudo Local requirements penalise TFMC heavily if local manufacturing ratios slip — monitor continuously",
       "Petrobras may split SPS and SURF contracts to diversify supply chain — the iEPCI value case must be re-proven on every bid",
       "Chinese contractors (COOEC) are growing Brazilian presence — may undercut on straight installation day-rate",
@@ -301,7 +303,7 @@ const REGIONS = [
     operators:["TotalEnergies","Eni","Shell","CNOOC","BP Angola","NGAS"],
     threats:[
       { id:"SPM",  threat:5, note:"Historically dominant — Castorone and FDS2 regularly deployed; deep TotalEnergies and Eni Angola relationships; local entities" },
-      { id:"S7",   threat:4, note:"Active on Blocks 17/32 SURF history with TotalEnergies; Seven Borealis regular deployments in-region" },
+      { id:"S7",   threat:4, note:"Active on Blocks 17/32 SURF history with TotalEnergies; Seven Borealis regular deployments in-region (vessel to be divested under the CADE merger condition)" },
       { id:"SLB",  threat:4, note:"Extensive WAF operational footprint; OneSubsea SPS strong where Cameron installed base exists in Angola" },
       { id:"BKR",  threat:3, note:"WH/XT presence especially in Nigeria; less dominant on full EPCI but WH services pull-through is real" },
       { id:"MDR",  threat:2, note:"Sporadic WAF construction presence; not a primary regional market" },
@@ -315,7 +317,8 @@ const REGIONS = [
       "Subsea 2.0 standardisation aligns with TotalEnergies' LEAP cost-reduction program across the entire WAF portfolio",
     ],
     watchOut:[
-      "Saipem's political and commercial relationships in Angola and Nigeria are decades deep — hard to displace on merit alone; engage at senior level early",
+      "Saipem7 (Saipem + Subsea 7): 13 of 16 antitrust approvals secured and completion targeted for early 2027 — plan for one combined fleet and bid team; Seven Borealis is to be divested under Brazil's CADE condition",
+        "Saipem's political and commercial relationships in Angola and Nigeria are decades deep — hard to displace on merit alone; engage at senior level early",
       "Chinese contractor presence (COOEC, CNOOC Engineering) growing rapidly — may undercut on day-rate for straight installation scope",
       "TotalEnergies can split SPS and SURF deliberately to manage Saipem concentration risk — iEPCI value case must be quantified explicitly",
       "National content laws (Angolan Decree 127/03, Nigerian NCDMB) require genuine local employment and manufacturing — document carefully",
@@ -349,9 +352,9 @@ const REGIONS = [
       "SLB/Cameron's GoM installed base is enormous — incumbent advantage on SPS upgrades, interventions, and brownfield modifications is very difficult to break",
       "McDermott's Jones Act-compliant US-flagged vessels give regulatory preference on certain inshore and shallow scopes",
       "Baker Hughes' Vetco technology is embedded in legacy GoM wellhead equipment — operator switching cost to TFMC SPS on brownfield work is a real barrier",
-      "Chevron Anchor/Whale class is the prime new deepwater opportunity — SLB will compete aggressively; win/loss here sets the tone for 5 years",
+      "Anchor (first oil 2024) and Whale (first oil 2025) are now producing — the next contest is their tie-backs and the next wave of 20k psi / Paleogene FIDs, where SLB will compete aggressively",
     ],
-    winCondition:"Use FMC's GoM installed base as the launchpad. Push Schilling intervention and brownfield iEPCI packages as the most capital-efficient path for operators unlocking stranded GoM accumulations. For new deepwater fields (Anchor, Whale class), the iEPCI schedule compression and single-contract risk transfer argument is strongest with Chevron's FID-driven culture. Lock in Schilling as the preferred intervention tool early to create stickiness across the full lifecycle.",
+    winCondition:"Use FMC's GoM installed base as the launchpad. Push Schilling intervention and brownfield iEPCI packages as the most capital-efficient path for operators unlocking stranded GoM accumulations. For new deepwater and 20k psi developments, the iEPCI schedule compression and single-contract risk transfer argument is strongest with Chevron's FID-driven culture. Lock in Schilling as the preferred intervention tool early to create stickiness across the full lifecycle.",
   },
   {
     name:"Middle East and Asia Pacific",
@@ -386,6 +389,11 @@ const REGIONS = [
   },
 ];
 
+// SUBSEAWATCH v2.6: scores come from data/bid_matrix.csv when published
+if (window.SW_OVR) { const o = window.SW_OVR;
+  Object.keys(o.caps||{}).forEach(k => { if (k==="TFMC") Object.assign(TFMC_SCORES, o.caps[k]); else COMP_SCORES[k] = Object.assign(COMP_SCORES[k]||{}, o.caps[k]); });
+  REGIONS.forEach(r => { const t = (o.threats||{})[r.shortName]; if (t && t.length) r.threats = t; });
+}
 let current = 0;
 
 function dots(score, color) {

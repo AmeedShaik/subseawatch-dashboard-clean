@@ -186,8 +186,12 @@ def render_all(output_dir=None, items=None, scrape=False):
         try:
             if key == "technology":
                 html = tech_intel.inject_technology(html, db, stamp)
+                import scorecards
+                html = scorecards.inject_tech(html, db, stamp)
             elif key == "bids":
                 html = tech_intel.inject_bid_matrix(html, items, stamp)
+                import scorecards
+                html = scorecards.inject_bid(html, items, stamp)
         except Exception as exc:
             log.warning("Live panel for %s failed (%s) - publishing report without it", label, exc)
         html = inject_nav(html, key, note="REPORT: STATIC · LIVE PANELS: " + stamp)
