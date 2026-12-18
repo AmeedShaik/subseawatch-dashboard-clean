@@ -195,6 +195,8 @@ def render_all(output_dir=None, items=None, scrape=False):
         except Exception as exc:
             log.warning("Live panel for %s failed (%s) - publishing report without it", label, exc)
         html = inject_nav(html, key, note="REPORT: STATIC · LIVE PANELS: " + stamp)
+        import sw_skin                      # v2.7: analytics design
+        html = sw_skin.skin(html)
         out = os.path.join(output_dir, href)
         with open(out, "w", encoding="utf-8") as fh:
             fh.write(html)
