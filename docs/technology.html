@@ -7,24 +7,24 @@
 <title>TechnipFMC — Deep Dive: Technology Transformation</title>
 <style>
 :root {
-  --bg:      #04060f;
-  --bg2:     #07091a;
-  --bg3:     #0a0d22;
-  --border:  #141830;
-  --border2: #1c2240;
-  --text:    #dce4ff;
+  --bg:      #0a0f11;
+  --bg2:     #0a0f11;
+  --bg3:     #0f1619;
+  --border:  #1d2a2f;
+  --border2: #1d2a2f;
+  --text:    #d7e3e6;
   --muted:   #5a6898;
   --dim:     #3a4870;
   --blue:    #0047BB;
   --blueLt:  #2E8FFF;
-  --cyan:    #4DBBFF;
+  --cyan:    #2dd4bf;
   --red:     #E8001B;
   --redLt:   #FF4455;
   --purple:  #7B2FBE;
   --purpleLt:#BB77FF;
   --green:   #00B087;
   --amber:   #F5A623;
-  --white:   #ffffff;
+  --white:   #d7e3e6;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -47,7 +47,7 @@ body {
 /* ── TOP NAV ── */
 .topnav {
   position: sticky; top: 0; z-index: 100;
-  background: rgba(4,6,15,.96);
+  background: rgba(10,15,17,.96);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
   display: flex; align-items: center; gap: 0;
@@ -79,7 +79,7 @@ body {
 /* ── HERO ── */
 .hero {
   padding: 72px 64px 56px;
-  background: linear-gradient(160deg, #060920 0%, #040610 60%);
+  background: linear-gradient(160deg, #0a0f11 0%, #0a0f11 60%);
   border-bottom: 1px solid var(--border);
   position: relative; overflow: hidden;
 }
@@ -111,7 +111,7 @@ body {
 .hero-pills { display: flex; gap: 10px; flex-wrap: wrap; }
 .pill {
   display: inline-flex; align-items: center; gap: 6px;
-  border-radius: 20px; padding: 5px 14px;
+  border-radius: 2px; padding: 5px 14px;
   font-family:var(--sw-mono);
   font-size: 10px; font-weight: 500; letter-spacing: .06em;
   border: 1px solid; cursor: default;
@@ -146,7 +146,7 @@ body {
 .topic-card {
   background: var(--bg3);
   border: 1px solid var(--border2);
-  border-radius: 14px;
+  border-radius: 2px;
   overflow: hidden;
   transition: border-color .25s;
 }
@@ -162,7 +162,7 @@ body {
   font-size: 28px; flex-shrink: 0;
   width: 52px; height: 52px;
   display: flex; align-items: center; justify-content: center;
-  border-radius: 12px;
+  border-radius: 2px;
   background: var(--icon-bg, rgba(46,143,255,.12));
 }
 .topic-meta { flex: 1; }
@@ -197,7 +197,7 @@ body {
 .content-block {
   background: var(--bg2);
   border: 1px solid var(--border);
-  border-radius: 10px; padding: 20px;
+  border-radius: 2px; padding: 20px;
 }
 .block-label {
   font-family:var(--sw-mono);
@@ -243,7 +243,7 @@ body {
   font-size: 9px; letter-spacing: .15em;
   color: var(--muted);
   border-bottom: 1px solid var(--border2);
-  background: #06081a;
+  background: #0a0f11;
 }
 .comp-table td {
   padding: 12px 16px;
@@ -259,7 +259,7 @@ body {
 }
 .comp-status {
   display: inline-block;
-  border-radius: 3px; padding: 1px 7px;
+  border-radius: 2px; padding: 1px 7px;
   font-family:var(--sw-mono);
   font-size: 8px; font-weight: 600;
   letter-spacing: .1em; border: 1px solid;
@@ -275,7 +275,7 @@ body {
 .radar-card {
   background: var(--bg2);
   border: 1px solid var(--border);
-  border-radius: 10px; padding: 16px 18px;
+  border-radius: 2px; padding: 16px 18px;
   position: relative; overflow: hidden;
 }
 .radar-card::before {
@@ -294,13 +294,13 @@ body {
 }
 .radar-text { font-size: 11.5px; color: #6070a0; line-height: 1.6; }
 .radar-bar-row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
-.radar-bar-bg { flex: 1; height: 4px; background: #1a2240; border-radius: 2px; overflow: hidden; }
+.radar-bar-bg { flex: 1; height: 4px; background: #1d2a2f; border-radius: 2px; overflow: hidden; }
 .radar-bar-fill { height: 100%; border-radius: 2px; }
 .radar-pct { font-family:var(--sw-mono); font-size: 10px; width: 28px; text-align: right; }
 
 /* ── QUOTE CALLOUT ── */
 .callout {
-  border-radius: 10px; padding: 20px 24px;
+  border-radius: 2px; padding: 20px 24px;
   margin: 20px 0; border-left: 4px solid;
   font-style: italic;
   font-family:var(--sw-sans);
@@ -317,7 +317,7 @@ body {
 /* ── BADGE TAGS ── */
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .tag {
-  border-radius: 4px; padding: 2px 9px;
+  border-radius: 2px; padding: 2px 9px;
   font-family:var(--sw-mono);
   font-size: 9px; font-weight: 500;
   letter-spacing: .05em; border: 1px solid;
@@ -348,10 +348,10 @@ body {
 
 /* ── KPI ROW ── */
 .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin: 24px 0; }
-.kpi-card { background: var(--bg3); border: 1px solid var(--border2); border-radius: 10px; padding: 18px; text-align: center; }
+.kpi-card { background: var(--bg3); border: 1px solid var(--border2); border-radius: 2px; padding: 18px; text-align: center; }
 .kpi-val { font-family:var(--sw-sans); font-size: 28px; font-weight: 800; line-height: 1; margin-bottom: 5px; }
 .kpi-lbl { font-family:var(--sw-mono); font-size: 9px; letter-spacing: .1em; color: var(--muted); }
-.kpi-sub { font-size: 11px; color: #4a5878; margin-top: 4px; }
+.kpi-sub { font-size: 11px; color: #6f8a91; margin-top: 4px; }
 
 /* ── FOOTER ── */
 .footer {
@@ -372,7 +372,7 @@ body {
 hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
 </style>
 <style>
-.swl{font:13px/1.5 var(--sw-mono);color:#d7e3e6;background:#0b1316;border:1px solid #1d2a2f;
+.swl{font:13px/1.5 var(--sw-mono);color:#d7e3e6;background:#0a0f11;border:1px solid #1d2a2f;
  border-left:3px solid #2dd4bf;margin:18px auto;padding:14px 18px;max-width:1200px;box-sizing:border-box}
 .swl h4{margin:0 0 4px;font-size:11px;letter-spacing:2px;color:#2dd4bf}
 .swl .m{color:#6f8a91;font-size:11px;margin-bottom:8px}
@@ -380,25 +380,45 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
 .swl th,.swl td{padding:5px 8px;border-bottom:1px solid #1d2a2f;text-align:left;vertical-align:top}
 .swl th{color:#6f8a91;font-weight:400;font-size:10px;letter-spacing:1.5px;text-transform:uppercase}
 .swl td.n,.swl th.n{text-align:center}
-.swl a{color:#7dd3fc;text-decoration:none}.swl a:hover{text-decoration:underline}
+.swl a{color:#2dd4bf;text-decoration:none}.swl a:hover{text-decoration:underline}
 .swl .co{font-weight:700;font-size:11px}.swl ul{margin:0;padding:0;list-style:none}
 .swl li{padding:4px 0;border-bottom:1px dashed #1d2a2f}.swl li:last-child{border:0}
 .swl .d{color:#6f8a91;font-size:11px;margin-right:6px}
 .swl .x{overflow-x:auto}
 </style>
 <style>
-.swc{font:13px/1.5 var(--sw-mono);color:#d7e3e6;background:#0b1316;border:1px solid #1d2a2f;
+.swc{font:13px/1.5 var(--sw-mono);color:#d7e3e6;background:#0a0f11;border:1px solid #1d2a2f;
  border-left:3px solid #f59e0b;margin:18px auto;padding:14px 18px;max-width:1200px;box-sizing:border-box}
 .swc h4{margin:0 0 4px;font-size:11px;letter-spacing:2px;color:#f59e0b}.swc .m{color:#6f8a91;font-size:11px;margin-bottom:8px}
 .swc table{width:100%;border-collapse:collapse;font-size:12px}.swc th,.swc td{padding:5px 8px;border-bottom:1px solid #1d2a2f;text-align:left;vertical-align:top}
 .swc th{color:#6f8a91;font-weight:400;font-size:10px;letter-spacing:1.5px;text-transform:uppercase}
 .swc .x{overflow-x:auto}.swc ul{margin:0;padding-left:16px}.swc li{margin:3px 0}
-.swc .up{color:#22c55e}.swc .dn{color:#ef4444}.swc .w{color:#f97316}.swc a{color:#7dd3fc}
-.swc .lv{display:inline-block;min-width:14px;text-align:center;border:1px solid #2a3a40;padding:0 4px;margin-right:4px}
+.swc .up{color:#22c55e}.swc .dn{color:#ef4444}.swc .w{color:#f97316}.swc a{color:#2dd4bf}
+.swc .lv{display:inline-block;min-width:14px;text-align:center;border:1px solid #1d2a2f;padding:0 4px;margin-right:4px}
+</style>
+<!--sw-skin--><style id="sw-skin">
+:root{--sw-bg:#0a0f11;--sw-panel:#0f1619;--sw-line:#1d2a2f;--sw-txt:#d7e3e6;--sw-mut:#6f8a91;--sw-acc:#2dd4bf}
+html,body{background:var(--sw-bg)!important;color:var(--sw-txt)}
+h1{font-size:clamp(26px,3vw,38px)!important;line-height:1.15!important;font-weight:700!important;letter-spacing:-.01em!important}
+h2{font-size:clamp(18px,1.7vw,22px)!important;line-height:1.25!important;font-weight:700!important}
+h3{font-size:15px!important;line-height:1.3!important}
+th{font-family:var(--sw-mono)!important;font-weight:400!important;font-size:10px!important;letter-spacing:1.5px!important;text-transform:uppercase!important;color:var(--sw-mut)!important}
+td,th{border-color:var(--sw-line)!important}
+a{color:var(--sw-acc)}
+.nav-link,.tab{font-family:var(--sw-mono)!important;font-size:11px!important;letter-spacing:1.5px!important;text-transform:uppercase;
+ color:var(--sw-mut)!important;background:transparent!important;border:1px solid var(--sw-line)!important;border-radius:0!important;
+ padding:6px 12px!important;margin:0 6px 0 0!important;box-shadow:none!important}
+.nav-link:hover,.tab:hover,.nav-link:focus-visible,.tab:focus-visible{color:var(--sw-acc)!important;border-color:var(--sw-acc)!important;outline:none}
+.nav-link.active,.tab.active{color:var(--sw-acc)!important;border-color:var(--sw-acc)!important;background:transparent!important}
+.nav-link::after,.tab::after,.nav-link::before,.tab::before{display:none!important}
+.swl,.swc{background:var(--sw-panel)!important;border:1px solid var(--sw-line)!important;border-radius:0!important}
+.swl h4,.swc h4{color:var(--sw-txt)!important;font-size:12px!important;letter-spacing:2px!important}
+.swl .m,.swc .m{color:var(--sw-mut)!important}
+::selection{background:rgba(45,212,191,.25)}
 </style>
 </head>
 <body>
-<!--sw-nav--><style>.sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px var(--sw-mono);position:relative;z-index:1000}.sw-nav-brand{font:700 15px var(--sw-sans);color:#d7e3e6;margin-right:12px;letter-spacing:.5px}.sw-nav-brand b{color:#2dd4bf}.sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}.sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}.sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}.sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}</style><nav class="sw-nav" aria-label="SUBSEAWATCH sections"><span class="sw-nav-brand">SUBSEA<b>WATCH</b></span><a href="index.html" class="sw-nav-a">NEWS FEED</a><a href="analytics.html" class="sw-nav-a">ANALYTICS</a><a href="technology.html" class="sw-nav-a sw-on" aria-current="page">TECHNOLOGY</a><a href="bid-matrix.html" class="sw-nav-a">BID MATRIX</a><span class="sw-nav-note">REPORT: STATIC · LIVE PANELS: 2026-12-18 04:00</span></nav>
+<!--sw-nav--><style>.sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px var(--sw-mono);position:relative;z-index:1000}.sw-nav-brand{font:700 15px var(--sw-sans);color:#d7e3e6;margin-right:12px;letter-spacing:.5px}.sw-nav-brand b{color:#2dd4bf}.sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}.sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}.sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}.sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}</style><nav class="sw-nav" aria-label="SUBSEAWATCH sections"><span class="sw-nav-brand">SUBSEA<b>WATCH</b></span><a href="index.html" class="sw-nav-a">NEWS FEED</a><a href="analytics.html" class="sw-nav-a">ANALYTICS</a><a href="technology.html" class="sw-nav-a sw-on" aria-current="page">TECHNOLOGY</a><a href="bid-matrix.html" class="sw-nav-a">BID MATRIX</a><span class="sw-nav-note">REPORT: STATIC · LIVE PANELS: 2026-12-18 04:31</span></nav>
 
 
 <!-- NAV -->
@@ -426,19 +446,19 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
     what actions are required, and how global competitors — SLB, Baker Hughes, Subsea 7 and Saipem (merging as Saipem7), and Aker Solutions — are already executing.
   </p>
   <div class="hero-pills">
-    <span class="pill" style="border-color:#2E8FFF44;color:#4DBBFF;background:rgba(46,143,255,.1)">🤖 Agentic AI</span>
+    <span class="pill" style="border-color:#2E8FFF44;color:#2dd4bf;background:rgba(46,143,255,.1)">🤖 Agentic AI</span>
     <span class="pill" style="border-color:#BB77FF44;color:#BB77FF;background:rgba(123,47,190,.12)">🔬 Quantum Computing</span>
     <span class="pill" style="border-color:#00B08744;color:#00B087;background:rgba(0,176,135,.1)">🌊 Autonomous ROV</span>
     <span class="pill" style="border-color:#F5A62344;color:#F5A623;background:rgba(245,166,35,.1)">🏗️ Digital Twins</span>
     <span class="pill" style="border-color:#FF445544;color:#FF4455;background:rgba(255,68,85,.1)">⚡ Edge AI</span>
-    <span class="pill" style="border-color:#4DBBFF44;color:#4DBBFF;background:rgba(77,187,255,.08)">🏢 Org Transformation</span>
+    <span class="pill" style="border-color:#2dd4bf44;color:#2dd4bf;background:rgba(45,212,191,.08)">🏢 Org Transformation</span>
   </div>
 </div>
 
 <!-- ═══════════════════════════════════════════
   SECTION 1: AGENTIC AI
 ═══════════════════════════════════════════ -->
-<div class="swl" id="sw-live-tech"><h4>LIVE TECHNOLOGY SIGNALS · LAST 90 DAYS</h4><div class="m">Headlines naming each competitor and a technology topic · auto-updated 2026-12-18 04:00 · 64 signals stored (12 months) · counts show news activity, not capability</div><div class="x"><table><tr><th>Competitor</th><th class="n">Agentic AI</th><th class="n">Digital Twins</th><th class="n">Quantum</th><th class="n">Autonomous Ops</th><th class="n">Edge AI</th><th class="n">Org Changes</th><th class="n">Total</th></tr><tr><td class="co" style="color:#2dd4bf">TechnipFMC</td><td class="n" style="background:rgba(45,212,191,0.19);color:#e6fffb">1</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.36);color:#e6fffb">5</td><td class="n">6</td></tr><tr><td class="co" style="color:#60a5fa">SLB / OneSubsea</td><td class="n" style="background:rgba(45,212,191,0.36);color:#e6fffb">5</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.36);color:#e6fffb">5</td><td class="n" style="background:rgba(45,212,191,0.75);color:#e6fffb">14</td><td class="n">24</td></tr><tr><td class="co" style="color:#a78bfa">Baker Hughes</td><td class="n" style="background:rgba(45,212,191,0.49);color:#e6fffb">8</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.24);color:#e6fffb">2</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.19);color:#e6fffb">1</td><td class="n" style="background:rgba(45,212,191,0.36);color:#e6fffb">5</td><td class="n">16</td></tr><tr><td class="co" style="color:#f59e0b">Subsea7</td><td class="n" style="background:rgba(45,212,191,0.24);color:#e6fffb">2</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.28);color:#e6fffb">3</td><td class="n">5</td></tr><tr><td class="co" style="color:#f472b6">Saipem</td><td class="n" style="background:rgba(45,212,191,0.19);color:#e6fffb">1</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.32);color:#e6fffb">4</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.32);color:#e6fffb">4</td><td class="n">9</td></tr><tr><td class="co" style="color:#34d399">Aker Solutions</td><td class="n" style="background:rgba(45,212,191,0.24);color:#e6fffb">2</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.24);color:#e6fffb">2</td><td class="n">4</td></tr></table></div></div>
+<div class="swl" id="sw-live-tech"><h4>LIVE TECHNOLOGY SIGNALS · LAST 90 DAYS</h4><div class="m">Headlines naming each competitor and a technology topic · auto-updated 2026-12-18 04:31 · 64 signals stored (12 months) · counts show news activity, not capability</div><div class="x"><table><tr><th>Competitor</th><th class="n">Agentic AI</th><th class="n">Digital Twins</th><th class="n">Quantum</th><th class="n">Autonomous Ops</th><th class="n">Edge AI</th><th class="n">Org Changes</th><th class="n">Total</th></tr><tr><td class="co" style="color:#2dd4bf">TechnipFMC</td><td class="n" style="background:rgba(45,212,191,0.19);color:#d7e3e6">1</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.36);color:#d7e3e6">5</td><td class="n">6</td></tr><tr><td class="co" style="color:#60a5fa">SLB / OneSubsea</td><td class="n" style="background:rgba(45,212,191,0.36);color:#d7e3e6">5</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.36);color:#d7e3e6">5</td><td class="n" style="background:rgba(45,212,191,0.75);color:#d7e3e6">14</td><td class="n">24</td></tr><tr><td class="co" style="color:#a78bfa">Baker Hughes</td><td class="n" style="background:rgba(45,212,191,0.49);color:#d7e3e6">8</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.24);color:#d7e3e6">2</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.19);color:#d7e3e6">1</td><td class="n" style="background:rgba(45,212,191,0.36);color:#d7e3e6">5</td><td class="n">16</td></tr><tr><td class="co" style="color:#f59e0b">Subsea7</td><td class="n" style="background:rgba(45,212,191,0.24);color:#d7e3e6">2</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.28);color:#d7e3e6">3</td><td class="n">5</td></tr><tr><td class="co" style="color:#f472b6">Saipem</td><td class="n" style="background:rgba(45,212,191,0.19);color:#d7e3e6">1</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.32);color:#d7e3e6">4</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.32);color:#d7e3e6">4</td><td class="n">9</td></tr><tr><td class="co" style="color:#34d399">Aker Solutions</td><td class="n" style="background:rgba(45,212,191,0.24);color:#d7e3e6">2</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#1d2a2f">0</td><td class="n" style="background:rgba(45,212,191,0.24);color:#d7e3e6">2</td><td class="n">4</td></tr></table></div></div>
 <section class="section" id="agentic">
 <div class="swl"><h4>LATEST AGENTIC AI SIGNALS</h4><ul><li><span class="d">2026-12-14</span><span class="co" style="color:#a78bfa">BH</span> · <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNNlRVcmEwMjhFMnpWWHpQdHNhYVFESzVJdDh6Y0ZDUEZjVHJaMHExY2pVOE1yTjlWUFBmSVBRYWMzUGg0Zy1IYWI1MkFQSkxNTkZMTW9admM5dkRzUUh6Q3didzQxU3dVbldjazVDWVdBTFUybGM2Mm1Fb3BQbkMxZVRNd0IxSm5YRmp6ZGk2RXQ1cGEtYlc5dA?oc=5" target="_blank" rel="noopener">Baker Hughes sells subsea and flexible pipe unit to Expro for $3.5 billion - MLQ.ai</a></li><li><span class="d">2026-12-09</span><span class="co" style="color:#34d399">AKSO</span> · <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxORlEwR3pSZWxUNUVZSVpCV3FWQVpLQUEtSzVvYlNtSUpvSGs0NHN0SVJvcmxHaHh1UF9oSzFQMWhWZTg0SGFEd2RsdUJ0dGtSQ3JpVU1reE44X0VrMTk4TUdJQ3JwZHlKOGRSZzJsQmNtZ2pTZVFUMFZWYnlvZUdSbEFXZldtbVB3VnhuSzNvR0VqSnRz?oc=5" target="_blank" rel="noopener">Data Product Architect - AI-ready Data Products – Aker BP - energynews.pro</a></li><li><span class="d">2026-11-23</span><span class="co" style="color:#34d399">AKSO</span> · <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2otaTN5Y2kzTkVLWHZSTUxsMVpUWHBaSnBxdzl5bkR5TGw3di1VQzMyZUNQSDRJRXdNNXZTNTBudzNMSktoa2Y5SGRIWHVqaXh2TEx6cm9rNTBMcmtxYWg3WkFkTmFEUlZuWDV5YU1JR0lpMnlsNGRnSDduSGZPV2Nia0p5RERkemZfbndRX3VnT0lWWHFSbXRkcXNiVUpSZkJWS1NsWC12dERy?oc=5" target="_blank" rel="noopener">Moving AI from Digital Support to Intelligent Project Execution with ADA 2.0 - Aker Solutions</a></li><li><span class="d">2026-11-20</span><span class="co" style="color:#2dd4bf">FTI</span> · <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGlFaWZLWEREQjZWYkZjR0JLOU54eTd5SEhFX1YwZ0FwUHlEWTZ1MlRXZnZCRTZabEM4Tnh6NnVEVldhS29ZWFdjenN2amNZWjVfaTh4TnhLLTh5T2xtRlhPTDRHZ1pvTE5xYVJVYkRNUGg1YlRHT0hraVFTYjJRQjBMQ19uUFhHV2FNdnMxMU02azduRW5VNXoteEdhZkdXSlJjNzBQSkhUUnk1SFJ6c0JVNk4?oc=5" target="_blank" rel="noopener">TechnipFMC wins two ExxonMobil contracts worth up to $1.25 billion for Guyana&#x27;s Longtail project - MLQ.ai</a></li><li><span class="d">2026-11-20</span><span class="co" style="color:#f59e0b">S7</span> · <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOcy1xWEtYUzBqbjRYVUUtMVNnNl9XQk5yNzB1S2tyTERDMGtGZGVCSFk0UjBhXzV4cEFKYmh5cTh3X2tBUnd3OEpaa0d4MzhCRnhrMGZJSndUaDlCNFVEbjVTcW9ZZllkUVFZMHE4b0Zvd3NGOWU1Nlg0S2Y5UzBSMDdFZzI2OHhZa3BRQkwtYWZEMWY3MlVsM1g1aVlWdlpMUXBaWU40OXRuX3JaN1dtTkV6bHhwdEtORXFVY2FlRQ?oc=5" target="_blank" rel="noopener">Subsea7 raises its 2026 revenue guidance to about $8 billion as third-quarter adjusted EBITDA jumps 35% - MLQ.ai</a></li></ul></div>
   <div class="section-eyebrow">ADVANCED TECHNOLOGY 01</div>
@@ -448,7 +468,7 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
   <div class="topic-list">
 
     <!-- HOW TO ACHIEVE -->
-    <div class="topic-card open" style="--accent-color:var(--cyan);--icon-bg:rgba(77,187,255,.12)">
+    <div class="topic-card open" style="--accent-color:var(--cyan);--icon-bg:rgba(45,212,191,.12)">
       <div class="topic-header" onclick="toggleTopic(this)">
         <div class="topic-icon">🛠️</div>
         <div class="topic-meta">
@@ -464,9 +484,9 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
             <div class="block-title">Foundation: AI Co-Pilot Integration</div>
             <div class="block-text">Embed AI co-pilots into <strong>Subsea Studio FD and PE</strong> using existing LLM APIs (OpenAI GPT-5, Anthropic Claude, Azure OpenAI, or a private deployment). Co-pilots assist engineers in scenario generation, FEED parameter suggestion, and document summarisation. <strong>No rearchitecting required</strong> — these plug into existing workflows via APIs.</div>
             <ul class="step-list">
-              <li><span class="step-num" style="background:rgba(77,187,255,.15);color:var(--cyan)">1</span><span>Identify 3–5 repetitive engineering tasks in Subsea Studio FD (scenario iteration, document cross-referencing, supplier comparison)</span></li>
-              <li><span class="step-num" style="background:rgba(77,187,255,.15);color:var(--cyan)">2</span><span>Deploy a <strong>sandboxed LLM API integration</strong> on the Hyderabad software hub infrastructure</span></li>
-              <li><span class="step-num" style="background:rgba(77,187,255,.15);color:var(--cyan)">3</span><span>Measure cycle time reduction on a live FEED project — target 30% faster scenario iteration</span></li>
+              <li><span class="step-num" style="background:rgba(45,212,191,.15);color:var(--cyan)">1</span><span>Identify 3–5 repetitive engineering tasks in Subsea Studio FD (scenario iteration, document cross-referencing, supplier comparison)</span></li>
+              <li><span class="step-num" style="background:rgba(45,212,191,.15);color:var(--cyan)">2</span><span>Deploy a <strong>sandboxed LLM API integration</strong> on the Hyderabad software hub infrastructure</span></li>
+              <li><span class="step-num" style="background:rgba(45,212,191,.15);color:var(--cyan)">3</span><span>Measure cycle time reduction on a live FEED project — target 30% faster scenario iteration</span></li>
             </ul>
           </div>
           <div class="content-block">
@@ -474,9 +494,9 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
             <div class="block-title">Agentic Loops: Autonomous Task Execution</div>
             <div class="block-text">Move from assistive co-pilots to <strong>autonomous agents</strong> that can complete multi-step tasks: running pipeline stress simulations, generating bid comparisons, flagging integrity anomalies, and drafting inspection reports — all without a human initiating each step. Frameworks: <strong>LangChain Agents, AutoGen (Microsoft), or CrewAI</strong>.</div>
             <ul class="step-list">
-              <li><span class="step-num" style="background:rgba(77,187,255,.15);color:var(--cyan)">1</span><span>Define agent guardrails and approval workflows — human-in-loop for high-consequence decisions</span></li>
-              <li><span class="step-num" style="background:rgba(77,187,255,.15);color:var(--cyan)">2</span><span>Connect agents to <strong>Subsea Studio data APIs, SAP, and e-Mission™</strong> as data sources</span></li>
-              <li><span class="step-num" style="background:rgba(77,187,255,.15);color:var(--cyan)">3</span><span>Pilot first autonomous agent on non-critical workflow: daily anomaly report generation</span></li>
+              <li><span class="step-num" style="background:rgba(45,212,191,.15);color:var(--cyan)">1</span><span>Define agent guardrails and approval workflows — human-in-loop for high-consequence decisions</span></li>
+              <li><span class="step-num" style="background:rgba(45,212,191,.15);color:var(--cyan)">2</span><span>Connect agents to <strong>Subsea Studio data APIs, SAP, and e-Mission™</strong> as data sources</span></li>
+              <li><span class="step-num" style="background:rgba(45,212,191,.15);color:var(--cyan)">3</span><span>Pilot first autonomous agent on non-critical workflow: daily anomaly report generation</span></li>
             </ul>
           </div>
           <div class="content-block">
@@ -484,16 +504,16 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
             <div class="block-title">Autonomous Integrity Management</div>
             <div class="block-text">Full agentic loop: agents monitor subsea sensor feeds 24/7, trigger ROV/AUV dispatch when anomalies are detected, update digital twins, and generate regulatory-ready reports. Human role shifts to <strong>exception management</strong> — reviewing agent recommendations, not initiating tasks.</div>
             <div class="tags">
-              <span class="tag" style="border-color:#2E8FFF44;color:#4DBBFF">LangChain</span>
-              <span class="tag" style="border-color:#2E8FFF44;color:#4DBBFF">AutoGen</span>
-              <span class="tag" style="border-color:#2E8FFF44;color:#4DBBFF">GPT-5</span>
-              <span class="tag" style="border-color:#2E8FFF44;color:#4DBBFF">Claude API</span>
-              <span class="tag" style="border-color:#2E8FFF44;color:#4DBBFF">Subsea Studio APIs</span>
+              <span class="tag" style="border-color:#2E8FFF44;color:#2dd4bf">LangChain</span>
+              <span class="tag" style="border-color:#2E8FFF44;color:#2dd4bf">AutoGen</span>
+              <span class="tag" style="border-color:#2E8FFF44;color:#2dd4bf">GPT-5</span>
+              <span class="tag" style="border-color:#2E8FFF44;color:#2dd4bf">Claude API</span>
+              <span class="tag" style="border-color:#2E8FFF44;color:#2dd4bf">Subsea Studio APIs</span>
             </div>
           </div>
         </div>
 
-        <div class="callout" style="border-color:var(--cyan);background:rgba(77,187,255,.05)">
+        <div class="callout" style="border-color:var(--cyan);background:rgba(45,212,191,.05)">
           <strong>Key Investment:</strong> Establish an AI Centre of Excellence (CoE) — a dedicated team of 8–12 (data scientists, AI engineers, subsea domain experts) with a ring-fenced budget of ~$15–25M over 3 years. This is the single highest-leverage organisational investment available.
           <cite>BENCHMARKED AGAINST: SLB Lumi platform build-out (~$40M AI investment 2022–2024)</cite>
         </div>
@@ -523,31 +543,31 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
           <tbody>
             <tr>
               <td><div class="comp-name">SLB</div><div style="font-size:10px;color:var(--muted)">Schlumberger</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600;">Lumi™ Data & AI Platform</div><div class="comp-desc">Industry's first purpose-built O&G AI platform. Unifies data, ML models, and workflows across the well lifecycle. Agents that autonomously monitor well performance and flag interventions.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600;">Lumi™ Data & AI Platform</div><div class="comp-desc">Industry's first purpose-built O&G AI platform. Unifies data, ML models, and workflows across the well lifecycle. Agents that autonomously monitor well performance and flag interventions.</div></td>
               <td><span class="comp-status" style="border-color:#00B087;color:#00B087;background:rgba(0,176,135,.1)">COMMERCIAL</span></td>
               <td class="comp-desc">Deployed across <strong>100+ operators</strong> globally. Reduced well failure response time from days to <strong>under 4 hours</strong> via autonomous monitoring agents. $500M+ invested in platform.</td>
             </tr>
             <tr>
               <td><div class="comp-name">Baker Hughes</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600;">BH AI + Leucipa™</div><div class="comp-desc">Leucipa is an automated field production optimisation system. AI agents that autonomously adjust choke valves, ESP settings, and injection rates to maximise production.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600;">BH AI + Leucipa™</div><div class="comp-desc">Leucipa is an automated field production optimisation system. AI agents that autonomously adjust choke valves, ESP settings, and injection rates to maximise production.</div></td>
               <td><span class="comp-status" style="border-color:#00B087;color:#00B087;background:rgba(0,176,135,.1)">DEPLOYED</span></td>
               <td class="comp-desc">Leucipa deployed at BP, TotalEnergies, Shell. Claims <strong>2–5% incremental production uplift</strong> from autonomous optimisation. Partnership with AWS for cloud-native deployment.</td>
             </tr>
             <tr>
               <td><div class="comp-name">Halliburton</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600;">iCruise® + AI Drilling</div><div class="comp-desc">AI-driven autonomous drilling — directional drilling decisions made by the downhole tool itself, not a surface operator. Fully closed-loop steering in real time.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600;">iCruise® + AI Drilling</div><div class="comp-desc">AI-driven autonomous drilling — directional drilling decisions made by the downhole tool itself, not a surface operator. Fully closed-loop steering in real time.</div></td>
               <td><span class="comp-status" style="border-color:#F5A623;color:#F5A623;background:rgba(245,166,35,.1)">SCALING</span></td>
               <td class="comp-desc">Demonstrated <strong>30% reduction in drilling time</strong> on complex directional wells. Eliminates MWD transmission delays that previously prevented real-time steering.</td>
             </tr>
             <tr>
               <td><div class="comp-name">Aker Solutions</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600;">Akselos Digital Twin + AI</div><div class="comp-desc">Physics-informed AI models for structural integrity. Combines FEA simulation with real sensor data to predict fatigue life with machine precision.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600;">Akselos Digital Twin + AI</div><div class="comp-desc">Physics-informed AI models for structural integrity. Combines FEA simulation with real sensor data to predict fatigue life with machine precision.</div></td>
               <td><span class="comp-status" style="border-color:#F5A623;color:#F5A623;background:rgba(245,166,35,.1)">GROWING</span></td>
               <td class="comp-desc">Deployed on Equinor's Johan Sverdrup — <strong>40% reduction in inspection costs</strong> vs. conventional ROV programmes. Regulatory accepted in Norway.</td>
             </tr>
             <tr>
               <td><div class="comp-name">Subsea 7</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600;">i-Tech Services + AI IMR</div><div class="comp-desc">AI-enhanced ROV mission planning and post-inspection analytics. Automated defect detection from camera footage using computer vision models.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600;">i-Tech Services + AI IMR</div><div class="comp-desc">AI-enhanced ROV mission planning and post-inspection analytics. Automated defect detection from camera footage using computer vision models.</div></td>
               <td><span class="comp-status" style="border-color:#BB77FF;color:#BB77FF;background:rgba(187,119,255,.1)">EMERGING</span></td>
               <td class="comp-desc">Computer vision reduced manual inspection review time by <strong>65%</strong>. Targeted fully autonomous ROV missions on North Sea assets in 2025 — current status to verify.</td>
             </tr>
@@ -669,25 +689,25 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
           <tbody>
             <tr>
               <td><div class="comp-name">Siemens Energy</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Siemens Xcelerator + Industrial Metaverse</div><div class="comp-desc">Physics-based digital twins of compressors, turbines, and subsurface assets. Partners with NVIDIA Omniverse for photorealistic simulation.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Siemens Xcelerator + Industrial Metaverse</div><div class="comp-desc">Physics-based digital twins of compressors, turbines, and subsurface assets. Partners with NVIDIA Omniverse for photorealistic simulation.</div></td>
               <td><span class="comp-status" style="border-color:#00B087;color:#00B087;background:rgba(0,176,135,.1)">COMMERCIAL</span></td>
               <td class="comp-desc"><strong>30% reduction in unplanned downtime</strong> on LNG plant turbines. EU-funded project to standardise industrial twins.</td>
             </tr>
             <tr>
               <td><div class="comp-name">SLB</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Petrel™ + OSDU Twin</div><div class="comp-desc">Reservoir and wellbore twins integrated with OSDU open data standard. SLB is the dominant provider of subsurface simulation twins globally.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Petrel™ + OSDU Twin</div><div class="comp-desc">Reservoir and wellbore twins integrated with OSDU open data standard. SLB is the dominant provider of subsurface simulation twins globally.</div></td>
               <td><span class="comp-status" style="border-color:#00B087;color:#00B087;background:rgba(0,176,135,.1)">DOMINANT</span></td>
               <td class="comp-desc">Petrel used by <strong>95% of major operators</strong>. Subsurface twin market share estimated at 60%+.</td>
             </tr>
             <tr>
               <td><div class="comp-name">Aker Solutions</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Akselos Structural Twin</div><div class="comp-desc">Reduced-order physics models for structural integrity. 1000× faster than full FEA, enabling real-time structural health monitoring.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Akselos Structural Twin</div><div class="comp-desc">Reduced-order physics models for structural integrity. 1000× faster than full FEA, enabling real-time structural health monitoring.</div></td>
               <td><span class="comp-status" style="border-color:#F5A623;color:#F5A623;background:rgba(245,166,35,.1)">SCALING</span></td>
               <td class="comp-desc">Deployed on 8 North Sea platforms. <strong>Equinor partnership</strong> for full fleet rollout.</td>
             </tr>
             <tr>
               <td><div class="comp-name">AVEVA (AVEVA ONE)</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">AVEVA Digital Twin</div><div class="comp-desc">Asset lifecycle digital twin covering EPC through operations. Strong in refinery and pipeline segments.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">AVEVA Digital Twin</div><div class="comp-desc">Asset lifecycle digital twin covering EPC through operations. Strong in refinery and pipeline segments.</div></td>
               <td><span class="comp-status" style="border-color:#00B087;color:#00B087;background:rgba(0,176,135,.1)">ESTABLISHED</span></td>
               <td class="comp-desc">Used in <strong>Shell's global refinery network</strong>. Acquired by Schneider Electric — massive integration into industrial control ecosystem.</td>
             </tr>
@@ -810,25 +830,25 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
           <tbody>
             <tr>
               <td><div class="comp-name">ExxonMobil</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">IBM Quantum Network Member</div><div class="comp-desc">Using quantum computing for fluid simulation, LNG shipping route optimisation, and chemical process design. One of the first O&G companies in IBM's quantum network.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">IBM Quantum Network Member</div><div class="comp-desc">Using quantum computing for fluid simulation, LNG shipping route optimisation, and chemical process design. One of the first O&G companies in IBM's quantum network.</div></td>
               <td class="comp-desc">Route optimisation, molecular simulation</td>
               <td><span class="comp-status" style="border-color:#F5A623;color:#F5A623;background:rgba(245,166,35,.1)">ACTIVE R&D</span></td>
             </tr>
             <tr>
               <td><div class="comp-name">TotalEnergies</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Cambridge Quantum + IonQ</div><div class="comp-desc">Quantum machine learning for seismic interpretation. Demonstrated speedup on seismic inversion problems — critical for reservoir characterisation.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Cambridge Quantum + IonQ</div><div class="comp-desc">Quantum machine learning for seismic interpretation. Demonstrated speedup on seismic inversion problems — critical for reservoir characterisation.</div></td>
               <td class="comp-desc">Seismic interpretation, reservoir modelling</td>
               <td><span class="comp-status" style="border-color:#F5A623;color:#F5A623;background:rgba(245,166,35,.1)">PILOT</span></td>
             </tr>
             <tr>
               <td><div class="comp-name">Repsol</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Quantum Optimization Lab</div><div class="comp-desc">Dedicated quantum research unit. Focusing on portfolio optimisation and energy mix planning using quantum annealing (D-Wave).</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Quantum Optimization Lab</div><div class="comp-desc">Dedicated quantum research unit. Focusing on portfolio optimisation and energy mix planning using quantum annealing (D-Wave).</div></td>
               <td class="comp-desc">Portfolio optimisation, energy mix</td>
               <td><span class="comp-status" style="border-color:#BB77FF;color:#BB77FF;background:rgba(187,119,255,.1)">RESEARCH</span></td>
             </tr>
             <tr>
               <td><div class="comp-name">Halliburton</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Landmark + Quantum Feasibility</div><div class="comp-desc">Exploring quantum acceleration for their Landmark DecisionSpace reservoir simulation platform. No public deployment yet.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Landmark + Quantum Feasibility</div><div class="comp-desc">Exploring quantum acceleration for their Landmark DecisionSpace reservoir simulation platform. No public deployment yet.</div></td>
               <td class="comp-desc">Reservoir simulation acceleration</td>
               <td><span class="comp-status" style="border-color:var(--muted);color:var(--muted);background:rgba(90,104,152,.1)">EXPLORING</span></td>
             </tr>
@@ -910,25 +930,25 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
           <tbody>
             <tr>
               <td><div class="comp-name">Oceaneering</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Freedom™ AUV</div><div class="comp-desc">Resident AUV system designed to live on the seabed — docks at a subsea charging station, conducts autonomous inspection missions, and returns to dock without surface support. World-first resident AUV in commercial use.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Freedom™ AUV</div><div class="comp-desc">Resident AUV system designed to live on the seabed — docks at a subsea charging station, conducts autonomous inspection missions, and returns to dock without surface support. World-first resident AUV in commercial use.</div></td>
               <td><span class="comp-status" style="border-color:#00B087;color:#00B087;background:rgba(0,176,135,.1)">COMMERCIAL</span></td>
               <td class="comp-desc">Deployed at Shell's Penguins field (North Sea). <strong>Eliminated surface vessel for routine inspection</strong> — $6M/year vessel cost saving per asset. Planned expansion to 10+ fields in 2025 — current status to verify.</td>
             </tr>
             <tr>
               <td><div class="comp-name">Subsea 7</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">i-Tech 7 Autonomous IMR</div><div class="comp-desc">Developing autonomous ROV capability for inspection, maintenance, and repair — reducing tether dependency and enabling simultaneous multi-vehicle operations from a single vessel.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">i-Tech 7 Autonomous IMR</div><div class="comp-desc">Developing autonomous ROV capability for inspection, maintenance, and repair — reducing tether dependency and enabling simultaneous multi-vehicle operations from a single vessel.</div></td>
               <td><span class="comp-status" style="border-color:#F5A623;color:#F5A623;background:rgba(245,166,35,.1)">PILOT</span></td>
               <td class="comp-desc"><strong>65% reduction in post-inspection data review time</strong> using computer vision. Targeted full autonomous ROV missions by end-2025 — current status to verify.</td>
             </tr>
             <tr>
               <td><div class="comp-name">Saab Seaeye</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Sabertooth AUV/ROV Hybrid</div><div class="comp-desc">World's only hover-capable AUV — can switch between free-swimming and manipulator modes. Conducts both survey and intervention autonomously. Used by multiple O&G operators for resident operations.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Sabertooth AUV/ROV Hybrid</div><div class="comp-desc">World's only hover-capable AUV — can switch between free-swimming and manipulator modes. Conducts both survey and intervention autonomously. Used by multiple O&G operators for resident operations.</div></td>
               <td><span class="comp-status" style="border-color:#00B087;color:#00B087;background:rgba(0,176,135,.1)">ESTABLISHED</span></td>
               <td class="comp-desc">Deployed at TotalEnergies, bp, and Equinor assets. TechnipFMC could <strong>partner or integrate Sabertooth</strong> into its own autonomous operations offering.</td>
             </tr>
             <tr>
               <td><div class="comp-name">Aker Solutions</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">LifeTime™ Integrity Platform</div><div class="comp-desc">Predictive integrity analytics platform. ML models trained on 30+ years of Aker subsea asset data. Predicts corrosion, fatigue, and valve degradation with 85% accuracy at 90-day horizon.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">LifeTime™ Integrity Platform</div><div class="comp-desc">Predictive integrity analytics platform. ML models trained on 30+ years of Aker subsea asset data. Predicts corrosion, fatigue, and valve degradation with 85% accuracy at 90-day horizon.</div></td>
               <td><span class="comp-status" style="border-color:#F5A623;color:#F5A623;background:rgba(245,166,35,.1)">SCALING</span></td>
               <td class="comp-desc"><strong>40% inspection cost reduction</strong> on Equinor Johan Sverdrup. Regulatory-accepted predictive maintenance programme — first in Norway.</td>
             </tr>
@@ -998,19 +1018,19 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
           <tbody>
             <tr>
               <td><div class="comp-name">SLB</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Lumi Private Cloud + Edge</div><div class="comp-desc">Lumi deployed as private on-premise instances for Saudi Aramco and ADNOC — full sovereign AI with no data leaving the operator's infrastructure. Edge variant for offshore real-time well monitoring.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Lumi Private Cloud + Edge</div><div class="comp-desc">Lumi deployed as private on-premise instances for Saudi Aramco and ADNOC — full sovereign AI with no data leaving the operator's infrastructure. Edge variant for offshore real-time well monitoring.</div></td>
               <td class="comp-desc">Saudi Arabia, UAE, deepwater GOM</td>
               <td><span class="comp-status" style="border-color:#00B087;color:#00B087;background:rgba(0,176,135,.1)">DEPLOYED</span></td>
             </tr>
             <tr>
               <td><div class="comp-name">Baker Hughes</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">BH AI Edge (AWS Greengrass)</div><div class="comp-desc">AWS Greengrass edge runtime deployed on wellsite hardware — AI inference on-rig without cloud. Partners with AWS Local Zones for regional sovereignty.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">BH AI Edge (AWS Greengrass)</div><div class="comp-desc">AWS Greengrass edge runtime deployed on wellsite hardware — AI inference on-rig without cloud. Partners with AWS Local Zones for regional sovereignty.</div></td>
               <td class="comp-desc">Middle East, offshore West Africa</td>
               <td><span class="comp-status" style="border-color:#F5A623;color:#F5A623;background:rgba(245,166,35,.1)">SCALING</span></td>
             </tr>
             <tr>
               <td><div class="comp-name">KONGSBERG Digital</div></td>
-              <td><div style="color:#4DBBFF;font-size:12px;font-weight:600">Kognifai Edge AI</div><div class="comp-desc">Edge-native AI platform deployed directly on offshore asset hardware (vessels, platforms). Real-time fuel optimisation, stability monitoring, and predictive maintenance with zero cloud latency.</div></td>
+              <td><div style="color:#2dd4bf;font-size:12px;font-weight:600">Kognifai Edge AI</div><div class="comp-desc">Edge-native AI platform deployed directly on offshore asset hardware (vessels, platforms). Real-time fuel optimisation, stability monitoring, and predictive maintenance with zero cloud latency.</div></td>
               <td class="comp-desc">North Sea, offshore Norway</td>
               <td><span class="comp-status" style="border-color:#00B087;color:#00B087;background:rgba(0,176,135,.1)">COMMERCIAL</span></td>
             </tr>
@@ -1032,7 +1052,7 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
 
   <div class="topic-list">
 
-    <div class="topic-card open" style="--accent-color:var(--cyan);--icon-bg:rgba(77,187,255,.12)">
+    <div class="topic-card open" style="--accent-color:var(--cyan);--icon-bg:rgba(45,212,191,.12)">
       <div class="topic-header" onclick="toggleTopic(this)">
         <div class="topic-icon">🧠</div>
         <div class="topic-meta">
@@ -1156,7 +1176,7 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
 
   </div>
 
-  <div class="swc" id="sw-scorecard"><h4>MATURITY SCORECARD · DATA-DRIVEN</h4><div class="m">Levels from data/tech_scores.csv (0 Absent · 1 Exploring · 2 Pilot · 3 Deployed · 4 Commercial/Leading) · scores reviewed 18 DEC 2026 · ▲▼ = changed in last 180 days · sparkline = 12-month headline activity, number = last 90 days (Δ vs previous 90) · updated 2026-12-18 04:00</div><div class="x"><table><tr><th>Company</th><th>AI / Agentic Platform</th><th>Digital Twin</th><th>Autonomous ROV/AUV</th><th>EPCI Integration</th><th>New Energy Delivery</th><th>Quantum Computing</th></tr><tr><td><b>TechnipFMC</b></td><td title="Deployed"><span class="lv">3</span>PARTIAL<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,2"/></svg> <span class="up">1 (+1)</span></td><td title="Commercial / Leading"><span class="lv">4</span>STRONG<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Absent"><span class="lv">0</span>ABSENT<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Commercial / Leading"><span class="lv">4</span>LEADING</td><td title="Commercial / Leading"><span class="lv">4</span>STRONG</td><td title="Absent"><span class="lv">0</span>ABSENT<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td></tr><tr><td><b>SLB</b></td><td title="Commercial / Leading"><span class="lv">4</span>LEADING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,13 60,2 66,16"/></svg> <span class="up">5 (+5)</span></td><td title="Commercial / Leading"><span class="lv">4</span>DOMINANT<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Deployed"><span class="lv">3</span>PARTIAL<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td class="m">n/a</td><td title="Deployed"><span class="lv">3</span>GROWING</td><td title="Exploring"><span class="lv">1</span>EXPLORING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td></tr><tr><td><b>Baker Hughes</b></td><td title="Commercial / Leading"><span class="lv">4</span>STRONG<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,14 60,2 66,14"/></svg> <span class="up">8 (+8)</span></td><td title="Deployed"><span class="lv">3</span>GROWING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Exploring"><span class="lv">1</span>BASIC<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td class="m">n/a</td><td title="Deployed"><span class="lv">3</span>GROWING</td><td title="Exploring"><span class="lv">1</span>EXPLORING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,2"/></svg> <span class="up">2 (+2)</span></td></tr><tr><td><b>Oceaneering</b></td><td title="Exploring"><span class="lv">1</span>BASIC</td><td title="Exploring"><span class="lv">1</span>BASIC</td><td title="Commercial / Leading"><span class="lv">4</span>LEADING</td><td class="m">n/a</td><td title="Exploring"><span class="lv">1</span>BASIC</td><td class="m">n/a</td></tr><tr><td><b>Aker Solutions</b></td><td title="Deployed"><span class="lv">3</span>GROWING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,2"/></svg> <span class="up">2 (+2)</span></td><td title="Commercial / Leading"><span class="lv">4</span>STRONG<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Deployed"><span class="lv">3</span>GROWING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Deployed"><span class="lv">3</span>PARTIAL</td><td title="Commercial / Leading"><span class="lv">4</span>STRONG</td><td class="m">n/a</td></tr><tr><td><b>Subsea 7</b></td><td title="Pilot"><span class="lv">2</span>EMERGING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,2"/></svg> <span class="up">2 (+2)</span></td><td title="Deployed"><span class="lv">3</span>GROWING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Pilot"><span class="lv">2</span>PILOT<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Deployed"><span class="lv">3</span>PARTIAL</td><td title="Commercial / Leading"><span class="lv">4</span>STRONG</td><td class="m">n/a</td></tr></table></div><h4 style="margin-top:12px">EVIDENCE QUEUE · NEEDS YOUR APPROVAL</h4><div class="m">Headlines suggesting a higher level. To approve: edit data/tech_scores.csv (level, since, prev_level, evidence). Nothing changes automatically.</div><ul><li>2026-11-20 · <b>TechnipFMC</b> · AI / Agentic Platform: Deployed → <span class="up">Commercial / Leading</span> — <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGlFaWZLWEREQjZWYkZjR0JLOU54eTd5SEhFX1YwZ0FwUHlEWTZ1MlRXZnZCRTZabEM4Tnh6NnVEVldhS29ZWFdjenN2amNZWjVfaTh4TnhLLTh5T2xtRlhPTDRHZ1pvTE5xYVJVYkRNUGg1YlRHT0hraVFTYjJRQjBMQ19uUFhHV2FNdnMxMU02azduRW5VNXoteEdhZkdXSlJjNzBQSkhUUnk1SFJ6c0JVNk4?oc=5" target="_blank" rel="noopener">TechnipFMC wins two ExxonMobil contracts worth up to $1.25 billion for Guyana&#x27;s Longtail project - MLQ.ai</a></li></ul></div>
+  <div class="swc" id="sw-scorecard"><h4>MATURITY SCORECARD · DATA-DRIVEN</h4><div class="m">Levels from data/tech_scores.csv (0 Absent · 1 Exploring · 2 Pilot · 3 Deployed · 4 Commercial/Leading) · scores reviewed 18 DEC 2026 · ▲▼ = changed in last 180 days · sparkline = 12-month headline activity, number = last 90 days (Δ vs previous 90) · updated 2026-12-18 04:31</div><div class="x"><table><tr><th>Company</th><th>AI / Agentic Platform</th><th>Digital Twin</th><th>Autonomous ROV/AUV</th><th>EPCI Integration</th><th>New Energy Delivery</th><th>Quantum Computing</th></tr><tr><td><b>TechnipFMC</b></td><td title="Deployed"><span class="lv">3</span>PARTIAL<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,2"/></svg> <span class="up">1 (+1)</span></td><td title="Commercial / Leading"><span class="lv">4</span>STRONG<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Absent"><span class="lv">0</span>ABSENT<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Commercial / Leading"><span class="lv">4</span>LEADING</td><td title="Commercial / Leading"><span class="lv">4</span>STRONG</td><td title="Absent"><span class="lv">0</span>ABSENT<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td></tr><tr><td><b>SLB</b></td><td title="Commercial / Leading"><span class="lv">4</span>LEADING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,13 60,2 66,16"/></svg> <span class="up">5 (+5)</span></td><td title="Commercial / Leading"><span class="lv">4</span>DOMINANT<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Deployed"><span class="lv">3</span>PARTIAL<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td class="m">n/a</td><td title="Deployed"><span class="lv">3</span>GROWING</td><td title="Exploring"><span class="lv">1</span>EXPLORING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td></tr><tr><td><b>Baker Hughes</b></td><td title="Commercial / Leading"><span class="lv">4</span>STRONG<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,14 60,2 66,14"/></svg> <span class="up">8 (+8)</span></td><td title="Deployed"><span class="lv">3</span>GROWING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Exploring"><span class="lv">1</span>BASIC<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td class="m">n/a</td><td title="Deployed"><span class="lv">3</span>GROWING</td><td title="Exploring"><span class="lv">1</span>EXPLORING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,2"/></svg> <span class="up">2 (+2)</span></td></tr><tr><td><b>Oceaneering</b></td><td title="Exploring"><span class="lv">1</span>BASIC</td><td title="Exploring"><span class="lv">1</span>BASIC</td><td title="Commercial / Leading"><span class="lv">4</span>LEADING</td><td class="m">n/a</td><td title="Exploring"><span class="lv">1</span>BASIC</td><td class="m">n/a</td></tr><tr><td><b>Aker Solutions</b></td><td title="Deployed"><span class="lv">3</span>GROWING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,2"/></svg> <span class="up">2 (+2)</span></td><td title="Commercial / Leading"><span class="lv">4</span>STRONG<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Deployed"><span class="lv">3</span>GROWING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Deployed"><span class="lv">3</span>PARTIAL</td><td title="Commercial / Leading"><span class="lv">4</span>STRONG</td><td class="m">n/a</td></tr><tr><td><b>Subsea 7</b></td><td title="Pilot"><span class="lv">2</span>EMERGING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,2"/></svg> <span class="up">2 (+2)</span></td><td title="Deployed"><span class="lv">3</span>GROWING<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Pilot"><span class="lv">2</span>PILOT<br><svg width="72" height="18" viewBox="0 0 72 18" aria-hidden="true"><polyline fill="none" stroke="#2dd4bf" stroke-width="1.5" points="0,16 6,16 12,16 18,16 24,16 30,16 36,16 42,16 48,16 54,16 60,16 66,16"/></svg> <span class="m">0 (+0)</span></td><td title="Deployed"><span class="lv">3</span>PARTIAL</td><td title="Commercial / Leading"><span class="lv">4</span>STRONG</td><td class="m">n/a</td></tr></table></div><h4 style="margin-top:12px">EVIDENCE QUEUE · NEEDS YOUR APPROVAL</h4><div class="m">Headlines suggesting a higher level. To approve: edit data/tech_scores.csv (level, since, prev_level, evidence). Nothing changes automatically.</div><ul><li>2026-11-20 · <b>TechnipFMC</b> · AI / Agentic Platform: Deployed → <span class="up">Commercial / Leading</span> — <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGlFaWZLWEREQjZWYkZjR0JLOU54eTd5SEhFX1YwZ0FwUHlEWTZ1MlRXZnZCRTZabEM4Tnh6NnVEVldhS29ZWFdjenN2amNZWjVfaTh4TnhLLTh5T2xtRlhPTDRHZ1pvTE5xYVJVYkRNUGg1YlRHT0hraVFTYjJRQjBMQ19uUFhHV2FNdnMxMU02azduRW5VNXoteEdhZkdXSlJjNzBQSkhUUnk1SFJ6c0JVNk4?oc=5" target="_blank" rel="noopener">TechnipFMC wins two ExxonMobil contracts worth up to $1.25 billion for Guyana&#x27;s Longtail project - MLQ.ai</a></li></ul></div>
 <table class="comp-table" style="margin-top:28px">
     <thead>
       <tr>
