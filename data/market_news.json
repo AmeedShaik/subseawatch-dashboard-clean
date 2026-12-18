@@ -166,9 +166,13 @@
    {
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSWhPcUZnUWhYZEVYYmR5RzlRMUpfOEVpTjV3UExIR293QmkyWmh1MXNNZXdKanVFRnU2R0FuaUxSNWN2R3VBNF9XWUpWZWR0MDZNVHVpdkUxV1ZoUy1nUkp5Y21YS0ZwT1c1eHdVUl9QZURWajZEakt0cGUyb01ZdmxaREZUZnkwSlh4TWxKRzF5NU91SXNrR2NubTRiLXB4b3N6WTd6RHZ4TlhkRTJBMWRWckdDQQ?oc=5",
     "source": "Investing.com Nigeria"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZzBUbXZvTm9ia0JCMXNRamxxbHM2RERKWERxaHRMZzBMcEE2MmpqbkR6MHVhV2ZLS3o5OTZraWppMUtRYnJ6X05BS1pCQnVqN3NKbUZaS3VnN2U5MUVLbjMzYkFSWEt4RHhieWpmYk5vbURYSzJFRTh1MnZlbVh4ZDl1Tlc3ekFnaXE0RmJxbmdtVjdnakQ4dmMyczUxNjdGM29CbkdIbzJXdEZjeHNxY3BqREdCRzNiUnfSAccBQVVfeXFMUG9GVWx1UjFiUWNHZ0pRT3RvRGc3OVJ4Zlh1Yll5YUp1SUl6MXk5c1E1U2VUSUhHMTM4RDJuY1RpZlVweXU4emlpeVZpTlNHZmV3dFYxSHpFOTVpXzRDTmYyeU1HdkxfemN4TjB5NmZPNEpwZ01SZ05oeXl3Tnloci16SmRlcTdBdVNNU3FiTFJaeVZ2RWR0RFNYLXFDdzlHV0xGNFlWUExZTG15M0hrdnhKNUtJOElBelgybTNlSEJLYW03Nm5yWQ?oc=5",
+    "source": "Baird Maritime"
    }
   ],
-  "n_sources": 3
+  "n_sources": 4
  },
  {
   "title": "Engie and PGE target 2032 for Baltica 9+ offshore wind farm - energynews.pro",
@@ -572,6 +576,132 @@
   "sources": [
    {
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNXJsMWhMNm1uVkVHTjhEMVhOa1FnQV9PekdKSWg3T1ZNY2JZOE93UTh6cndhQUF6aEdzYk4xOXJjZzktYUNtaFBNWGhDMk5jeTZXRGc1Qm1DLXpWNFl5bmRSRmVuREtmYW9WZFBzajV5a0plUlNqVmRyTkx6cWE1aWc0UDRsa3pBNU05SWpZU1JTQ2tLNU9FTlVhSDF5NmltVnFMYUlGT010RXQzRUE?oc=5",
+    "source": "Offshore Engineer Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "ExxonMobil turns once more to SLB OneSubsea for Longtail umbilicals - Offshore Magazine",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWVNEM3hvblFQaFhlc2NQMlFOZkFCUGx5a2E0YzF4d1llRWhoQVBMaW9Sd1Z5dXRTX2JoSlNmMWx0TUhETGprTTZlRUVQNGY4Skd6V3AxNVZ3SWNrb2xRNTkzZnhuclpGNlBma0RRTDd0X1ppR25KaTg2MEZycXhxYWpIbjhUbmc2b19UdVNwUGlZT0RQV1dTeXA0RTg2Yi1ybXJidW1JQ1BobzVHQXkwM1JZc09zYlR0VVRsaDRFcEpPNjVBM1E?oc=5",
+  "date": "2026-12-18",
+  "source": "Offshore Magazine",
+  "id": "a05161d25e4a",
+  "cat": "Market / Outlook",
+  "cos": [
+   "SLB / OneSubsea",
+   "ExxonMobil"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWVNEM3hvblFQaFhlc2NQMlFOZkFCUGx5a2E0YzF4d1llRWhoQVBMaW9Sd1Z5dXRTX2JoSlNmMWx0TUhETGprTTZlRUVQNGY4Skd6V3AxNVZ3SWNrb2xRNTkzZnhuclpGNlBma0RRTDd0X1ppR25KaTg2MEZycXhxYWpIbjhUbmc2b19UdVNwUGlZT0RQV1dTeXA0RTg2Yi1ybXJidW1JQ1BobzVHQXkwM1JZc09zYlR0VVRsaDRFcEpPNjVBM1E?oc=5",
+    "source": "Offshore Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Equinor advances Wisting FPSO, Barents Sea gas export plans - Offshore Magazine",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN2RTUjFtSS1fM0xsT2VRZXYyNmpjUFI0NjFfVHhqUTFKclIweEtxRkZaSTVKcURvWV9UTVNUaFdTcUJrVEZLcVR5bzd1U3V0RFJPUWV4VUplLWIzb0FZOEI3Q3lVeTV4M3p2Ykp4dXRpcnE3V2w5djVJVWhHQksyZzEydnFnWFQzbWhhcFNvSFgyOG1UaTVhRWVPQ2ZwcElpNTM0azhycFJmQk5sMkdPRWVTdk1Bcjc3OVhz?oc=5",
+  "date": "2026-12-18",
+  "source": "Offshore Magazine",
+  "id": "7cb62412af0e",
+  "cat": "Market / Outlook",
+  "cos": [
+   "Equinor"
+  ],
+  "region": "Norway / North Sea",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN2RTUjFtSS1fM0xsT2VRZXYyNmpjUFI0NjFfVHhqUTFKclIweEtxRkZaSTVKcURvWV9UTVNUaFdTcUJrVEZLcVR5bzd1U3V0RFJPUWV4VUplLWIzb0FZOEI3Q3lVeTV4M3p2Ykp4dXRpcnE3V2w5djVJVWhHQksyZzEydnFnWFQzbWhhcFNvSFgyOG1UaTVhRWVPQ2ZwcElpNTM0azhycFJmQk5sMkdPRWVTdk1Bcjc3OVhz?oc=5",
+    "source": "Offshore Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Uruguay court suspends offshore exploration, halting Chevron seismic survey - Offshore Magazine",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQemM0d0M1TEVaMzdpZnR0V2VXNUNha0NIemUyTmJuLXZ1Q1NURkZKaG96c01qd2VpeUhra1RjQ2NnZ2tPOFR0UlF2MTdEWXp5RGZyS3FQY0ptV0JzZmtNeVRVaE9XSmp5RnplcEJIR1UxUXBTa0lqQmtpS2RrT3dRbzUwaEJqdmhCM3R3TEVOSElMZ0YwQmUzNVF1NjlQbzVaaEcwd3BwN0NNNTQzc0hWX2VfbHlfYm5rVG93bWhIMEtCNXNVaGFnMTJndmx6RzZ3WlNyX3pMTGI?oc=5",
+  "date": "2026-12-18",
+  "source": "Offshore Magazine",
+  "id": "350ff0880e55",
+  "cat": "Discovery / E&P",
+  "cos": [
+   "Chevron"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQemM0d0M1TEVaMzdpZnR0V2VXNUNha0NIemUyTmJuLXZ1Q1NURkZKaG96c01qd2VpeUhra1RjQ2NnZ2tPOFR0UlF2MTdEWXp5RGZyS3FQY0ptV0JzZmtNeVRVaE9XSmp5RnplcEJIR1UxUXBTa0lqQmtpS2RrT3dRbzUwaEJqdmhCM3R3TEVOSElMZ0YwQmUzNVF1NjlQbzVaaEcwd3BwN0NNNTQzc0hWX2VfbHlfYm5rVG93bWhIMEtCNXNVaGFnMTJndmx6RzZ3WlNyX3pMTGI?oc=5",
+    "source": "Offshore Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Offshore Decommissioning Market Growth, Services and Trends - SNS Insider",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96ck1nMm8tWm1KMFdyLVNicjdtRmlfUzJtWHpxd251MFdWeW9EZVdrSmFsVUtseXUtQzEtSzQ2VGIwVFpEd2F1WFBxam1wNE9wMm95Q0NONURSa0RCdC02UUNlZUNNdHJzNlVuU0U4U2NPcC01?oc=5",
+  "date": "2026-12-18",
+  "source": "SNS Insider",
+  "id": "d2573bdea943",
+  "cat": "Market / Outlook",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96ck1nMm8tWm1KMFdyLVNicjdtRmlfUzJtWHpxd251MFdWeW9EZVdrSmFsVUtseXUtQzEtSzQ2VGIwVFpEd2F1WFBxam1wNE9wMm95Q0NONURSa0RCdC02UUNlZUNNdHJzNlVuU0U4U2NPcC01?oc=5",
+    "source": "SNS Insider"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Google wins final Chile approval for its Humboldt cable to Australia - The Next Web",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQThPd1pPZldWbE1jeDFvTHlob19mY3gyV0FYVkE5YjJ1bHR3RHY2REowM2hDZ3pWYTBHaHlDanUzX0ZBXy1fbWs5VFFueUtGblFiUGRoM1lHM0NQTTBKOGpSYnQtbk15NFRVTG51cVdqVmRaZDZFRUdwQXZtWmZzaXFTVlZxZlpNNVpr?oc=5",
+  "date": "2026-12-18",
+  "source": "The Next Web",
+  "id": "f65b4d7cc2d5",
+  "cat": "Contract",
+  "cos": [],
+  "region": "Middle East and Asia Pacific",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQThPd1pPZldWbE1jeDFvTHlob19mY3gyV0FYVkE5YjJ1bHR3RHY2REowM2hDZ3pWYTBHaHlDanUzX0ZBXy1fbWs5VFFueUtGblFiUGRoM1lHM0NQTTBKOGpSYnQtbk15NFRVTG51cVdqVmRaZDZFRUdwQXZtWmZzaXFTVlZxZlpNNVpr?oc=5",
+    "source": "The Next Web"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Chile readies onshore works for Humboldt subsea cable, targeting service in 2027 - BNamericas",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0xVUGZtWVM1VFM3SmRUTm81LVkxZXRaZWcwY0YzNjFQVDFjbWh6dEIwS3VRenVBejEtYTE1U2J5WWF1Tlk3ZGRCNVNsVTVKYjVvOXNnNlN2bXFlYkR6QlFaMjByTXlMTnNZR3BORHZGUjBXV2pfdmtNcjJiMXN4R3BtVGwtYy10N2tBaWdfS3VzRDhpLXhGOUlhTXV0SzdDczE1dkVXcm0zTS1rbkVldkx4X1d0MnNfSWc?oc=5",
+  "date": "2026-12-18",
+  "source": "BNamericas",
+  "id": "bfbc422cc169",
+  "cat": "Cables & Power",
+  "cos": [],
+  "region": "Brazil / Deepwater Americas",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0xVUGZtWVM1VFM3SmRUTm81LVkxZXRaZWcwY0YzNjFQVDFjbWh6dEIwS3VRenVBejEtYTE1U2J5WWF1Tlk3ZGRCNVNsVTVKYjVvOXNnNlN2bXFlYkR6QlFaMjByTXlMTnNZR3BORHZGUjBXV2pfdmtNcjJiMXN4R3BtVGwtYy10N2tBaWdfS3VzRDhpLXhGOUlhTXV0SzdDczE1dkVXcm0zTS1rbkVldkx4X1d0MnNfSWc?oc=5",
+    "source": "BNamericas"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "NextFloat Clears Key EU Hurdle for Mediterranean Floating Wind Deployment - Offshore Engineer Magazine",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcVRnMFQwRktWMmNaTXl4dGJhbVAzRlpsN0RraS1maEdHYVZrdGR0S0hDV2duZ3lnVHBjTFRkalR3emVQMVB5N3MxQWMwRjhaODJkVkhWLVlXZk1lY0hlSlZwQU1nLUNkR1FySDRGYkY4MlBZc2JWLWNtUUdva1VfeEREbnJ6alctbjFLNVIwNmRQaXFycndEdWZzNUgzTmRzSUFkdkNZWHZLSVJmczZVWA?oc=5",
+  "date": "2026-12-18",
+  "source": "Offshore Engineer Magazine",
+  "id": "8f4b59bc4dfb",
+  "cat": "Market / Outlook",
+  "cos": [],
+  "region": "Middle East and Asia Pacific",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcVRnMFQwRktWMmNaTXl4dGJhbVAzRlpsN0RraS1maEdHYVZrdGR0S0hDV2duZ3lnVHBjTFRkalR3emVQMVB5N3MxQWMwRjhaODJkVkhWLVlXZk1lY0hlSlZwQU1nLUNkR1FySDRGYkY4MlBZc2JWLWNtUUdva1VfeEREbnJ6alctbjFLNVIwNmRQaXFycndEdWZzNUgzTmRzSUFkdkNZWHZLSVJmczZVWA?oc=5",
     "source": "Offshore Engineer Magazine"
    }
   ],
@@ -1016,9 +1146,13 @@
    {
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3NPOTZiU2o5U3g3RTVkR0o2RE1ZQTNEWnBGTWJQRC1mTXNBT2E3emV6dnBNLXBBd19fT2VTSjhJSU4wbzVUQk9JQTBNczJJVk81bVVaT296UFR4UHhtMTFXSEF5SHVibkNWd1VTSTdEeDBTenN4RVhfTjFBMzBUWEpWZ3FzTnIwRmswMDI5TzBiQVNnelFwaw?oc=5",
     "source": "IndexBox"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbXJ6b0J0VVVWS0U2clpVYzJBT3NRd1FWLVdFTTVxczN6ZlZPdTZKaHFleXRnZnNFcGYxeXEwbXNocmhoa2FrTThwaE5iU2Q2WWtHS2xLM0hYZ0FPV2lpRllyMXh1ZWVQTFBKWmQ3V3RQQXROclFBNDlvX0FZZ3dTaXNSQ0xFajNibG1nWEJDRzJNdlMtRkJ1OWN5NmJtcGxuRkhrc3BIUzRPdm9qcEcxNGFObnc?oc=5",
+    "source": "World Oil"
    }
   ],
-  "n_sources": 2
+  "n_sources": 3
  },
  {
   "title": "SLB OneSubsea Wins 6th ExxonMobil Guyana Umbilical Supply Contract - Yahoo Finance",
@@ -2982,6 +3116,23 @@
    {
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSmZGelMyTWZfUWZtY1VCYXItTDdRcmkxS3RqWUJFLVBJMkstckhvLWZDLXVTMHN1aXYzaTV0N3lmaWZzbTlFcjQ1WGZ1VTYtdUl0ZUdNRHJzYTd1aVhVTjh3WTBhZ01UMVI1S1FveDNETVJYWko3bEJoVzVwM0dlNV9ENXR2WTZqTkxtN0lxWWRseDhUS3hj?oc=5",
     "source": "Naval News"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "TGS launches major 3D seismic survey offshore Namibia as Atlantic exploration advances - Offshore Magazine",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLWtCYzdjLWE1c2Fra294WnZjQl9QSzFaVVU3U2wwR2Y2Ynl0UTNTWGtnaHQ1V09hTUNpQkZyUDRBOEl0TE5ocnU4NkRIa294Vl9IaUNPYXd5ZzJTb2dWWjNTaXF4b0FmX2RsQ1RybGc4d2dzRmlmMWFydU5fRDVkUXRtUS1qZURlb0FvRm41d0dvMDhiWW1wUHVMcmpZdEVfVk1ZZkJIU1Yyd0hKTFJuazBBT3VFWE1ZT0k4S0YtX3FEUEhBbkRoUTVHSGRMRzRHNFd0MkxwYUYteVc4OUtDYURDcThJWW5P?oc=5",
+  "date": "2026-12-12",
+  "source": "Offshore Magazine",
+  "id": "f4538fd53a88",
+  "cat": "Discovery / E&P",
+  "cos": [],
+  "region": "West Africa",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLWtCYzdjLWE1c2Fra294WnZjQl9QSzFaVVU3U2wwR2Y2Ynl0UTNTWGtnaHQ1V09hTUNpQkZyUDRBOEl0TE5ocnU4NkRIa294Vl9IaUNPYXd5ZzJTb2dWWjNTaXF4b0FmX2RsQ1RybGc4d2dzRmlmMWFydU5fRDVkUXRtUS1qZURlb0FvRm41d0dvMDhiWW1wUHVMcmpZdEVfVk1ZZkJIU1Yyd0hKTFJuazBBT3VFWE1ZT0k4S0YtX3FEUEhBbkRoUTVHSGRMRzRHNFd0MkxwYUYteVc4OUtDYURDcThJWW5P?oc=5",
+    "source": "Offshore Magazine"
    }
   ],
   "n_sources": 1
