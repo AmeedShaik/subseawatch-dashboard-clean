@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!--sw-theme--><style id="sw-theme">:root{--sw-sans:"Segoe UI", "Segoe UI Variable", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;--sw-mono:"Cascadia Mono", "Cascadia Code", Consolas, "SF Mono", Menlo, "DejaVu Sans Mono", monospace}html,body{font-family:var(--sw-sans)}h1,h2,h3,h4,h5,h6{font-family:var(--sw-sans);letter-spacing:-.01em}code,kbd,pre,samp{font-family:var(--sw-mono)}button,input,select,textarea{font-family:inherit}</style>
 <meta http-equiv="refresh" content="900">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SUBSEAWATCH — Competitor Intelligence Terminal</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=IBM+Plex+Serif:wght@400;500;600;700&display=swap');
+  
   :root{
     --bg:#0a0e0f; --panel:#0e1416; --panel-raised:#121a1d; --line:#1d2a2d; --line-soft:#16201f;
     --text:#d7e0df; --text-dim:#7c9290; --text-faint:#4d6260;
@@ -15,7 +16,7 @@
     --slb-color:#5fb8d4; --bh-color:#e8a23d; --s7-color:#7fbf8f; --sai-color:#c98fcf; --ftI-color:#4fd1c5;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
-  html,body{background:var(--bg); color:var(--text); font-family:'JetBrains Mono', monospace; font-size:13px; line-height:1.5; -webkit-font-smoothing:antialiased;}
+  html,body{background:var(--bg); color:var(--text); font-family:var(--sw-sans); font-size:13px; line-height:1.5; -webkit-font-smoothing:antialiased;}
   body{background-image:radial-gradient(circle at 15% 0%, rgba(79,209,197,0.04), transparent 40%),radial-gradient(circle at 85% 100%, rgba(192,96,62,0.04), transparent 45%);}
   a{color:var(--teal); text-decoration:none;} a:hover{text-decoration:underline;}
   ::selection{background:var(--teal-dim); color:#04100f;}
@@ -23,7 +24,7 @@
   ::-webkit-scrollbar-thumb{background:var(--line);} ::-webkit-scrollbar-thumb:hover{background:var(--text-faint);}
   .topbar{border-bottom:1px solid var(--line); background:linear-gradient(180deg, var(--panel-raised), var(--panel)); padding:14px 24px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; position:sticky; top:0; z-index:50;}
   .brand{display:flex; align-items:baseline; gap:10px;}
-  .brand-mark{font-family:'IBM Plex Serif', serif; font-weight:700; font-size:20px; letter-spacing:0.5px; color:var(--text);}
+  .brand-mark{font-family:var(--sw-sans); font-weight:700; font-size:20px; letter-spacing:0.5px; color:var(--text);}
   .brand-mark span{color:var(--teal);}
   .brand-tag{font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--text-faint); border-left:1px solid var(--line); padding-left:10px;}
   .topbar-right{display:flex; align-items:center; gap:18px; font-size:11px; color:var(--text-dim);}
@@ -34,11 +35,11 @@
   .kpi-row{display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin-bottom:26px;}
   .kpi{background:var(--panel); padding:14px 16px;}
   .kpi-label{font-size:10px; color:var(--text-faint); letter-spacing:1.2px; text-transform:uppercase; margin-bottom:8px;}
-  .kpi-val{font-size:22px; font-weight:700; color:var(--text); font-family:'IBM Plex Serif', serif;}
+  .kpi-val{font-size:22px; font-weight:700; color:var(--text); font-family:var(--sw-sans);}
   .kpi-sub{font-size:10.5px; color:var(--text-dim); margin-top:4px;}
   .kpi-sub.up{color:var(--green);} .kpi-sub.down{color:var(--red);}
   .tabs{display:flex; gap:2px; border-bottom:1px solid var(--line); margin-bottom:22px; overflow-x:auto;}
-  .tab-btn{background:transparent; border:none; color:var(--text-faint); font-family:'JetBrains Mono', monospace; font-size:11.5px; letter-spacing:1.2px; text-transform:uppercase; padding:11px 18px; cursor:pointer; border-bottom:2px solid transparent; white-space:nowrap; transition:color .15s;}
+  .tab-btn{background:transparent; border:none; color:var(--text-faint); font-family:var(--sw-mono); font-size:11.5px; letter-spacing:1.2px; text-transform:uppercase; padding:11px 18px; cursor:pointer; border-bottom:2px solid transparent; white-space:nowrap; transition:color .15s;}
   .tab-btn:hover{color:var(--text-dim);} .tab-btn.active{color:var(--teal); border-bottom-color:var(--teal);}
   .panel{display:none;} .panel.active{display:block; animation:fadein .25s ease;}
   @keyframes fadein{from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:translateY(0);}}
@@ -49,10 +50,10 @@
   .card-title{font-size:12px; letter-spacing:1.4px; text-transform:uppercase; color:var(--text); font-weight:600;}
   .card-meta{font-size:10px; color:var(--text-faint);}
   .filter-row{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; align-items:center;}
-  .chip{border:1px solid var(--line); background:var(--panel-raised); color:var(--text-dim); font-family:'JetBrains Mono', monospace; font-size:11px; letter-spacing:.6px; padding:6px 13px; cursor:pointer; transition:all .15s;}
+  .chip{border:1px solid var(--line); background:var(--panel-raised); color:var(--text-dim); font-family:var(--sw-mono); font-size:11px; letter-spacing:.6px; padding:6px 13px; cursor:pointer; transition:all .15s;}
   .chip:hover{border-color:var(--text-faint); color:var(--text);}
   .chip.active{background:var(--teal-dim); border-color:var(--teal); color:#051816; font-weight:600;}
-  .search-box{flex:1; min-width:180px; background:var(--panel-raised); border:1px solid var(--line); color:var(--text); font-family:'JetBrains Mono', monospace; font-size:12px; padding:7px 12px;}
+  .search-box{flex:1; min-width:180px; background:var(--panel-raised); border:1px solid var(--line); color:var(--text); font-family:var(--sw-mono); font-size:12px; padding:7px 12px;}
   .search-box:focus{outline:none; border-color:var(--teal-dim);} .search-box::placeholder{color:var(--text-faint);}
   .co-badge{display:inline-flex; align-items:center; gap:6px; font-size:10.5px; font-weight:700; letter-spacing:.5px; padding:3px 9px; border-radius:2px;}
   .co-dot{width:7px; height:7px; border-radius:50%; display:inline-block;}
@@ -90,7 +91,7 @@
   .fill-FTI{background:linear-gradient(90deg, var(--ftI-color), rgba(79,209,197,.5));}
   .stat-tile{border:1px solid var(--line); padding:12px 14px; background:var(--panel-raised);}
   .stat-tile-label{font-size:10px; color:var(--text-faint); letter-spacing:1px; text-transform:uppercase; margin-bottom:6px;}
-  .stat-tile-val{font-size:18px; font-weight:700; font-family:'IBM Plex Serif', serif;}
+  .stat-tile-val{font-size:18px; font-weight:700; font-family:var(--sw-sans);}
   .alert{border-left:3px solid var(--amber); background:rgba(232,162,61,0.06); padding:12px 16px; font-size:11.5px; color:var(--text-dim); margin-bottom:20px;}
   .alert b{color:var(--amber);}
   .alert.merger-alert{border-left-color:var(--rust-bright); background:rgba(226,118,77,0.07);} .alert.merger-alert b{color:var(--rust-bright);}
@@ -100,7 +101,7 @@
 
   /* Week-over-week delta */
   .wow-headline{display:flex; align-items:flex-end; gap:22px; flex-wrap:wrap; margin-bottom:16px;}
-  .wow-big{font-family:'IBM Plex Serif', serif; font-size:40px; font-weight:700; line-height:1; color:var(--text);}
+  .wow-big{font-family:var(--sw-sans); font-size:40px; font-weight:700; line-height:1; color:var(--text);}
   .wow-delta{font-size:15px; font-weight:700; padding:3px 10px; border:1px solid var(--line); letter-spacing:.5px;}
   .wow-delta.up{color:var(--green); border-color:rgba(95,174,114,.4); background:rgba(95,174,114,.07);}
   .wow-delta.down{color:var(--red); border-color:rgba(210,101,79,.4); background:rgba(210,101,79,.07);}
@@ -111,7 +112,7 @@
   .wow-co{background:var(--panel-raised); padding:11px 13px;}
   .wow-co-name{font-size:10px; letter-spacing:.6px; text-transform:uppercase; color:var(--text-faint); margin-bottom:7px; display:flex; align-items:center; gap:6px;}
   .wow-co-row{display:flex; align-items:baseline; justify-content:space-between; gap:8px;}
-  .wow-co-cur{font-size:20px; font-weight:700; font-family:'IBM Plex Serif', serif; color:var(--text);}
+  .wow-co-cur{font-size:20px; font-weight:700; font-family:var(--sw-sans); color:var(--text);}
   .wow-co-prev{font-size:10px; color:var(--text-faint);}
   .wow-chip{font-size:11px; font-weight:700; padding:1px 7px; border:1px solid var(--line);}
   .wow-chip.up{color:var(--green); border-color:rgba(95,174,114,.4);}
@@ -128,14 +129,14 @@
   .land.hot{fill:#1c2b28;}
   .region-bubble{cursor:default;}
   .region-bubble circle.halo{transition:opacity .2s, r .2s;} .region-bubble:hover circle.halo{opacity:.9;}
-  .region-bubble .bubble-count{font-family:'JetBrains Mono',monospace; font-weight:700; fill:var(--text); text-anchor:middle; dominant-baseline:central; font-size:12px;}
-  .region-bubble .bubble-label{font-family:'JetBrains Mono',monospace; fill:var(--text-dim); text-anchor:middle; font-size:10px; letter-spacing:.4px; paint-order:stroke; stroke:#0b1416; stroke-width:3px;}
+  .region-bubble .bubble-count{font-family:var(--sw-mono); font-weight:700; fill:var(--text); text-anchor:middle; dominant-baseline:central; font-size:12px;}
+  .region-bubble .bubble-label{font-family:var(--sw-mono); fill:var(--text-dim); text-anchor:middle; font-size:10px; letter-spacing:.4px; paint-order:stroke; stroke:#0b1416; stroke-width:3px;}
   .map-unmapped{font-size:10.5px; color:var(--text-faint); margin-top:12px; line-height:1.6;}
   .map-unmapped b{color:var(--text-dim);}
 </style>
 </head>
 <body>
-<!--sw-nav--><style>.sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px ui-monospace,Consolas,monospace;position:relative;z-index:1000}.sw-nav-brand{font:700 14px Georgia,serif;color:#d7e3e6;margin-right:12px;letter-spacing:.5px}.sw-nav-brand b{color:#2dd4bf}.sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}.sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}.sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}.sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}</style><nav class="sw-nav" aria-label="SUBSEAWATCH sections"><span class="sw-nav-brand">SUBSEA<b>WATCH</b></span><a href="index.html" class="sw-nav-a sw-on" aria-current="page">NEWS FEED</a><a href="analytics.html" class="sw-nav-a">ANALYTICS</a><a href="technology.html" class="sw-nav-a">TECHNOLOGY</a><a href="bid-matrix.html" class="sw-nav-a">BID MATRIX</a></nav>
+<!--sw-nav--><style>.sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px var(--sw-mono);position:relative;z-index:1000}.sw-nav-brand{font:700 15px var(--sw-sans);color:#d7e3e6;margin-right:12px;letter-spacing:.5px}.sw-nav-brand b{color:#2dd4bf}.sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}.sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}.sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}.sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}</style><nav class="sw-nav" aria-label="SUBSEAWATCH sections"><span class="sw-nav-brand">SUBSEA<b>WATCH</b></span><a href="index.html" class="sw-nav-a sw-on" aria-current="page">NEWS FEED</a><a href="analytics.html" class="sw-nav-a">ANALYTICS</a><a href="technology.html" class="sw-nav-a">TECHNOLOGY</a><a href="bid-matrix.html" class="sw-nav-a">BID MATRIX</a></nav>
 
 <div class="topbar">
   <div class="brand">
@@ -181,7 +182,7 @@
     <div class="card">
       <div class="card-head">
         <div class="card-title">Award &amp; Corporate News — Reverse Chronological</div>
-        <div class="card-meta">279 items · live web search, Dec 2026</div>
+        <div class="card-meta">282 items · live web search, Dec 2026</div>
       </div>
       <div id="feedList"></div>
     </div>
@@ -521,13 +522,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2026-12-15",
     "co": "SLB",
     "operator": "ExxonMobil",
-    "project": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail",
+    "project": "SLB OneSubsea Wins Sixth Consecutive Umbilical Contract From ExxonMobil Guyana",
     "region": "Guyana / Suriname",
-    "scope": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail - Oil & Gas Middle East",
+    "scope": "SLB OneSubsea Wins Sixth Consecutive Umbilical Contract From ExxonMobil Guyana - Ocean News & Technology",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81V3JSSVptRTVNdnRXVjlObllYSGVtR3pYc1A4M1ExaXlRNHFwbnVQS285OWloa3QyS1A5RHJyalE0Rk5iTVZ6M045bzJoWnB1NTBrc3c2dy1tbXlwYk52UEtWbzU5bHRzbDRoQ3piMENKR3ZxUnB3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVljOFdoODBocEdjcUtndjBUU1NBMTd6czFaX1N0SzBUYjAzYzQyX0Q2Ti1Ba2pCWlhnV1FHcFdJOFpDaThxYUhoX21lSkxaaEFxNmFrRXBBX09EYjVfRVF2cEtkRXpfQWd2Y05jaExYUUo0cnRScEJiYkZ0UjQyaFRlbG9uTElPSEpTT2hzam5BWkw4OGZKVWwxWUw2SUZNSnVSRUdGYXNKMWdISWxwZlZpMA?oc=5"
   },
   {
     "date": "2026-12-15",
@@ -713,18 +714,6 @@ const LIVE_AWARDS = (typeof [
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - The Globe and Mail",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnRIMWxRVV92MnRqUDJvTW83UkQzd0dHZmRxYjQ4VkZZcnZJbWNFamxyQUpmeWhqMXhmSHFIeUpQdzFzeS1yUjh1V1RoTWdQUklyYzJ6OWNQWEJJcndvcU8tUGZxT2xlcmhJMlYzWWFRcV9hVUZ1ZUNzQ0R0bDB0bXRud0pDY1YyLVp3enFDOVNsNEJCcFVUanIwOWY0eHA0bjFmcEQ4NUVhVG9PMUZCMFd1T3p2b05id0xleXhQYWF1UmRjcFo2ZEhReGNGWDhoMjA2V2Z2WTBoWEx3d1hqSUU4LUQyME5wOFE?oc=5"
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "Baker Hughes and McDermott win INPEX subsea contract in Australia",
     "region": "Asia Pacific",
     "scope": "Baker Hughes and McDermott win INPEX subsea contract in Australia - StreetInsider",
@@ -756,6 +745,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1J0Zk9TRnNhdDEzTDdhbVVXbGVNR0J4RWZ2d0RCWWlFSmFJVWc3TVFnek10b3k5ZFFTSjduZkF0UWM3VTBpbUZKTW5NMV8zeTg4NVRYLVpXZ0hXYnM2VTN4X2p1N0RybUNSQ01VRkdmLUtXSnU0b0J3RlkzOElZWHBqcUtEeHJUcXJxZkY0dw?oc=5"
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5"
   },
   {
     "date": "2026-11-19",
@@ -1080,6 +1081,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXVPUU5rMDBwN051VUJLSFFRZ2JSWnV0MWNtYS1odkJrQ0JOYVBLZWRLYmt2SE14OVM5dDVQM01vQWNoNG43Q01lSlRTT25RYXhGZWNDc19UaUJEMk9LU0pWUkNSZ2tPSkxuYWtZTUFQOHB1MGdtbVV3NzRFOGJuUkJqNXdCTDVFUkRFNHNTbHM5eHFJVEtIYTNpOE41dUk?oc=5"
+  },
+  {
+    "date": "2026-10-07",
+    "co": "S7",
+    "operator": "—",
+    "project": "High-level meetings in Saipem-Subsea7 review in Brazil suggest settlement talks",
+    "region": "Brazil",
+    "scope": "High-level meetings in Saipem-Subsea7 review in Brazil suggest settlement talks - MLex",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3plU1FpRFdQUHIwYVNTRXdiSE5heHhKLWpzTXdTaTVsd01Oak1jU2pvT1ZLeXlPM1ZYcU43NUtuNTl2R0ZWTkc1ZFlmeV94b1lQTlk2WXB5SFNiTXRrcldMZWVfTTlxNmVOVFpwWTBBdnNfYmx6RENmU1RRZXBZTHpjMkFpTEloYWJZLXpBVEN0alZWZHFKX1RCYnc0WjdqSFVCYTdId0hybm53SXlPWUJxdjg4TzJRTm1rZDZMWdIBWkFVX3lxTE9kMzRkZTdzYURJd0t1TkRSNTl6Z09KajZ5X2RkbHdCYkJ5SVFFQ3M5Z1hVNUItSmZoZHlLQnQ1MGFXRWlzRS1UV1B1aFRjVEMxenpSLUNnZDZkZw?oc=5"
   },
   {
     "date": "2026-09-30",
@@ -2009,13 +2022,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2026-06-25",
     "co": "BH",
     "operator": "—",
-    "project": "Baker Hughes wins Greater PAJ subsea systems contract",
-    "region": "Middle East",
-    "scope": "Baker Hughes wins Greater PAJ subsea systems contract - Oil & Gas Middle East",
+    "project": "Baker Hughes wins contract from Azule Energy for Greater PAJ project",
+    "region": "Global",
+    "scope": "Baker Hughes wins contract from Azule Energy for Greater PAJ project - Offshore Technology",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GWF9ycGlsNkNYOXhXbjk3NGd0WmlDU09aa3REZnhLcF80YmF1bGx1Ym42VlM0NC1nT0FPSTRsRHRKVVZyRmdSN3l1LU9Ta09IVTV1eUxLXzlIeHVzbmNxLXZVS0szWVhGeUdmc19QV1RzUkhXTjVqMGQ3Yw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOald3QlZUUFRWQlBQc3pJQXk2N1I3bEYxTXFyd0VpUjZ6NVF0bnJKQldnQkVtOVM3RkFmMmRwWkJCbjh3M1k3UXM0WXBqaDRUM1MwbEFyUFNaMWxDRWNIeE1wdENicENLQnBya2xnSlVES2tvTE15THZvUlljdmxzVlNBZlg4dzdrR0xVLTVYdnNLZw?oc=5"
   },
   {
     "date": "2026-06-25",
@@ -2028,6 +2041,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb282YnlJZXZaMFQ4MnF0N2VodnR0cndvZThuNXZ3MnF2RWRhMUlud0V1OVc2MEhDYU9mRWptZVZtSUxuZXhTLWlZOWtCOG55NnliOUhXRmc3VFl3Ql9rQ18xM1FhQnlSaUN1amw0d3E5Y3M2NGhJVUhKRGNVcXNZSGVYM0hUa0ZUZWdOVjhnV3dnalgwYzhrTmtFMUZBSWhTTHl6RkZBbEUta0c1QmFfb2dn?oc=5"
+  },
+  {
+    "date": "2026-06-25",
+    "co": "BH",
+    "operator": "—",
+    "project": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field",
+    "region": "West Africa",
+    "scope": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field - World Oil",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGdST2dRTHg3Q3BHNzBYOTIxWnRLQmNPekRPQWt4dGN1T1RBZDlFMUVLNjZMR2RwUnd5bFhxOUxMR1JlemRTUWZaZHlLNTQ5WWNPSXlpWkRTRWFITFYzVnlDejZoTWtBQ19qa2ZCeFBLUS1WWnVsUDFSR21HY3J4Nk5zM3NwcFo5Rk1yZ2Vld1VkTXZXSlZQRFJwM244WExpdDhfai1IR1p5RDJ1NnlpQWt3bw?oc=5"
   },
   {
     "date": "2026-06-25",
@@ -3173,13 +3198,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2025-11-18",
     "co": "SLB",
     "operator": "bp",
-    "project": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America",
-    "region": "Gulf of America",
-    "scope": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America - SLB",
+    "project": "BP awards SLB OneSubsea boosting contract for Thunder Horse",
+    "region": "Global",
+    "scope": "BP awards SLB OneSubsea boosting contract for Thunder Horse - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQThBTEN5NzBzVXlsc2NpV09aTVphODJicGQ1RmJNY1c0bVR3a3dXSzNGeThLc1Fqc0lDUnRzbllqd1ZtSENKcW9BMlkzLTZLb2hjREVOc0hHbkxwYTV6OTM1RWNoYUdSc3hjRnJZdFNYRmlBc1QzZElHc1dxVTVHdXRNZHFOaWpW?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5"
   },
   {
     "date": "2025-11-18",
@@ -3204,6 +3229,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN3JySDMtSEtUTWlOSVZfTVhFbWxNWE0yTXp3d3Q0ejRGZ25hQ2xHX3hZVUNMa01zNExaM1RPVG9mNG5qQjZlNjg3ZDNLQnpGTVd1V0cwWEU2dlVSQWlra2p1TWNYbGYwaG45UnFZZWg2UUZJSE9GNkFITWc5aVdkU25GTFljY3VqOUxFd1oyLXQwMlB3QURyTkxHTlo2SDU3QllZaFFDTHFQUQ?oc=5"
+  },
+  {
+    "date": "2025-11-18",
+    "co": "SLB",
+    "operator": "bp",
+    "project": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America",
+    "region": "Gulf of America",
+    "scope": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America - SLB",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UOEFwOGMyZlI0NlBGOVYzU2NwY3hBTUhMdlNmbVlNSVJySFpJa3RENzhDeWtENHlJSG1teTFLVzctazFDOVhROUVxZUVBZXI2RzJxdy1kT3pDZTJiQi1abnJ5ZjJxbkxUcWRqNU16cmVGaUJTM1E?oc=5"
   },
   {
     "date": "2025-11-18",
@@ -3870,13 +3907,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2026-12-15",
     "co": "SLB",
     "operator": "ExxonMobil",
-    "project": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail",
+    "project": "SLB OneSubsea Wins Sixth Consecutive Umbilical Contract From ExxonMobil Guyana",
     "region": "Guyana / Suriname",
-    "scope": "OneSubsea wins sixth consecutive ExxonMobil Guyana umbilical contract for Longtail - Oil & Gas Middle East",
+    "scope": "SLB OneSubsea Wins Sixth Consecutive Umbilical Contract From ExxonMobil Guyana - Ocean News & Technology",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81V3JSSVptRTVNdnRXVjlObllYSGVtR3pYc1A4M1ExaXlRNHFwbnVQS285OWloa3QyS1A5RHJyalE0Rk5iTVZ6M045bzJoWnB1NTBrc3c2dy1tbXlwYk52UEtWbzU5bHRzbDRoQ3piMENKR3ZxUnB3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVljOFdoODBocEdjcUtndjBUU1NBMTd6czFaX1N0SzBUYjAzYzQyX0Q2Ti1Ba2pCWlhnV1FHcFdJOFpDaThxYUhoX21lSkxaaEFxNmFrRXBBX09EYjVfRVF2cEtkRXpfQWd2Y05jaExYUUo0cnRScEJiYkZ0UjQyaFRlbG9uTElPSEpTT2hzam5BWkw4OGZKVWwxWUw2SUZNSnVSRUdGYXNKMWdISWxwZlZpMA?oc=5"
   },
   {
     "date": "2026-12-15",
@@ -4062,18 +4099,6 @@ const LIVE_AWARDS = (typeof [
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - The Globe and Mail",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnRIMWxRVV92MnRqUDJvTW83UkQzd0dHZmRxYjQ4VkZZcnZJbWNFamxyQUpmeWhqMXhmSHFIeUpQdzFzeS1yUjh1V1RoTWdQUklyYzJ6OWNQWEJJcndvcU8tUGZxT2xlcmhJMlYzWWFRcV9hVUZ1ZUNzQ0R0bDB0bXRud0pDY1YyLVp3enFDOVNsNEJCcFVUanIwOWY0eHA0bjFmcEQ4NUVhVG9PMUZCMFd1T3p2b05id0xleXhQYWF1UmRjcFo2ZEhReGNGWDhoMjA2V2Z2WTBoWEx3d1hqSUU4LUQyME5wOFE?oc=5"
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "Baker Hughes and McDermott win INPEX subsea contract in Australia",
     "region": "Asia Pacific",
     "scope": "Baker Hughes and McDermott win INPEX subsea contract in Australia - StreetInsider",
@@ -4105,6 +4130,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1J0Zk9TRnNhdDEzTDdhbVVXbGVNR0J4RWZ2d0RCWWlFSmFJVWc3TVFnek10b3k5ZFFTSjduZkF0UWM3VTBpbUZKTW5NMV8zeTg4NVRYLVpXZ0hXYnM2VTN4X2p1N0RybUNSQ01VRkdmLUtXSnU0b0J3RlkzOElZWHBqcUtEeHJUcXJxZkY0dw?oc=5"
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5"
   },
   {
     "date": "2026-11-19",
@@ -4429,6 +4466,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXVPUU5rMDBwN051VUJLSFFRZ2JSWnV0MWNtYS1odkJrQ0JOYVBLZWRLYmt2SE14OVM5dDVQM01vQWNoNG43Q01lSlRTT25RYXhGZWNDc19UaUJEMk9LU0pWUkNSZ2tPSkxuYWtZTUFQOHB1MGdtbVV3NzRFOGJuUkJqNXdCTDVFUkRFNHNTbHM5eHFJVEtIYTNpOE41dUk?oc=5"
+  },
+  {
+    "date": "2026-10-07",
+    "co": "S7",
+    "operator": "—",
+    "project": "High-level meetings in Saipem-Subsea7 review in Brazil suggest settlement talks",
+    "region": "Brazil",
+    "scope": "High-level meetings in Saipem-Subsea7 review in Brazil suggest settlement talks - MLex",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3plU1FpRFdQUHIwYVNTRXdiSE5heHhKLWpzTXdTaTVsd01Oak1jU2pvT1ZLeXlPM1ZYcU43NUtuNTl2R0ZWTkc1ZFlmeV94b1lQTlk2WXB5SFNiTXRrcldMZWVfTTlxNmVOVFpwWTBBdnNfYmx6RENmU1RRZXBZTHpjMkFpTEloYWJZLXpBVEN0alZWZHFKX1RCYnc0WjdqSFVCYTdId0hybm53SXlPWUJxdjg4TzJRTm1rZDZMWdIBWkFVX3lxTE9kMzRkZTdzYURJd0t1TkRSNTl6Z09KajZ5X2RkbHdCYkJ5SVFFQ3M5Z1hVNUItSmZoZHlLQnQ1MGFXRWlzRS1UV1B1aFRjVEMxenpSLUNnZDZkZw?oc=5"
   },
   {
     "date": "2026-09-30",
@@ -5358,13 +5407,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2026-06-25",
     "co": "BH",
     "operator": "—",
-    "project": "Baker Hughes wins Greater PAJ subsea systems contract",
-    "region": "Middle East",
-    "scope": "Baker Hughes wins Greater PAJ subsea systems contract - Oil & Gas Middle East",
+    "project": "Baker Hughes wins contract from Azule Energy for Greater PAJ project",
+    "region": "Global",
+    "scope": "Baker Hughes wins contract from Azule Energy for Greater PAJ project - Offshore Technology",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GWF9ycGlsNkNYOXhXbjk3NGd0WmlDU09aa3REZnhLcF80YmF1bGx1Ym42VlM0NC1nT0FPSTRsRHRKVVZyRmdSN3l1LU9Ta09IVTV1eUxLXzlIeHVzbmNxLXZVS0szWVhGeUdmc19QV1RzUkhXTjVqMGQ3Yw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOald3QlZUUFRWQlBQc3pJQXk2N1I3bEYxTXFyd0VpUjZ6NVF0bnJKQldnQkVtOVM3RkFmMmRwWkJCbjh3M1k3UXM0WXBqaDRUM1MwbEFyUFNaMWxDRWNIeE1wdENicENLQnBya2xnSlVES2tvTE15THZvUlljdmxzVlNBZlg4dzdrR0xVLTVYdnNLZw?oc=5"
   },
   {
     "date": "2026-06-25",
@@ -5377,6 +5426,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb282YnlJZXZaMFQ4MnF0N2VodnR0cndvZThuNXZ3MnF2RWRhMUlud0V1OVc2MEhDYU9mRWptZVZtSUxuZXhTLWlZOWtCOG55NnliOUhXRmc3VFl3Ql9rQ18xM1FhQnlSaUN1amw0d3E5Y3M2NGhJVUhKRGNVcXNZSGVYM0hUa0ZUZWdOVjhnV3dnalgwYzhrTmtFMUZBSWhTTHl6RkZBbEUta0c1QmFfb2dn?oc=5"
+  },
+  {
+    "date": "2026-06-25",
+    "co": "BH",
+    "operator": "—",
+    "project": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field",
+    "region": "West Africa",
+    "scope": "Baker Hughes wins subsea systems contract for Angola's Greater PAJ field - World Oil",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGdST2dRTHg3Q3BHNzBYOTIxWnRLQmNPekRPQWt4dGN1T1RBZDlFMUVLNjZMR2RwUnd5bFhxOUxMR1JlemRTUWZaZHlLNTQ5WWNPSXlpWkRTRWFITFYzVnlDejZoTWtBQ19qa2ZCeFBLUS1WWnVsUDFSR21HY3J4Nk5zM3NwcFo5Rk1yZ2Vld1VkTXZXSlZQRFJwM244WExpdDhfai1IR1p5RDJ1NnlpQWt3bw?oc=5"
   },
   {
     "date": "2026-06-25",
@@ -6522,13 +6583,13 @@ const LIVE_AWARDS = (typeof [
     "date": "2025-11-18",
     "co": "SLB",
     "operator": "bp",
-    "project": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America",
-    "region": "Gulf of America",
-    "scope": "SLB OneSubsea Secures Subsea Boosting Contract for bp’s Thunder Horse Project in Gulf of America - SLB",
+    "project": "BP awards SLB OneSubsea boosting contract for Thunder Horse",
+    "region": "Global",
+    "scope": "BP awards SLB OneSubsea boosting contract for Thunder Horse - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQThBTEN5NzBzVXlsc2NpV09aTVphODJicGQ1RmJNY1c0bVR3a3dXSzNGeThLc1Fqc0lDUnRzbllqd1ZtSENKcW9BMlkzLTZLb2hjREVOc0hHbkxwYTV6OTM1RWNoYUdSc3hjRnJZdFNYRmlBc1QzZElHc1dxVTVHdXRNZHFOaWpW?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5"
   },
   {
     "date": "2025-11-18",
@@ -6553,6 +6614,18 @@ const LIVE_AWARDS = (typeof [
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN3JySDMtSEtUTWlOSVZfTVhFbWxNWE0yTXp3d3Q0ejRGZ25hQ2xHX3hZVUNMa01zNExaM1RPVG9mNG5qQjZlNjg3ZDNLQnpGTVd1V0cwWEU2dlVSQWlra2p1TWNYbGYwaG45UnFZZWg2UUZJSE9GNkFITWc5aVdkU25GTFljY3VqOUxFd1oyLXQwMlB3QURyTkxHTlo2SDU3QllZaFFDTHFQUQ?oc=5"
+  },
+  {
+    "date": "2025-11-18",
+    "co": "SLB",
+    "operator": "bp",
+    "project": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America",
+    "region": "Gulf of America",
+    "scope": "SLB OneSubsea Awarded Subsea Boosting Contract for bp’s Tiber Project in Gulf of America - SLB",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UOEFwOGMyZlI0NlBGOVYzU2NwY3hBTUhMdlNmbVlNSVJySFpJa3RENzhDeWtENHlJSG1teTFLVzctazFDOVhROUVxZUVBZXI2RzJxdy1kT3pDZTJiQi1abnJ5ZjJxbkxUcWRqNU16cmVGaUJTM1E?oc=5"
   },
   {
     "date": "2025-11-18",
@@ -7209,7 +7282,7 @@ function tick(){
   document.getElementById('liveDate').textContent = now.toLocaleDateString('en-US', {weekday:'short', year:'numeric', month:'short', day:'numeric'});
 }
 tick(); setInterval(tick, 1000);
-document.getElementById('footTimestamp').textContent = "Last scraper run: 2026-12-18 03:09:42 · Page rendered: " + new Date().toLocaleString('en-US');
+document.getElementById('footTimestamp').textContent = "Last scraper run: 2026-12-18 03:32:36 · Page rendered: " + new Date().toLocaleString('en-US');
 
 // TABS
 document.querySelectorAll('.tab-btn').forEach(btn=>{

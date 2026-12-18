@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!--sw-theme--><style id="sw-theme">:root{--sw-sans:"Segoe UI", "Segoe UI Variable", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;--sw-mono:"Cascadia Mono", "Cascadia Code", Consolas, "SF Mono", Menlo, "DejaVu Sans Mono", monospace}html,body{font-family:var(--sw-sans)}h1,h2,h3,h4,h5,h6{font-family:var(--sw-sans);letter-spacing:-.01em}code,kbd,pre,samp{font-family:var(--sw-mono)}button,input,select,textarea{font-family:inherit}</style>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>TechnipFMC — Deep Dive: Technology Transformation</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
 :root {
   --bg:      #04060f;
@@ -33,7 +33,7 @@ html { scroll-behavior: smooth; }
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: 'DM Sans', sans-serif;
+  font-family:var(--sw-sans);
   font-size: 15px;
   line-height: 1.65;
   overflow-x: hidden;
@@ -54,7 +54,7 @@ body {
   padding: 0 32px; overflow-x: auto;
 }
 .nav-brand {
-  font-family: 'Syne', sans-serif;
+  font-family:var(--sw-sans);
   font-weight: 800; font-size: 13px;
   color: var(--white); letter-spacing: .04em;
   padding: 14px 20px 14px 0;
@@ -63,7 +63,7 @@ body {
 }
 .nav-brand span { color: var(--cyan); }
 .nav-link {
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 10px; font-weight: 500;
   letter-spacing: .1em;
   color: var(--muted);
@@ -92,12 +92,12 @@ body {
   pointer-events: none;
 }
 .hero-eyebrow {
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 10px; letter-spacing: .25em;
   color: var(--muted); margin-bottom: 16px;
 }
 .hero-title {
-  font-family: 'Syne', sans-serif;
+  font-family:var(--sw-sans);
   font-size: clamp(28px, 4vw, 52px);
   font-weight: 800; line-height: 1.1;
   letter-spacing: -.02em; margin-bottom: 16px;
@@ -112,7 +112,7 @@ body {
 .pill {
   display: inline-flex; align-items: center; gap: 6px;
   border-radius: 20px; padding: 5px 14px;
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 10px; font-weight: 500; letter-spacing: .06em;
   border: 1px solid; cursor: default;
 }
@@ -125,12 +125,12 @@ body {
 .section:nth-child(even) { background: var(--bg2); }
 
 .section-eyebrow {
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 9px; letter-spacing: .22em;
   color: var(--muted); margin-bottom: 10px;
 }
 .section-title {
-  font-family: 'Syne', sans-serif;
+  font-family:var(--sw-sans);
   font-size: clamp(20px, 2.5vw, 32px);
   font-weight: 700; letter-spacing: -.01em;
   margin-bottom: 8px;
@@ -167,12 +167,12 @@ body {
 }
 .topic-meta { flex: 1; }
 .topic-title {
-  font-family: 'Syne', sans-serif;
+  font-family:var(--sw-sans);
   font-size: 16px; font-weight: 700;
   color: var(--white); margin-bottom: 4px;
 }
 .topic-label {
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 9px; letter-spacing: .15em;
   color: var(--accent-color, var(--cyan));
 }
@@ -200,12 +200,12 @@ body {
   border-radius: 10px; padding: 20px;
 }
 .block-label {
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 9px; letter-spacing: .18em;
   margin-bottom: 10px; font-weight: 500;
 }
 .block-title {
-  font-family: 'Syne', sans-serif;
+  font-family:var(--sw-sans);
   font-size: 13px; font-weight: 700;
   color: var(--white); margin-bottom: 8px;
 }
@@ -225,7 +225,7 @@ body {
   width: 22px; height: 22px;
   border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 9px; font-weight: 500;
   margin-top: 1px;
 }
@@ -239,7 +239,7 @@ body {
 .comp-table th {
   text-align: left;
   padding: 10px 16px;
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 9px; letter-spacing: .15em;
   color: var(--muted);
   border-bottom: 1px solid var(--border2);
@@ -253,14 +253,14 @@ body {
 .comp-table tr:last-child td { border-bottom: none; }
 .comp-table tr:hover td { background: rgba(46,143,255,.04); }
 .comp-name {
-  font-family: 'Syne', sans-serif;
+  font-family:var(--sw-sans);
   font-size: 12px; font-weight: 700;
   color: var(--white); white-space: nowrap;
 }
 .comp-status {
   display: inline-block;
   border-radius: 3px; padding: 1px 7px;
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 8px; font-weight: 600;
   letter-spacing: .1em; border: 1px solid;
 }
@@ -283,12 +283,12 @@ body {
   position: absolute; top: 0; left: 0; right: 0; height: 3px;
 }
 .radar-horizon {
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 8px; letter-spacing: .18em;
   margin-bottom: 8px;
 }
 .radar-name {
-  font-family: 'Syne', sans-serif;
+  font-family:var(--sw-sans);
   font-size: 13px; font-weight: 700;
   color: var(--white); margin-bottom: 6px;
 }
@@ -296,21 +296,21 @@ body {
 .radar-bar-row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
 .radar-bar-bg { flex: 1; height: 4px; background: #1a2240; border-radius: 2px; overflow: hidden; }
 .radar-bar-fill { height: 100%; border-radius: 2px; }
-.radar-pct { font-family: 'DM Mono', monospace; font-size: 10px; width: 28px; text-align: right; }
+.radar-pct { font-family:var(--sw-mono); font-size: 10px; width: 28px; text-align: right; }
 
 /* ── QUOTE CALLOUT ── */
 .callout {
   border-radius: 10px; padding: 20px 24px;
   margin: 20px 0; border-left: 4px solid;
   font-style: italic;
-  font-family: 'DM Sans', sans-serif;
+  font-family:var(--sw-sans);
   font-size: 13.5px; color: #8090b8; line-height: 1.7;
 }
 .callout strong { font-style: normal; color: var(--text); }
 .callout cite {
   display: block; margin-top: 8px;
   font-style: normal;
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 9px; letter-spacing: .1em; color: var(--muted);
 }
 
@@ -318,7 +318,7 @@ body {
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .tag {
   border-radius: 4px; padding: 2px 9px;
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 9px; font-weight: 500;
   letter-spacing: .05em; border: 1px solid;
 }
@@ -339,18 +339,18 @@ body {
 }
 .tl-inner { width: 5px; height: 5px; border-radius: 50%; }
 .tl-year {
-  font-family: 'DM Mono', monospace;
+  font-family:var(--sw-mono);
   font-size: 9px; letter-spacing: .1em;
   margin-bottom: 3px;
 }
-.tl-event { font-family: 'Syne', sans-serif; font-size: 13px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
+.tl-event { font-family:var(--sw-sans); font-size: 13px; font-weight: 700; color: var(--white); margin-bottom: 4px; }
 .tl-desc { font-size: 12px; color: #5a6898; line-height: 1.6; }
 
 /* ── KPI ROW ── */
 .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin: 24px 0; }
 .kpi-card { background: var(--bg3); border: 1px solid var(--border2); border-radius: 10px; padding: 18px; text-align: center; }
-.kpi-val { font-family: 'Syne', sans-serif; font-size: 28px; font-weight: 800; line-height: 1; margin-bottom: 5px; }
-.kpi-lbl { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .1em; color: var(--muted); }
+.kpi-val { font-family:var(--sw-sans); font-size: 28px; font-weight: 800; line-height: 1; margin-bottom: 5px; }
+.kpi-lbl { font-family:var(--sw-mono); font-size: 9px; letter-spacing: .1em; color: var(--muted); }
 .kpi-sub { font-size: 11px; color: #4a5878; margin-top: 4px; }
 
 /* ── FOOTER ── */
@@ -359,7 +359,7 @@ body {
   border-top: 1px solid var(--border);
   display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
 }
-.footer-text { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--dim); }
+.footer-text { font-family:var(--sw-mono); font-size: 10px; color: var(--dim); }
 
 /* ── ANIMATIONS ── */
 @keyframes fadeUp {
@@ -371,9 +371,24 @@ body {
 /* ── DIVIDER ── */
 hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
 </style>
+<style>
+.swl{font:13px/1.5 var(--sw-mono);color:#d7e3e6;background:#0b1316;border:1px solid #1d2a2f;
+ border-left:3px solid #2dd4bf;margin:18px auto;padding:14px 18px;max-width:1200px;box-sizing:border-box}
+.swl h4{margin:0 0 4px;font-size:11px;letter-spacing:2px;color:#2dd4bf}
+.swl .m{color:#6f8a91;font-size:11px;margin-bottom:8px}
+.swl table{width:100%;border-collapse:collapse;font-size:12px}
+.swl th,.swl td{padding:5px 8px;border-bottom:1px solid #1d2a2f;text-align:left;vertical-align:top}
+.swl th{color:#6f8a91;font-weight:400;font-size:10px;letter-spacing:1.5px;text-transform:uppercase}
+.swl td.n,.swl th.n{text-align:center}
+.swl a{color:#7dd3fc;text-decoration:none}.swl a:hover{text-decoration:underline}
+.swl .co{font-weight:700;font-size:11px}.swl ul{margin:0;padding:0;list-style:none}
+.swl li{padding:4px 0;border-bottom:1px dashed #1d2a2f}.swl li:last-child{border:0}
+.swl .d{color:#6f8a91;font-size:11px;margin-right:6px}
+.swl .x{overflow-x:auto}
+</style>
 </head>
 <body>
-<!--sw-nav--><style>.sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px ui-monospace,Consolas,monospace;position:relative;z-index:1000}.sw-nav-brand{font:700 14px Georgia,serif;color:#d7e3e6;margin-right:12px;letter-spacing:.5px}.sw-nav-brand b{color:#2dd4bf}.sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}.sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}.sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}.sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}</style><nav class="sw-nav" aria-label="SUBSEAWATCH sections"><span class="sw-nav-brand">SUBSEA<b>WATCH</b></span><a href="index.html" class="sw-nav-a">NEWS FEED</a><a href="analytics.html" class="sw-nav-a">ANALYTICS</a><a href="technology.html" class="sw-nav-a sw-on" aria-current="page">TECHNOLOGY</a><a href="bid-matrix.html" class="sw-nav-a">BID MATRIX</a><span class="sw-nav-note">REFERENCE REPORT · NOT LIVE DATA</span></nav>
+<!--sw-nav--><style>.sw-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 18px;background:#0a0f11;border-bottom:1px solid #1d2a2f;font:11px var(--sw-mono);position:relative;z-index:1000}.sw-nav-brand{font:700 15px var(--sw-sans);color:#d7e3e6;margin-right:12px;letter-spacing:.5px}.sw-nav-brand b{color:#2dd4bf}.sw-nav-a{color:#6f8a91;text-decoration:none;border:1px solid #1d2a2f;padding:5px 11px;letter-spacing:1.5px}.sw-nav-a:hover,.sw-nav-a:focus-visible{color:#2dd4bf;border-color:#2dd4bf;outline:none}.sw-nav-a.sw-on{color:#2dd4bf;border-color:#2dd4bf}.sw-nav-note{margin-left:auto;color:#6f8a91;font-size:10px;letter-spacing:1px}</style><nav class="sw-nav" aria-label="SUBSEAWATCH sections"><span class="sw-nav-brand">SUBSEA<b>WATCH</b></span><a href="index.html" class="sw-nav-a">NEWS FEED</a><a href="analytics.html" class="sw-nav-a">ANALYTICS</a><a href="technology.html" class="sw-nav-a sw-on" aria-current="page">TECHNOLOGY</a><a href="bid-matrix.html" class="sw-nav-a">BID MATRIX</a><span class="sw-nav-note">REPORT: STATIC · LIVE PANELS: 2026-12-18 03:33</span></nav>
 
 
 <!-- NAV -->
@@ -414,7 +429,9 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
 <!-- ═══════════════════════════════════════════
   SECTION 1: AGENTIC AI
 ═══════════════════════════════════════════ -->
+<div class="swl" id="sw-live-tech"><h4>LIVE TECHNOLOGY SIGNALS · LAST 90 DAYS</h4><div class="m">Headlines naming each competitor and a technology topic · auto-updated 2026-12-18 03:33 · 64 signals stored (12 months) · counts show news activity, not capability</div><div class="x"><table><tr><th>Competitor</th><th class="n">Agentic AI</th><th class="n">Digital Twins</th><th class="n">Quantum</th><th class="n">Autonomous Ops</th><th class="n">Edge AI</th><th class="n">Org Changes</th><th class="n">Total</th></tr><tr><td class="co" style="color:#2dd4bf">TechnipFMC</td><td class="n" style="background:rgba(45,212,191,0.19);color:#e6fffb">1</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.36);color:#e6fffb">5</td><td class="n">6</td></tr><tr><td class="co" style="color:#60a5fa">SLB / OneSubsea</td><td class="n" style="background:rgba(45,212,191,0.36);color:#e6fffb">5</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.36);color:#e6fffb">5</td><td class="n" style="background:rgba(45,212,191,0.75);color:#e6fffb">14</td><td class="n">24</td></tr><tr><td class="co" style="color:#a78bfa">Baker Hughes</td><td class="n" style="background:rgba(45,212,191,0.49);color:#e6fffb">8</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.24);color:#e6fffb">2</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.19);color:#e6fffb">1</td><td class="n" style="background:rgba(45,212,191,0.36);color:#e6fffb">5</td><td class="n">16</td></tr><tr><td class="co" style="color:#f59e0b">Subsea7</td><td class="n" style="background:rgba(45,212,191,0.24);color:#e6fffb">2</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.28);color:#e6fffb">3</td><td class="n">5</td></tr><tr><td class="co" style="color:#f472b6">Saipem</td><td class="n" style="background:rgba(45,212,191,0.19);color:#e6fffb">1</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.32);color:#e6fffb">4</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.32);color:#e6fffb">4</td><td class="n">9</td></tr><tr><td class="co" style="color:#34d399">Aker Solutions</td><td class="n" style="background:rgba(45,212,191,0.24);color:#e6fffb">2</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.00);color:#3a4a50">0</td><td class="n" style="background:rgba(45,212,191,0.24);color:#e6fffb">2</td><td class="n">4</td></tr></table></div></div>
 <section class="section" id="agentic">
+<div class="swl"><h4>LATEST AGENTIC AI SIGNALS</h4><ul><li><span class="d">2026-12-14</span><span class="co" style="color:#a78bfa">BH</span> · <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNNlRVcmEwMjhFMnpWWHpQdHNhYVFESzVJdDh6Y0ZDUEZjVHJaMHExY2pVOE1yTjlWUFBmSVBRYWMzUGg0Zy1IYWI1MkFQSkxNTkZMTW9admM5dkRzUUh6Q3didzQxU3dVbldjazVDWVdBTFUybGM2Mm1Fb3BQbkMxZVRNd0IxSm5YRmp6ZGk2RXQ1cGEtYlc5dA?oc=5" target="_blank" rel="noopener">Baker Hughes sells subsea and flexible pipe unit to Expro for $3.5 billion - MLQ.ai</a></li><li><span class="d">2026-12-09</span><span class="co" style="color:#34d399">AKSO</span> · <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxORlEwR3pSZWxUNUVZSVpCV3FWQVpLQUEtSzVvYlNtSUpvSGs0NHN0SVJvcmxHaHh1UF9oSzFQMWhWZTg0SGFEd2RsdUJ0dGtSQ3JpVU1reE44X0VrMTk4TUdJQ3JwZHlKOGRSZzJsQmNtZ2pTZVFUMFZWYnlvZUdSbEFXZldtbVB3VnhuSzNvR0VqSnRz?oc=5" target="_blank" rel="noopener">Data Product Architect - AI-ready Data Products – Aker BP - energynews.pro</a></li><li><span class="d">2026-11-23</span><span class="co" style="color:#34d399">AKSO</span> · <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2otaTN5Y2kzTkVLWHZSTUxsMVpUWHBaSnBxdzl5bkR5TGw3di1VQzMyZUNQSDRJRXdNNXZTNTBudzNMSktoa2Y5SGRIWHVqaXh2TEx6cm9rNTBMcmtxYWg3WkFkTmFEUlZuWDV5YU1JR0lpMnlsNGRnSDduSGZPV2Nia0p5RERkemZfbndRX3VnT0lWWHFSbXRkcXNiVUpSZkJWS1NsWC12dERy?oc=5" target="_blank" rel="noopener">Moving AI from Digital Support to Intelligent Project Execution with ADA 2.0 - Aker Solutions</a></li><li><span class="d">2026-11-20</span><span class="co" style="color:#2dd4bf">FTI</span> · <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGlFaWZLWEREQjZWYkZjR0JLOU54eTd5SEhFX1YwZ0FwUHlEWTZ1MlRXZnZCRTZabEM4Tnh6NnVEVldhS29ZWFdjenN2amNZWjVfaTh4TnhLLTh5T2xtRlhPTDRHZ1pvTE5xYVJVYkRNUGg1YlRHT0hraVFTYjJRQjBMQ19uUFhHV2FNdnMxMU02azduRW5VNXoteEdhZkdXSlJjNzBQSkhUUnk1SFJ6c0JVNk4?oc=5" target="_blank" rel="noopener">TechnipFMC wins two ExxonMobil contracts worth up to $1.25 billion for Guyana&#x27;s Longtail project - MLQ.ai</a></li><li><span class="d">2026-11-20</span><span class="co" style="color:#f59e0b">S7</span> · <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxOcy1xWEtYUzBqbjRYVUUtMVNnNl9XQk5yNzB1S2tyTERDMGtGZGVCSFk0UjBhXzV4cEFKYmh5cTh3X2tBUnd3OEpaa0d4MzhCRnhrMGZJSndUaDlCNFVEbjVTcW9ZZllkUVFZMHE4b0Zvd3NGOWU1Nlg0S2Y5UzBSMDdFZzI2OHhZa3BRQkwtYWZEMWY3MlVsM1g1aVlWdlpMUXBaWU40OXRuX3JaN1dtTkV6bHhwdEtORXFVY2FlRQ?oc=5" target="_blank" rel="noopener">Subsea7 raises its 2026 revenue guidance to about $8 billion as third-quarter adjusted EBITDA jumps 35% - MLQ.ai</a></li></ul></div>
   <div class="section-eyebrow">ADVANCED TECHNOLOGY 01</div>
   <h2 class="section-title" style="color:var(--cyan)">Agentic AI Systems</h2>
   <p class="section-sub">Autonomous AI that acts, not just advises — managing subsea integrity, bid optimisation, anomaly detection, and predictive maintenance without continuous human oversight.</p>
@@ -585,6 +602,7 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
   SECTION 2: DIGITAL TWINS
 ═══════════════════════════════════════════ -->
 <section class="section" id="digital-twin">
+<div class="swl"><h4>LATEST DIGITAL TWINS SIGNALS</h4><div class="m">No new headlines for this topic yet.</div></div>
   <div class="section-eyebrow">ADVANCED TECHNOLOGY 02</div>
   <h2 class="section-title" style="color:var(--amber)">Digital Twin Networks</h2>
   <p class="section-sub">DNV GL-validated digital twin methodology across the full asset lifecycle — certified twin integrity as a commercial bid differentiator by 2027.</p>
@@ -719,6 +737,7 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
   SECTION 3: QUANTUM COMPUTING
 ═══════════════════════════════════════════ -->
 <section class="section" id="quantum">
+<div class="swl"><h4>LATEST QUANTUM SIGNALS</h4><ul><li><span class="d">2026-12-14</span><span class="co" style="color:#a78bfa">BH</span> · <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjd4eGJGcGVpR25GblhDa1JIZkM5aFE0V0pZTFpmS0pUNW1pZ01OdElObmRpelA4Z1pGcFFMMzNFWTNBYzhDZzBZcTNqV0cxRmNBRktDUDFlenJkOVk0OEhuT0hEVUdfN2NPSHhiQVVRNGo0OHlvOW5FNWFaOVp5c0RmZ2lTeDB4b1BRTndJN3BIUGlSaUlzRU1WbzMxdWFwaGFqdFR3?oc=5" target="_blank" rel="noopener">Expro eyes growth with $3.5bn Baker Hughes subsea acquisition - Quantum Commodity Intelligence</a></li><li><span class="d">2026-11-20</span><span class="co" style="color:#a78bfa">BH</span> · <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxORkFZVmJiNnVjQ0lQdnI5Y2RheVVGR3NkcVhvMEZLNWFJSk9kSEdBcTRyS3lZMXlBdGlvWElYUjBtUnhXQWozSG9BZWhYbm9ER0VjN2VVZEJXUF9jbGJnSGUxcTJsYkVQRkdFZHVLa0JtMXg1NlU5VWtzWkRzSkZjSGpXVDgwMVBNZWloNFJOMjY1cFI1bzB3Q09lOVVsWUZIU1I1OExpMUlLdDgtOVE?oc=5" target="_blank" rel="noopener">US rig count highest since Apr. 2024, Canada pulls back: Baker Hughes - Quantum Commodity Intelligence</a></li></ul></div>
   <div class="section-eyebrow">ADVANCED TECHNOLOGY 03</div>
   <h2 class="section-title" style="color:var(--purpleLt)">Quantum Optimisation</h2>
   <p class="section-sub">Quantum algorithms solving multi-field FEED combinatorial scenarios that are computationally intractable for classical computers — pipeline routing, flow assurance, risk modelling.</p>
@@ -819,6 +838,7 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
   SECTION 4: AUTONOMOUS OPERATIONS
 ═══════════════════════════════════════════ -->
 <section class="section" id="autonomous">
+<div class="swl"><h4>LATEST AUTONOMOUS OPS SIGNALS</h4><ul><li><span class="d">2026-11-26</span><span class="co" style="color:#f472b6">SAI</span> · <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ25WczgyV3Q2SnBHS0trb2NuVjU4LXB5QUhxRjBYUGtIa2Z1ZEhab2FBSFAyRWFzQTZoVzVkbkM0UkpNRS01Y182WEpGLWltcHAxcklxcUZSV2kxYWNkSGVlSFNicnlNcnZZRVNVTnRUdjE3N2VmVkx0dWNsYTFFb2pYb0p2dw?oc=5" target="_blank" rel="noopener">Saipem Drone That Lives on the Seabed Keeps Its Equinor Job to 2034 - DroneXL</a></li><li><span class="d">2026-11-25</span><span class="co" style="color:#f472b6">SAI</span> · <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlNGN0I0UngwOExSV2phVmwyWHBSd05lM1I2Zkc1cDUtalVTcXN6R1M2eXczVXFWV3M5d0s1N3lPV2h3N21TQXFCeVkxNjR4V29ZTnBYclFqdjYtWXdEMUJ1aW1qbHhoaDhGejVSaGVLY2pIanJod1ZPd09EZjdLZnowdG9LdjZ1U2dSVU9NU2hrTE83NnEybVRLdGt3eE40R2YzSzNsNjZqZXNPaTZlTGdhZjd6UXM?oc=5" target="_blank" rel="noopener">Saipem wins Equinor extension for Njord subsea drone services through 2034 - World Oil</a></li><li><span class="d">2026-11-24</span><span class="co" style="color:#f472b6">SAI</span> · <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQl9udlQ0Qm1oeUo2MnNjaDlncXBzZHllbzBqZm9zT0wwalpYUkVUdVgzbEtRLTZGTmY5VHhOOURueHZydHkwRHpGWWIzOXVJR3FsdVQ0MHpjbzRlOWFueHlQbUNlbTBDOE5WRjU1WlVBVkw2MWlxa21qMTQ4cWxMeEF3MlFTTTRpS2R6OVlYWDdzS2Z5ZGJFV3hoV1lod0ZLb1otRm5nNldJdVYtYUdhRHlOQWxnNUNfdENkLUZXNm9LZE41SldMSVdvb0RsVExCaW45TG9HNA?oc=5" target="_blank" rel="noopener">Saipem secures contract extension from Equinor for advanced subsea robotics services at the Njord field - Saipem</a></li><li><span class="d">2026-11-24</span><span class="co" style="color:#f472b6">SAI</span> · <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXdWd2VYaEJoa2ZqWHpqSVY0U1VQUkpvUW5JdTk5YmQ5VXFuRnVVZmNudlNiRFVMLXJjV1hJNlFyZExDeHJGelNVdlFCWE11dHFZMklsX2tMMk1Ud3JlNDVQRncxOF9rdTNWclltR3FYMGxHMGpDX3RoeDB5YzhTNEc3U0E?oc=5" target="_blank" rel="noopener">Equinor Extends Saipem&#x27;s Subsea Robotics Contract off Norway - Marine Technology News</a></li></ul></div>
   <div class="section-eyebrow">ADVANCED TECHNOLOGY 04</div>
   <h2 class="section-title" style="color:var(--green)">Autonomous Operations & AUV</h2>
   <p class="section-sub">Transitioning from reactive ROV mobilisation to always-on autonomous underwater vehicles — 60–90 day failure prediction, self-directed inspection, and tether-free intervention.</p>
@@ -918,6 +938,7 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
   SECTION 5: EDGE AI / SOVEREIGN AI
 ═══════════════════════════════════════════ -->
 <section class="section" id="edge-ai">
+<div class="swl"><h4>LATEST EDGE AI SIGNALS</h4><ul><li><span class="d">2026-12-17</span><span class="co" style="color:#60a5fa">SLB</span> · <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPMXNkWkV3YkR3OW91cWRVakNPdGpicDVJSnB3S29ad3dyUXRhcWxQek9iR2VMbUVpOFJCc1NwYVJfc2RfZHl3c2RzdFlmLXJjcW80WnIzSEZCZjdCbkFUbk1ySjRfODJzWTgza3VjRWxfVTFYZllrQWhEOUZpN01BQXE0R3ZGLThaWndxMXB1RnRKNkpTXzI3SA?oc=5" target="_blank" rel="noopener">First All-Electric Intelligent Completion Deployed - SLB</a></li><li><span class="d">2026-12-14</span><span class="co" style="color:#a78bfa">BH</span> · <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE92dExmMXBzTVBQWnhKOFpZWW1jNHY2bDY3Ym50dm9WU0ZkNjZGVG94aUltMmdqczI3UmM3UEZiX1BhYWprWUQ1azd1eThQMjVV?oc=5" target="_blank" rel="noopener">Baker Hughes agrees to sell subsea unit to Expro in US$3.5 bil deal - The Edge Malaysia</a></li><li><span class="d">2026-10-22</span><span class="co" style="color:#60a5fa">SLB</span> · <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXBqOGtIOTRUN0cyTGVqUWFXdU40R2hRUHVRdzNBRDdkY09XUDFHaDNmWEtkNzF0T0JKc3NOWkNtZEFZSlpTcVdlOVQ1UGszYWJwa1dIOTI0R2o1emZ4Y2hLWmxPRU5hSFJyRVl0eEZtMHpTQ3Zwd0t3Q2xuaVlpREdSMjZLeFpQZ19SQ0VtOS1LdGNtNEVDQm5fMjhvenJDaDlJaUdvak93VFhVOTJmMzV4TXliRlU?oc=5" target="_blank" rel="noopener">OneSubsea, Oil Majors Complete All-Electric Subsea Technology Project in Brazil - Offshore Engineer Magazine</a></li><li><span class="d">2026-10-16</span><span class="co" style="color:#60a5fa">SLB</span> · <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVhXbnh2emhFVllxN0JmMUVPdXVZa05mMUwxLVcxMFRhdzQxeVhKUFBBOVVfa0t1MU0xQW9jcDJmcWtpcjlTNG92RFRUUEFqc09WY2NfQXNKY1prblpfQkR0ZlgwWDQ5SXlaME5ERW12Q1lMMGdzQVlCUzIxQkpIRzdpRUVrNXRiOFRRb05PbkJ1OFJNMlNyUVh3ZFgzZjdkdER5LXQyZHBPRlZVcGFZT2lrMkljODdT?oc=5" target="_blank" rel="noopener">SLB OneSubsea Completes All-Electric Subsea JIP For Brazilian Deepwater - Ocean News &amp; Technology</a></li><li><span class="d">2026-10-07</span><span class="co" style="color:#60a5fa">SLB</span> · <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPQ29vbDR5S014bzNtRjRhODd6OGN0SzN4eHR4bkhzVl9IWDZYSFF2OXo5bzR6aWZ0LW5BLWZxbTZGaUFIaFpjeWRMRVhXcGlPRTUydWhySF9WbWtzS1FFU0VmTQ?oc=5" target="_blank" rel="noopener">SLB Development Ltd - EdgeProp.sg</a></li></ul></div>
   <div class="section-eyebrow">ADVANCED TECHNOLOGY 05</div>
   <h2 class="section-title" style="color:var(--redLt)">Edge AI & Sovereign AI</h2>
   <p class="section-sub">Compact on-device models operating without cloud dependency — enabling real-time AI inference on subsea infrastructure, offshore platforms, and in data-sovereign operating regions.</p>
@@ -995,6 +1016,7 @@ hr.dim { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
   SECTION 6: ORG CHANGE DETAIL
 ═══════════════════════════════════════════ -->
 <section class="section" id="org-change">
+<div class="swl"><h4>LATEST ORG CHANGES SIGNALS</h4><ul><li><span class="d">2026-12-15</span><span class="co" style="color:#2dd4bf">FTI</span> · <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPZXQ5a21iN2poQTk2SG80SEFwVU1PUHVLTTR5dG1PMHFzM0NrRXhoZzBzdXR0bEw3Q1diVVdHLWdyV0tnVlNFN0ZXbWVjeGZKVC0ydjNQNWRxekxRcTgxcU9lRkd6dVpUak04N3VBME1nMV9DNS1wZkcxZDhWQkhZSklVMHJyNGU0NjVmcXhkZG5FcjZRMlE?oc=5" target="_blank" rel="noopener">TechnipFMC Appoints Matthew Toler to Succeed CFO Alf Melin - Gotrade</a></li><li><span class="d">2026-12-15</span><span class="co" style="color:#2dd4bf">FTI</span> · <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNXZsNU1yNnBhcG91QVY4Tm4tV3BuVXNxR3dkbEw1VF9NQThsZFh4cnhNcDFrUGMwUDhRRHd4RW9EZWVZWW5UUnVwVXFKdlNtd0kydTRIMExGbUZYZTNrRnFRYWZzYjRkZnFRVUlhN0pLaEpJa3lxYUxSTXBXODlTTXpVekhJSnhVR0RENGQ4aXM1SjJ6WmgwMDNVVWEzTzZnSFFPV1NYc2xWUzQzTkNrMmNwUUVXdTlZ?oc=5" target="_blank" rel="noopener">TechnipFMC names Matthew Toler CFO to succeed retiring Alf Melin - marketscreener.com</a></li><li><span class="d">2026-12-15</span><span class="co" style="color:#60a5fa">SLB</span> · <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPbFp4RjdSYTdqdk1jWEVCUTV0X3dNeDFyU3I2RWlBcW1Yd19wV0tKZ1FHbFY1cTV5Ry16STFQYldsbWRuNUZCdTlvdHdHXzlQaDRyemJpVUgtYl96LV9RelJKeENKN2tmY3hjMjR1S0FhUG9ucHV6UFJSeWRZbldvckJPUTlFaV9JY1piSGhCZWZWODJ4ekFiYw?oc=5" target="_blank" rel="noopener">SLB Expands Water Stewardship With New Global Clean Water Partnership - Yahoo Finance</a></li><li><span class="d">2026-12-15</span><span class="co" style="color:#60a5fa">SLB</span> · <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdnAxT2NSNW9vYWY2dTdXUkdmRmNQaEQxTHdCdHI2RUdjajZ0d1FXSUZuczJkWlVYUnc4NUh0MXZyR0EwV1RCbUhuemRYblU0UVJJSGFhOUhCdGpvRkx0VS1kN0FfbEdpbnFCV2wwUWhOQ2E4NVBpbGhEdllNWE41ZnlROTdpUkY5cVg2djZXTUkwTVplZXctWk12NWs2Q1pGZEwxLXpvV21OQnFySFl0RnBBTjZvdTJsbmNxT2pRM2JnQkVicXIxRFcyMHVxanZsTkY1ZlkzczljVzA?oc=5" target="_blank" rel="noopener">SLB (SLB) Chief Technology Officer Demosthenis Pafitis to Step Down, Will Serve as CEO Advisor Through 2028 - GuruFocus</a></li><li><span class="d">2026-12-15</span><span class="co" style="color:#60a5fa">SLB</span> · <a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVl91ZUctTW5SWlRtX2QwdmxWT0JBaWh0WEVGUTVVRmQ2M21CODVMTGhERmx1aU5DdnROVkJHZFRmQUtDcWZCUFZlOGdRWHFHQmJtRzJ6dVFIeWhkdWNpazBGc003NXo0d0hsMFYyV2YzUmdSTjlBeUdpWXljY0dILVJwV01KMHlHcVNxZERLTFBFQzBYaDUyQ3lOOV9MVjJ0YXpnTVdydjlLWDNJb2Y1UVIzVThkUmJQbFNQX05EQzBqbE5weTZVcEVEdGZvbnFxR0pwSDh2ZUFycUNxYVFDS0NsWE5rUE0?oc=5" target="_blank" rel="noopener">Slb Limited/Nv Announces Step down of Demosthenis Pafitis as Chief Technology Officer, Effective December 31, 2026 - www.marketscreener.com</a></li></ul></div>
   <div class="section-eyebrow">ORGANISATIONAL TRANSFORMATION</div>
   <h2 class="section-title">The Six Structural Changes — In Detail</h2>
   <p class="section-sub">Each of the six strategic recommendations expanded with concrete hiring, budget, and governance guidance.</p>
