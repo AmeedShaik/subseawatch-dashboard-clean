@@ -347,14 +347,14 @@ const lvlCls=l=>l==='Very likely'?'lvl-Very':l==='Likely'?'lvl-Likely':l==='Poss
 const fmtUsd=m=>m>=1000?'$'+(m/1000).toFixed(1)+'B':'$'+Math.round(m)+'M';
 function vis(){const q=S.q.toLowerCase();return D.opps.filter(o=>(S.exec||o.stage!=='Execution'||S.stage==='Execution')&&(S.region==='All'||o.region===S.region)&&(!S.stage||o.stage===S.stage)&&(!S.status||o.tfmc_status===S.status)
  &&(!q||[o.project,o.operator,o.country,o.scope,o.stage_detail,o.next_milestone].join(' ').toLowerCase().includes(q)));}
-function kpis(){const open=D.opps.filter(o=>o.stage!=='Execution'),now=new Date(D.today),yr=now.getFullYear()+1,lim=new Date(yr,11,31);
+function kpis(){const open=D.opps.filter(o=>o.stage!=='Execution'),now=new Date(D.today),yr=+D.today.slice(0,4)+1;
  const fid=open.filter(o=>/fid/i.test(o.next_milestone||'')&&['Pre-FID','Filed / approval'].includes(o.stage));
- const dated=fid.filter(o=>o.next_end&&new Date(o.next_end)>=now&&new Date(o.next_end)<=lim);
+ const dated=fid.filter(o=>o.next_end&&o.next_end>=D.today&&o.next_end<=yr+'-12-31');
  const cap=open.filter(o=>o.capex_usd_m);const sum=cap.reduce((a,o)=>a+(+o.capex_usd_m||0),0);
  const nh=D.opps.reduce((a,o)=>a+o.evidence.length,0);
  const b=(l,v,s)=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>';
  $('kpis').innerHTML=b('Open projects',open.length,'before execution · '+D.opps.length+' tracked')
- +b('FIDs due by end-'+yr,dated.length,(fid.length-dated.length)+' FID decisions without a date')
+ +b('FIDs due by end-'+yr,dated.length,(fid.length-dated.length)+' more FID decisions, later or undated')
  +b('Disclosed capex',cap.length?fmtUsd(sum):'—',cap.length+' of '+open.length+' open projects disclose USD capex')
  +b('To assess for TechnipFMC',open.filter(o=>o.tfmc_status==='To assess').length,'no decision recorded yet')
  +b('To review',D.candidates.length+nh,D.candidates.length+' possible new · '+nh+' new headlines on tracked projects');}
@@ -362,11 +362,11 @@ function chips(){const rs=['All',...Object.keys(D.regions)];$('regs').innerHTML=
  $('regs').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{S.region=b.dataset.r;draw();}));}
 function board(l){const cols=D.stages.filter(s=>S.exec||s!=='Execution'||S.stage==='Execution');
  $('board').innerHTML=cols.map(s=>{const m=l.filter(o=>o.stage===s);return '<div class="col"><h4>'+esc(s)+' · '+m.length+'</h4>'+(m.map(o=>'<button type="button" class="cardbtn" data-id="'+esc(o.id)+'"><span class="dot" style="background:'+RC[o.region]+'"></span>'+esc(o.project)+'<small>'+esc(o.operator||'—')+' · '+esc(o.country||'')+'</small>'
-  +(o.top&&o.top.points>0?'<small>'+esc(o.top.company)+' · '+esc(o.top.level)+'</small>':'')+'</button>').join('')||'<div class="mut" style="padding:8px 9px">none</div>')+'</div>';}).join('');}
+  +(o.top&&o.top.level!=='No signal yet'?'<small>'+esc(o.top.company)+' · '+esc(o.top.level)+'</small>':'')+'</button>').join('')||'<div class="mut" style="padding:8px 9px">none</div>')+'</div>';}).join('');}
 const KEY={project:o=>o.project.toLowerCase(),operator:o=>(o.operator||'').toLowerCase(),region:o=>D.regions[o.region],stage:o=>sidx(o.stage),next:o=>o.next_x==null?9999:o.next_x,oil:o=>o.oil_x==null?9999:o.oil_x,lead:o=>-(o.top?o.top.points:0),fit:o=>-(o.tfmc.fit||0)};
 function table(l){const cols=[['project','Project'],['operator','Operator'],['region','Region'],['stage','Stage'],['next','Next decision'],['oil','First oil'],['lead','Likely lead'],['fit','TechnipFMC']];
  const f=KEY[S.k];const r=l.slice().sort((a,b)=>{const x=f(a),y=f(b);return(x<y?-1:x>y?1:0)*S.d;});
- $('table').innerHTML='<table><tr>'+cols.map(c=>'<th data-k="'+c[0]+'">'+c[1]+(S.k===c[0]?(S.d>0?' ▲':' ▼'):'')+'</th>').join('')+'</tr>'+(r.map(o=>'<tr><td><button type="button" class="cardbtn" style="padding:0;border:0" data-id="'+esc(o.id)+'">'+esc(o.project)+'</button>'+(o.flags.length?' <span class="w" title="'+esc(o.flags.join('; '))+'">⚑</span>':'')+'</td><td>'+esc(o.operator||'—')+'</td><td><span class="dot" style="background:'+RC[o.region]+'"></span>'+esc(D.regions[o.region])+'</td><td>'+esc(o.stage)+'</td><td>'+esc(o.next_milestone||'—')+(o.next_date?' <span class="mut">('+esc(o.next_date)+')</span>':'')+'</td><td>'+esc(o.first_oil||'—')+'</td><td>'+(o.top&&o.top.points>0?esc(o.top.company)+' <span class="pill '+lvlCls(o.top.level)+'">'+esc(o.top.level)+'</span>':'<span class="mut">no signal yet</span>')+'</td><td>'+esc(o.tfmc_status)+(o.tfmc.fit?' <span class="mut">· fit '+o.tfmc.fit+'/5</span>':'')+'</td></tr>').join('')||'<tr><td colspan="8" class="mut">No projects match.</td></tr>')+'</table>';
+ $('table').innerHTML='<table><tr>'+cols.map(c=>'<th data-k="'+c[0]+'">'+c[1]+(S.k===c[0]?(S.d>0?' ▲':' ▼'):'')+'</th>').join('')+'</tr>'+(r.map(o=>'<tr><td><button type="button" class="cardbtn" style="padding:0;border:0" data-id="'+esc(o.id)+'">'+esc(o.project)+'</button>'+(o.flags.length?' <span class="w" title="'+esc(o.flags.join('; '))+'">⚑</span>':'')+'</td><td>'+esc(o.operator||'—')+'</td><td><span class="dot" style="background:'+RC[o.region]+'"></span>'+esc(D.regions[o.region])+'</td><td>'+esc(o.stage)+'</td><td>'+esc(o.next_milestone||'—')+(o.next_date?' <span class="mut">('+esc(o.next_date)+')</span>':'')+'</td><td>'+esc(o.first_oil||'—')+'</td><td>'+(o.top&&o.top.level!=='No signal yet'?esc(o.top.company)+' <span class="pill '+lvlCls(o.top.level)+'">'+esc(o.top.level)+'</span>':'<span class="mut">no signal yet</span>')+'</td><td>'+esc(o.tfmc_status)+(o.tfmc.fit?' <span class="mut">· fit '+o.tfmc.fit+'/5</span>':'')+'</td></tr>').join('')||'<tr><td colspan="8" class="mut">No projects match.</td></tr>')+'</table>';
  $('table').querySelectorAll('th').forEach(th=>th.addEventListener('click',()=>{const k=th.dataset.k;S.d=S.k===k?-S.d:1;S.k=k;draw();}));}
 function timeline(l){const pts=l.filter(o=>o.next_x!=null||o.oil_x!=null).slice(0,28);if(!pts.length){$('tl').innerHTML='<div class="mut">No dated projects in this selection.</div>';return;}
  const xs=pts.flatMap(o=>[o.next_x,o.oil_x]).filter(x=>x!=null),y0=Math.floor(Math.min(...xs,+D.today.slice(0,4))),y1=Math.ceil(Math.max(...xs))+0,W=960,L=250,rh=22,H=pts.length*rh+26,X=x=>L+(x-y0)/(y1-y0)*(W-L-10);
@@ -414,3 +414,5 @@ kpis();review();draw();
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname)s %(message)s")
     print(render())
+
+# v2.13.2 applied
