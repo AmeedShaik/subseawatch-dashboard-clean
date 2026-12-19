@@ -2866,7 +2866,7 @@
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "award",
-    "confidence": 0.9,
+    "confidence": 0.95,
     "scope_type": "SPS",
     "value_usd_m": null,
     "quarter": "2026-Q2",
