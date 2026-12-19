@@ -41,9 +41,13 @@
       {
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcVdFN3cyM19PMHl2bkJNTzNGcDJ2UHBidlBiaFlHeWZacVRlTGk2VnVzSF8tZmVnaEF3aVFRT09JTklzWE5yRmotVXBudHlJN0pQZVZvUmVoU2ZTZDZKNzdLZDZTZ0FYcjVsY3ZMSVlLSk5pZVczNU1lQTBBZllQdVowMDM0VWFjV01Zb0Q2XzBHWDY2M05GZUpwNnRtUzV5TVYtNTlyMlRQaWt4V0E?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQakYwMzhWYzl4ZXdxN1J0Z0FybWZCSEM5ZVAwd1VLYkJMVENUWkN4RzA0R25RSjJBV2NXT2d0Y3lCeWhQQlFiQlBVZ1EzVmo3MF9GSEdqUF9SQklfaVBweEJORE1TNWoyeTlQQjJXQm5pcHNlVHNVTHYyLXhsdy1uaFhBRHNsX0Q0RzVNcElwRDN3TWlxRnJvS1pwZHRoN2RRa29jY2xvdzdBSkN2dXBmYUxnSEc?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
-    "n_sources": 6
+    "n_sources": 7
   },
   {
     "date": "2026-12-15",
@@ -236,6 +240,32 @@
     "n_sources": 3
   },
   {
+    "date": "2026-11-25",
+    "co": "SAI",
+    "operator": "Aramco",
+    "project": "Saipem Wins Dual Offshore EPCI Contracts With Aramco In Saudi Arabia",
+    "region": "Middle East",
+    "scope": "Saipem Wins Dual Offshore EPCI Contracts With Aramco In Saudi Arabia - Ocean News & Technology",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3lYQmk4Z0NRRzJlOEZmV1Z0eHdSaWNLQnhqR3otclNMYUVfQWpuNThqQ19xczgxa1B3N1N0czNIaTdZaXB0SzZ2YS1FX2JNVWJUQmdTeVd6NmxfOWVlUlRwMWpIdGZmT0F2MHQzUWp6b25TaFpQNjEzdzNmekRvRWlrNVktRE5nbC11cWFwQzQ3RV8yUERHNWFxM1A2NlAwQWhSaEtlX3JnWGoydlBYa01lNXA?oc=5",
+    "source": "Saipem (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.9,
+    "scope_type": "EPCI",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM3lYQmk4Z0NRRzJlOEZmV1Z0eHdSaWNLQnhqR3otclNMYUVfQWpuNThqQ19xczgxa1B3N1N0czNIaTdZaXB0SzZ2YS1FX2JNVWJUQmdTeVd6NmxfOWVlUlRwMWpIdGZmT0F2MHQzUWp6b25TaFpQNjEzdzNmekRvRWlrNVktRE5nbC11cWFwQzQ3RV8yUERHNWFxM1A2NlAwQWhSaEtlX3JnWGoydlBYa01lNXA?oc=5",
+        "source": "Saipem (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2026-11-24",
     "co": "S7",
     "operator": "—",
@@ -373,32 +403,6 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - The Globe and Mail",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnRIMWxRVV92MnRqUDJvTW83UkQzd0dHZmRxYjQ4VkZZcnZJbWNFamxyQUpmeWhqMXhmSHFIeUpQdzFzeS1yUjh1V1RoTWdQUklyYzJ6OWNQWEJJcndvcU8tUGZxT2xlcmhJMlYzWWFRcV9hVUZ1ZUNzQ0R0bDB0bXRud0pDY1YyLVp3enFDOVNsNEJCcFVUanIwOWY0eHA0bjFmcEQ4NUVhVG9PMUZCMFd1T3p2b05id0xleXhQYWF1UmRjcFo2ZEhReGNGWDhoMjA2V2Z2WTBoWEx3d1hqSUU4LUQyME5wOFE?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.65,
-    "scope_type": "EPCI",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnRIMWxRVV92MnRqUDJvTW83UkQzd0dHZmRxYjQ4VkZZcnZJbWNFamxyQUpmeWhqMXhmSHFIeUpQdzFzeS1yUjh1V1RoTWdQUklyYzJ6OWNQWEJJcndvcU8tUGZxT2xlcmhJMlYzWWFRcV9hVUZ1ZUNzQ0R0bDB0bXRud0pDY1YyLVp3enFDOVNsNEJCcFVUanIwOWY0eHA0bjFmcEQ4NUVhVG9PMUZCMFd1T3p2b05id0xleXhQYWF1UmRjcFo2ZEhReGNGWDhoMjA2V2Z2WTBoWEx3d1hqSUU4LUQyME5wOFE?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network",
     "region": "Global",
     "scope": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network - Inspenet",
@@ -442,6 +446,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVC1zYmhLUVFkbTRfbm1WV0JNZXhPenhvZHhJZEpTOHZEeVJ5UjNZMHVqVjlIQ0tVVG9WaDg1enNlQ0dsTFNXQzZDSGVFQVE0TDJ5a2w5TEQ4R3V1MjR1T2pWUjltc3IteEx3S0JwdXhCTWZ4MWpmVVZrRWJ3LVZlNEJ0Y2hwcnpKZ1J5Vw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
@@ -941,6 +971,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSGpLbnlOWXhQTkZ0cS1PdXdnX1ZFU3NqbFcwSktRZlI0QkxQdEVWNVplbFJFZmtBdVdwYmdsVE9tWS1QU2NBODFMTzNmazQzVFlFYU1GN3ZlY0VPQXRueUdZdF93cG5JQlF6aHd1Qm4xYVdYcl9QelVxWWpVc3A0Q2hMSWhpVjlZMnlyS3BadFBKT21OZ1E3ZGZvLTVXQUhWb282X2tDbUdjanViU3VfblA1bmdPclF3dHBoS2dROEs3NlduRHh5WU12TTNwM2V1dUpTUFBPNUc1SVJlWmc?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-10-28",
+    "co": "SAI",
+    "operator": "ENI",
+    "project": "Eni awards Saipem drilling contracts for Cyprus and Ghana",
+    "region": "Mediterranean",
+    "scope": "Eni awards Saipem drilling contracts for Cyprus and Ghana - Drilling Contractor",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWFaODdLRVJNNm0xZ2VtSDA1V2xvM0NLZzUtUUpKOWtJZnhWZm5MX3lTRXgzM19ZT000UDlKMkhaU3k5blhBaGc5WG9TT2V0czRreC1PRWdnNE9iLTZfTnc0YjZ5Y2NHdHY0b05yYUpxUklSNl9oak9VX19mTjJwcl9JUjdma3lTczBpUWNyQWVQVmo0SmxyV3pR?oc=5",
+    "source": "Saipem (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.8,
+    "scope_type": "Services",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWFaODdLRVJNNm0xZ2VtSDA1V2xvM0NLZzUtUUpKOWtJZnhWZm5MX3lTRXgzM19ZT000UDlKMkhaU3k5blhBaGc5WG9TT2V0czRreC1PRWdnNE9iLTZfTnc0YjZ5Y2NHdHY0b05yYUpxUklSNl9oak9VX19mTjJwcl9JUjdma3lTczBpUWNyQWVQVmo0SmxyV3pR?oc=5",
+        "source": "Saipem (Google News RSS)"
       }
     ],
     "n_sources": 1
@@ -1551,9 +1607,13 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjdkRXBxQ3lVRmhac0hQeS1PTHZ4clRucWV2U2RwVjRoeTFGWTFBc0o2Y2xDSktIUW1zalA3ODRNNlRiQ1N0eG5FMG9tRWlYUEFlZVoxdnhZMTRUOEQ2a2lzc3ZvaGRFQ1hzZ1J1dVVCdk5SU2VPOHBOVzdGTFlFRmpXa0ZVOXFSZmp6ZVVkZURPbXVoYVBad2l1SDd1VmFEa2RBLVhiSXZCNm5ZT2hNMmF4RXYySUNqc3lF?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXhEMnlrMVVxN3d6TWdUdzVMdU9yczZQV2VuaHJoNlZtSy1FSGl4TldMLUljdkZpTkticVJpaHdYblBQc3ZpaU0xRk9KNzA0LVJjcE5uR216Rld6U1pkLWp3MGtRem81WXBNMl96TWI3Sk02ZmRielMtajZrQ1NTUkIzUFA2bVZSLUViZmxNYzI0N3A1T0FQM1FhdExHbTkwaW9WX1hHYlJkZlRW?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
-    "n_sources": 2
+    "n_sources": 3
   },
   {
     "date": "2026-09-04",
@@ -2651,13 +2711,13 @@
     "date": "2026-06-08",
     "co": "SLB",
     "operator": "bp",
-    "project": "BP, ExxonMobil Award Thunder Horse EPC Contract to SLB OneSubsea",
+    "project": "BP awards SLB OneSubsea boosting contract for Thunder Horse",
     "region": "Global",
-    "scope": "BP, ExxonMobil Award Thunder Horse EPC Contract to SLB OneSubsea - JPT Homepage",
+    "scope": "BP awards SLB OneSubsea boosting contract for Thunder Horse - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "award",
     "confidence": 0.9,
@@ -2667,11 +2727,11 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       },
       {
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       }
     ],
@@ -3332,6 +3392,58 @@
     "n_sources": 1
   },
   {
+    "date": "2026-01-05",
+    "co": "SAI",
+    "operator": "—",
+    "project": "Italy’s Saipem secures $425 million offshore contract for Sakarya gas field",
+    "region": "Global",
+    "scope": "Italy’s Saipem secures $425 million offshore contract for Sakarya gas field - SteelOrbis",
+    "value": "$250–500M",
+    "band": "value",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcWc2aDRkVXVGWHdGV2pObHdYUmlTNkJ3Ujh1cnFVSzhPNFlwRTA4a2tmSDc5QmVzU1RIUHZ3VFM2OVRmYmFxWHBSTnY4UFJGMUtuaXpvOTItSXhPR1BON2N1NmZJZDFyNmlLeXRLaU5wQlNYck44UE5ob0tra295RTdYM2d6ejhQZVdyUmtmalNyN3l2d1I1ZV9MUTRjYkt6NFVtZENzR0xzQVRxVnNwRlB4WEtnTFFVV3NNQ3lOclFCTjNJckZOWnNrSnBWdzlR?oc=5",
+    "source": "Saipem (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.85,
+    "scope_type": "Other",
+    "value_usd_m": 375,
+    "quarter": "2026-Q1",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcWc2aDRkVXVGWHdGV2pObHdYUmlTNkJ3Ujh1cnFVSzhPNFlwRTA4a2tmSDc5QmVzU1RIUHZ3VFM2OVRmYmFxWHBSTnY4UFJGMUtuaXpvOTItSXhPR1BON2N1NmZJZDFyNmlLeXRLaU5wQlNYck44UE5ob0tra295RTdYM2d6ejhQZVdyUmtmalNyN3l2d1I1ZV9MUTRjYkt6NFVtZENzR0xzQVRxVnNwRlB4WEtnTFFVV3NNQ3lOclFCTjNJckZOWnNrSnBWdzlR?oc=5",
+        "source": "Saipem (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-01-04",
+    "co": "SAI",
+    "operator": "—",
+    "project": "Saipem Ramps Up Offshore Contracts",
+    "region": "Global",
+    "scope": "Saipem Ramps Up Offshore Contracts - Breakbulk Events",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bW95YmkwRVNMdWhsb0xfMkpKc2l1T3htN1ZrQ0xOckIxRGt4YkhJRGdqdnhSTFNhZzVhSWd4eFpWSW41R2pMTEp6U0lORGcwamNTOE5Ma0s4UExGbzF5Z2RQOHpJVE83bTB1aWhxc0NIdw?oc=5",
+    "source": "Saipem (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.65,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q1",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bW95YmkwRVNMdWhsb0xfMkpKc2l1T3htN1ZrQ0xOckIxRGt4YkhJRGdqdnhSTFNhZzVhSWd4eFpWSW41R2pMTEp6U0lORGcwamNTOE5Ma0s4UExGbzF5Z2RQOHpJVE83bTB1aWhxc0NIdw?oc=5",
+        "source": "Saipem (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2025-12-23",
     "co": "SAI",
     "operator": "—",
@@ -3383,9 +3495,13 @@
       {
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMQXdaLXZYR2JOc0Rocl83Y3FoYnAzZkczbmdyS2JDYTVhWDZrSV9ONHQzV0RtT19ObmhMeDFBNzAxcFVXRTYteFFKY2hQQ1I2WHZFa1Qyb3R6V2NlSVpsLVlTdDNLR1dNMzA1VUhvTU1sOUp1NW9ZS3ZiUnU0Nkk?oc=5",
         "source": "Saipem (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYzRDaFhLZTZ4LXNiUHU4RlU5Vm5QSS1VSDNJVjlhUzRlRnRIUDdnYnhmOWFIa1lxWDQ3dXZDYnJSdTIycTQ0SW14WWg0MWRwU3dMRUZtV1ZtX2lCeXRnY3otUlVYX2UxVWY1aXNsZ0pWWkpYVGNUOUgzaV9DYXA1dV8zN0w0Wk5UTkdlQ3JlYVVJY2szd1lQSzdsU0V0QmpGdjR5M0FNWUdibGtpZ0NsWk43bw?oc=5",
+        "source": "Saipem (Google News RSS)"
       }
     ],
-    "n_sources": 2
+    "n_sources": 3
   },
   {
     "date": "2025-12-22",
@@ -3777,6 +3893,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaHhtcTNJcGVzanZ3TUFoVHNqUXJWQ1A2c3U2VHB2aXkxYkFULUtfdWVBVUZER2l5cGVDcXlHcFFSX3MyQ2JPOGlXWjFjaC1wLWQ5eERydUdpUmNWTlFlUUFMNkl0SThrZEgzOW1nMUMwVjBkRGw3T0VHME1KUWdrcW5rd0ZxLVZrZGZhUzR6RE1ZRlRFS2FNOXVDdmllUFVXcnpsUTZCRXdjUnRFVzd2cTNYTkxkYzgzWFpyaDBwMVdQQQ?oc=5",
         "source": "TechnipFMC (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2025-10-22",
+    "co": "SAI",
+    "operator": "—",
+    "project": "Saipem signs new contracts and extensions worth $135 million",
+    "region": "Global",
+    "scope": "Saipem signs new contracts and extensions worth $135 million - Drilling Contractor",
+    "value": "$100–250M",
+    "band": "value",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQnY3eDZqNEtzaUdkSG0waXNua2pjME1IU0Y4eUdvVTRLdU5UNVJUeFYxUkR6dkJ5aUt6bkhUbDlHSFZXdjNLaE9vQnhsYW9KOHBHWGExV3lmUDdjdENMQXZ5dzFqSk9RNXBuMkFLQjZKeXdYZ2M5Y3FDbmJuY2lnY0lpRGh6eWM2czROU1FJX0pqdHR5S3dkbGFHc0U?oc=5",
+    "source": "Saipem (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.75,
+    "scope_type": "Services",
+    "value_usd_m": 175,
+    "quarter": "2025-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQnY3eDZqNEtzaUdkSG0waXNua2pjME1IU0Y4eUdvVTRLdU5UNVJUeFYxUkR6dkJ5aUt6bkhUbDlHSFZXdjNLaE9vQnhsYW9KOHBHWGExV3lmUDdjdENMQXZ5dzFqSk9RNXBuMkFLQjZKeXdYZ2M5Y3FDbmJuY2lnY0lpRGh6eWM2czROU1FJX0pqdHR5S3dkbGFHc0U?oc=5",
+        "source": "Saipem (Google News RSS)"
       }
     ],
     "n_sources": 1
