@@ -37,59 +37,43 @@
       {
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQakYwMzhWYzl4ZXdxN1J0Z0FybWZCSEM5ZVAwd1VLYkJMVENUWkN4RzA0R25RSjJBV2NXT2d0Y3lCeWhQQlFiQlBVZ1EzVmo3MF9GSEdqUF9SQklfaVBweEJORE1TNWoyeTlQQjJXQm5pcHNlVHNVTHYyLXhsdy1uaFhBRHNsX0Q0RzVNcElwRDN3TWlxRnJvS1pwZHRoN2RRa29jY2xvdzdBSkN2dXBmYUxnSEc?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzBVZkFiNmxNLTByNF95TnBLR1J4aE5nSEQ2SmhWelBYNUQtUnpEZlVhcUF1cXVrVGxkYXRXbnBMdHZLWVlzZ1JWdTB3RWxQRE4xYWh0RWtLS3RrZU9WeE5tcE9HVjdhbmlOcnlXUFYyUnQ3UWt2cERwRG1KZ3NKa1FOZjRhQVJaX1NLTFBKc1BnaVRaSGc?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56TEpqVjR2Y2Mxamx3ckRrczZDU2tjZ2ZYQkZlX3ZUN2ZpTEZqblA1VUwzMEFIQWt2NnhSQ2lmVnRfTGtnQXF1c2s4QQ?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
-    "n_sources": 5
+    "n_sources": 7
   },
   {
     "date": "2026-12-16",
     "co": "SLB",
     "operator": "ExxonMobil",
-    "project": "SLB OneSubsea will supply 55 km of umbilical systems to ExxonMobil Guyana",
+    "project": "SLB OneSubsea Wins 6th ExxonMobil Guyana Umbilical Supply Contract",
     "region": "Guyana / Suriname",
-    "scope": "SLB OneSubsea will supply 55 km of umbilical systems to ExxonMobil Guyana - Inspenet",
+    "scope": "SLB OneSubsea Wins 6th ExxonMobil Guyana Umbilical Supply Contract - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02dnd1NFZnOEdmbzdIUGU4OXFjcjRpbzhNaFJlTHY0a0NBMkYxdktNYXNEUlZyUEQ5dWJ0OEZUdmdsamd4bmtaM3JZcXJFNVZDZTNZUDZoRmhCSjl4d0FhLWtKc0dycVdlSlR1V1JQeWNqUFZfY2dzYlpWQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVVRwU1FlUm9lVXZOTC14emxDSnlPX3VRdnVxU1JMZy1lMkE4a3Rici0xdVNOcTk2Zm1CMlNxWVhuR3hUYWU4SEt3czVpamZQckg3b2FqSlNKUTZObWNWM2hMVWM2VFpZZmRrX2tudV9zTzc1cmg0ZXFMY2lPVzZuVjJOemJFUWdiaGVIUkxYbkhfSnBj?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "award",
-    "confidence": 0.99,
+    "confidence": 0.9,
     "scope_type": "Umbilicals",
     "value_usd_m": null,
     "quarter": "2026-Q4",
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02dnd1NFZnOEdmbzdIUGU4OXFjcjRpbzhNaFJlTHY0a0NBMkYxdktNYXNEUlZyUEQ5dWJ0OEZUdmdsamd4bmtaM3JZcXJFNVZDZTNZUDZoRmhCSjl4d0FhLWtKc0dycVdlSlR1V1JQeWNqUFZfY2dzYlpWQQ?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnRVRGN4WXVuOUp6U25iS19jNTk5TXgwZUR3QXl3RVpYa0MyQnpNTFZpeU5PcUdYMW9JN0h0NmZza1hIbDhTNnNWTGJEUHhKd1ZqYjJUQVNCWEtQU2xrUk9hTkJSaVE1ajJOQ1NKQmNIelZEbUJYUkdpUDY2VDhyUDZ0RWdIRWFnem9VckxDbTVRRldIYTZtbHJR?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVmtJMm11VVA5VWlNcXVIQ3F3WG9IU1JYM1BuR19OOU9LUnY5RHRFOVdCQVRBeHRpeHBxRXJzVkhjMk03YjdHZWlBR09qOTNhdUlRaWdtSEVIY3JnMU1ZUXB5a3NHYjZiMXBEWV8waklsMWQ5bHlVam9xbkxWLWtjaWkzdG9MaUpHRTZfV05ITnUtTnBoXzZaUUZoN0NxVG5vSVJwVjNVM1J2blRpT3llX0F3N2V3NEM4dE9sdVFrb3N2dXhZVUE?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeVljOFdoODBocEdjcUtndjBUU1NBMTd6czFaX1N0SzBUYjAzYzQyX0Q2Ti1Ba2pCWlhnV1FHcFdJOFpDaThxYUhoX21lSkxaaEFxNmFrRXBBX09EYjVfRVF2cEtkRXpfQWd2Y05jaExYUUo0cnRScEJiYkZ0UjQyaFRlbG9uTElPSEpTT2hzam5BWkw4OGZKVWwxWUw2SUZNSnVSRUdGYXNKMWdISWxwZlZpMA?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSnN3V2xRX0Q3VEtFU3dMdXk5bmE2LXU2OG5XMXpxYm1IN1ZXSXhWbVVjS1pjWFowOHlnRXQtRE56SFRLb2xCZHRUVUhkVjZhaXRkeS1DUUI2RlE3VjR0UlZrc01IMERCT0dPRzl4SlA5eUNVN3E3b3lIYmZnczN4QWRSQTJOYWdHMmRTbHNWS3JMamJNRkZRamhlaFllQU5CWThydXhRaVNid1lVVFZHdUpJRUE2aTBSb3YyWV85OGs?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcVdFN3cyM19PMHl2bkJNTzNGcDJ2UHBidlBiaFlHeWZacVRlTGk2VnVzSF8tZmVnaEF3aVFRT09JTklzWE5yRmotVXBudHlJN0pQZVZvUmVoU2ZTZDZKNzdLZDZTZ0FYcjVsY3ZMSVlLSk5pZVczNU1lQTBBZllQdVowMDM0VWFjV01Zb0Q2XzBHWDY2M05GZUpwNnRtUzV5TVYtNTlyMlRQaWt4V0E?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQakYwMzhWYzl4ZXdxN1J0Z0FybWZCSEM5ZVAwd1VLYkJMVENUWkN4RzA0R25RSjJBV2NXT2d0Y3lCeWhQQlFiQlBVZ1EzVmo3MF9GSEdqUF9SQklfaVBweEJORE1TNWoyeTlQQjJXQm5pcHNlVHNVTHYyLXhsdy1uaFhBRHNsX0Q0RzVNcElwRDN3TWlxRnJvS1pwZHRoN2RRa29jY2xvdzdBSkN2dXBmYUxnSEc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVVRwU1FlUm9lVXZOTC14emxDSnlPX3VRdnVxU1JMZy1lMkE4a3Rici0xdVNOcTk2Zm1CMlNxWVhuR3hUYWU4SEt3czVpamZQckg3b2FqSlNKUTZObWNWM2hMVWM2VFpZZmRrX2tudV9zTzc1cmg0ZXFMY2lPVzZuVjJOemJFUWdiaGVIUkxYbkhfSnBj?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       }
     ],
-    "n_sources": 7
+    "n_sources": 1
   },
   {
     "date": "2026-12-15",
@@ -113,6 +97,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON0FRbmFCeUVWODRWQkNyNzE4Y000Ujg2a19OVXJIQUFmMlVVQjZGM1FDMElzVndDTk5mSjB0TlotUU5FenR4U1RBb21EQUZrS08xVkpVQVZ1OTg0bE83b1NRS3JmdVpJSmtDazRTbS1hRGkzZHBmMGVldS10TGxtekdjNVVyZ0RXdm1GcFlCZVlXZm4tTld1MGVaUy1pTVdlbVNpWThMQURMZkNl?oc=5",
         "source": "TechnipFMC (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-12-15",
+    "co": "SLB",
+    "operator": "Exxon",
+    "project": "SLB OneSubsea wins umbilical contract for Exxon's latest Guyana project (SLB:NYSE)",
+    "region": "Guyana / Suriname",
+    "scope": "SLB OneSubsea wins umbilical contract for Exxon's latest Guyana project (SLB:NYSE) - Seeking Alpha",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaU9tMElFQVZ0YmVQQVhxTk9yc3ZyMVJHYkVsaHFabXBwMzBXTWxOd2l1V0dDU0t4c2VUQjBvaGFHWWcyUF82M2pUT19sRU9UckZoSHhnTmNibWtnUHNRcjBRSHB1dG5VRlNrVmZlcEtNZXlSWEltNlJiSkctYzF6RmhRUzNFQ2taSzgtMjB0Ym1USjdUc3Y4WW9aRnhWYlZJMDZBYVZSdUhjaDMz?oc=5",
+    "source": "SLB Newsroom (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.9,
+    "scope_type": "Umbilicals",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaU9tMElFQVZ0YmVQQVhxTk9yc3ZyMVJHYkVsaHFabXBwMzBXTWxOd2l1V0dDU0t4c2VUQjBvaGFHWWcyUF82M2pUT19sRU9UckZoSHhnTmNibWtnUHNRcjBRSHB1dG5VRlNrVmZlcEtNZXlSWEltNlJiSkctYzF6RmhRUzNFQ2taSzgtMjB0Ym1USjdUc3Y4WW9aRnhWYlZJMDZBYVZSdUhjaDMz?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
     "n_sources": 1
@@ -419,32 +429,6 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - The Globe and Mail",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnRIMWxRVV92MnRqUDJvTW83UkQzd0dHZmRxYjQ4VkZZcnZJbWNFamxyQUpmeWhqMXhmSHFIeUpQdzFzeS1yUjh1V1RoTWdQUklyYzJ6OWNQWEJJcndvcU8tUGZxT2xlcmhJMlYzWWFRcV9hVUZ1ZUNzQ0R0bDB0bXRud0pDY1YyLVp3enFDOVNsNEJCcFVUanIwOWY0eHA0bjFmcEQ4NUVhVG9PMUZCMFd1T3p2b05id0xleXhQYWF1UmRjcFo2ZEhReGNGWDhoMjA2V2Z2WTBoWEx3d1hqSUU4LUQyME5wOFE?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.65,
-    "scope_type": "EPCI",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnRIMWxRVV92MnRqUDJvTW83UkQzd0dHZmRxYjQ4VkZZcnZJbWNFamxyQUpmeWhqMXhmSHFIeUpQdzFzeS1yUjh1V1RoTWdQUklyYzJ6OWNQWEJJcndvcU8tUGZxT2xlcmhJMlYzWWFRcV9hVUZ1ZUNzQ0R0bDB0bXRud0pDY1YyLVp3enFDOVNsNEJCcFVUanIwOWY0eHA0bjFmcEQ4NUVhVG9PMUZCMFd1T3p2b05id0xleXhQYWF1UmRjcFo2ZEhReGNGWDhoMjA2V2Z2WTBoWEx3d1hqSUU4LUQyME5wOFE?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network",
     "region": "Global",
     "scope": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network - Inspenet",
@@ -488,6 +472,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVC1zYmhLUVFkbTRfbm1WV0JNZXhPenhvZHhJZEpTOHZEeVJ5UjNZMHVqVjlIQ0tVVG9WaDg1enNlQ0dsTFNXQzZDSGVFQVE0TDJ5a2w5TEQ4R3V1MjR1T2pWUjltc3IteEx3S0JwdXhCTWZ4MWpmVVZrRWJ3LVZlNEJ0Y2hwcnpKZ1J5Vw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
@@ -1202,6 +1212,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQl9jNUVSWG41amtlT0tlaEZkRXlGN1pRLXhlSXZ1VUMtcWEyVTVSZ041YTc3aFVSNFBxZDIxbjNSR19YWVpIYjVWRXlMVDRLY3JzMFJJSndNX1RXdWNPeENHbE0wVmlobkZwc2dIWm03SEkxWmtySEVUX2h6MkRWZXFFLXc2ZFVFaHhPV29teDJXX19zX0VGT1JIaW10UWtKNWZ0VDdUQ0c0STh2MTFKUV9B?oc=5",
+        "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-10-15",
+    "co": "S7",
+    "operator": "—",
+    "project": "Saipem-Subsea7 deal faces Nov. 4 decision in Brazil unless extra session is called",
+    "region": "Brazil",
+    "scope": "Saipem-Subsea7 deal faces Nov. 4 decision in Brazil unless extra session is called - MLex",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbDBwLWgxYzc2eGItSGVQQmdhMXpNUmxKbjFMV0k1ZzUtZnFaZWltMnphTGVPQllUTGF5UG1ldG4zUGZYWXl6WGYtcWNZSWtYVGt5N0NuNlZVWXlDYUptV1JlTDczV01NZTZjNGViM1VxYnFuTVg4NjRNbTBBZnpGbk9GVzZHU00xWDhjdk9aVlZfZ1YwR2h1Z183eUJrUHdBTENaU0lXdVctdTNkZE8wdDZ5aFZuallrU0diUHdJZ0ZKd9IBWkFVX3lxTE9iSk9vbm9GME1aLWJ1RklDTzNRVWtBbVFZT25mUk5UemliWkZfZUp0TmtTV00zTEI2SjE0cU43Tks4elhOTmpLNFViWmNfRU1GM3BZbTRnNEROdw?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.65,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbDBwLWgxYzc2eGItSGVQQmdhMXpNUmxKbjFMV0k1ZzUtZnFaZWltMnphTGVPQllUTGF5UG1ldG4zUGZYWXl6WGYtcWNZSWtYVGt5N0NuNlZVWXlDYUptV1JlTDczV01NZTZjNGViM1VxYnFuTVg4NjRNbTBBZnpGbk9GVzZHU00xWDhjdk9aVlZfZ1YwR2h1Z183eUJrUHdBTENaU0lXdVctdTNkZE8wdDZ5aFZuallrU0diUHdJZ0ZKd9IBWkFVX3lxTE9iSk9vbm9GME1aLWJ1RklDTzNRVWtBbVFZT25mUk5UemliWkZfZUp0TmtTV00zTEI2SjE0cU43Tks4elhOTmpLNFViWmNfRU1GM3BZbTRnNEROdw?oc=5",
         "source": "Subsea7 (Google News RSS)"
       }
     ],
@@ -2204,6 +2240,32 @@
     "n_sources": 1
   },
   {
+    "date": "2026-07-29",
+    "co": "SAI",
+    "operator": "ENI",
+    "project": "Saipem wins $930 million in Eni contracts led by Baleine Phase 3 offshore Ivory Coast",
+    "region": "Global",
+    "scope": "Saipem wins $930 million in Eni contracts led by Baleine Phase 3 offshore Ivory Coast - World Oil",
+    "value": "$500M–1B",
+    "band": "value",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGg3ZnpZQVRJSjZzV09zNWtwT1FYSnF6UGR2dExzYjBqUERHdEplUGZZMVJvTTRINlhZd1ZTeUN2TUNaLWVTQmlOOVlVT2U3aHVZb0x4TkZGQTJCWHNCYTBnRnZwQkNpUDUzenpSbGdnOXVSS1RCV0hmOEhfOUN0ZDFTR3pRZ05FS0QweHNVaHFMOVpnSk83UFAwemI4bkRPNGEyYVY1N0Z5a1QySDMwaGtkTDMtb2RmS3loSUtn?oc=5",
+    "source": "Saipem (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.95,
+    "scope_type": "Other",
+    "value_usd_m": 750,
+    "quarter": "2026-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGg3ZnpZQVRJSjZzV09zNWtwT1FYSnF6UGR2dExzYjBqUERHdEplUGZZMVJvTTRINlhZd1ZTeUN2TUNaLWVTQmlOOVlVT2U3aHVZb0x4TkZGQTJCWHNCYTBnRnZwQkNpUDUzenpSbGdnOXVSS1RCV0hmOEhfOUN0ZDFTR3pRZ05FS0QweHNVaHFMOVpnSk83UFAwemI4bkRPNGEyYVY1N0Z5a1QySDMwaGtkTDMtb2RmS3loSUtn?oc=5",
+        "source": "Saipem (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2026-07-28",
     "co": "FTI",
     "operator": "—",
@@ -2381,6 +2443,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdTJ2dnFxc0VVNW1GQ2haOXVwd0pqcWNsNFZXdnBmTk1sbTJaU0o0bzVoaWQ0ZkJBZEViWDlCMFN0Qm5JRDU2NzctXzFINEhsWHNVUW9lbS02akljaXNoOW9TT2FyTHM2ZTlVcURMcDBqQ1dhdE9hbzV1aXp2Nk5pQmFJRF9JdnVQNVdkcWU3cmdhV3M0UVBuM3VsUDZlbnBBZHJfcVdIaHZma2MzZzlzZEsxNTNZZDBScERueWQ1b18?oc=5",
         "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-07-20",
+    "co": "SLB",
+    "operator": "Vår Energi",
+    "project": "Vår Energi taps OneSubsea for Balder well systems",
+    "region": "North Sea",
+    "scope": "Vår Energi taps OneSubsea for Balder well systems - Drilling Contractor",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPXy14MGZRUE5BM2Jwc25EaGZKY3VaVFhlbW5HLW9HUVZsR2RIcFRTTDdjSjhhQXRTM2F3Q2NWci1fQnhQdWlLTWJzbW5yejJqbWphT0tRSHZoeWxIVjhFYlZYV2xJX2FLUHJSSC0wc3J0MEFPSjktWFBGOE1HNDMxcUxwcFlHMmNFUWFwa2c5OA?oc=5",
+    "source": "SLB Newsroom (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.8,
+    "scope_type": "SPS",
+    "value_usd_m": null,
+    "quarter": "2026-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPXy14MGZRUE5BM2Jwc25EaGZKY3VaVFhlbW5HLW9HUVZsR2RIcFRTTDdjSjhhQXRTM2F3Q2NWci1fQnhQdWlLTWJzbW5yejJqbWphT0tRSHZoeWxIVjhFYlZYV2xJX2FLUHJSSC0wc3J0MEFPSjktWFBGOE1HNDMxcUxwcFlHMmNFUWFwa2c5OA?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
     "n_sources": 1
@@ -2857,13 +2945,13 @@
     "date": "2026-06-08",
     "co": "SLB",
     "operator": "bp",
-    "project": "BP awards SLB OneSubsea boosting contract for Thunder Horse",
+    "project": "BP, ExxonMobil Award Thunder Horse EPC Contract to SLB OneSubsea",
     "region": "Global",
-    "scope": "BP awards SLB OneSubsea boosting contract for Thunder Horse - Yahoo Finance",
+    "scope": "BP, ExxonMobil Award Thunder Horse EPC Contract to SLB OneSubsea - JPT Homepage",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "award",
     "confidence": 0.9,
@@ -2873,11 +2961,11 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       },
       {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzhRc2lJS1hwSFRmWlJETzcxN1JSZjFBRXpUQm9ZV0VRbWhaemdYd3dNMlBnTldKb0pHWG1iWG1XVWRsLTltUVIwNEg5UUY5NWtnOVlhTjdpdzlWSzBsU0pBNFdkaXZyYjVrX2pWX09MZElGWmV4QkUtX1pIOWVFYUZvQl9WT3lUUGVjdA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       }
     ],
