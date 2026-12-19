@@ -1,7 +1,7 @@
 """
-apply_v2_13.py - SUBSEAWATCH v2.13: adds the fifth tab OPPORTUNITIES.
+apply_v2_13.py - SUBSEAWATCH v2.13: adds the fifth tab OPPORTUNITIES (GitHub version, no Azure step).
 Copy opportunities.py, test_opportunities.py and the two CSV files from the data folder into sw-repo,
-then run once:   python apply_v2_13.py
+then run once:   python apply_v2_13.py     (safe to run again - it skips what is already done)
 """
 import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -58,19 +58,6 @@ def workflow():
     return "workflow: patched (publishes the page, runs the tests)"
 
 
-def azure():
-    p = P("azure-pipelines.yml")
-    if not os.path.exists(p):
-        return "azure-pipelines.yml: not present - skipped"
-    s = rd(p)
-    if "opportunities" in s:
-        return "azure-pipelines.yml: already patched"
-    if "for f in analytics technology bid-matrix; do" not in s:
-        return "azure-pipelines.yml: copy loop not found - add opportunities by hand"
-    wr(p, s.replace("for f in analytics technology bid-matrix; do", "for f in analytics technology bid-matrix opportunities; do", 1))
-    return "azure-pipelines.yml: patched"
-
-
 def bat():
     p = P("publish_local.bat")
     if not os.path.exists(p):
@@ -89,7 +76,7 @@ if __name__ == "__main__":
     for f in ("opportunities.py", os.path.join("data", "opportunities.csv"), os.path.join("data", "opportunity_bidders.csv")):
         if not os.path.exists(P(f)):
             sys.exit(f + " not found - copy the v2.13 files into the repo folder first.")
-    for fn in (pages, workflow, azure, bat):
+    for fn in (pages, workflow, bat):
         print(fn())
     print("\nDone. Test:  python test_opportunities.py   then   python run_pipeline.py --no-scrape --serve 8000")
     print("Open http://localhost:8000/opportunities.html")
