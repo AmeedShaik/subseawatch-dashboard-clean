@@ -1,0 +1,12 @@
+﻿id,company,signal,weight,reason,source_url
+baleine3,SLB / OneSubsea,awarded_this_project,,EPC contract for production systems covering 13 wells,https://epcintel.com/insight/ten-offshore-megaprojects-set-to-drive-the-next-subsea-epc-investment-wave-188
+rovuma-lng,Saipem,loi,,Saipem and Jan De Nul hold an offshore EPCI letter of intent,https://epcintel.com/insight/ten-offshore-megaprojects-set-to-drive-the-next-subsea-epc-investment-wave-188
+rovuma-lng,Saipem,preferred_supplier,,Member of the SMDC JV selected for preliminary midstream work,https://epcintel.com/insight/ten-offshore-megaprojects-set-to-drive-the-next-subsea-epc-investment-wave-188
+rovuma-lng,McDermott,preferred_supplier,,"Member of the SMDC JV (Saipem, McDermott, Daewoo E&C, CPECC) selected for preliminary midstream work",https://epcintel.com/insight/ten-offshore-megaprojects-set-to-drive-the-next-subsea-epc-investment-wave-188
+longtail,Saipem,awarded_this_project,,"Limited notice to proceed for subsea EPCI, about $150M initially",https://epcintel.com/insight/ten-offshore-megaprojects-set-to-drive-the-next-subsea-epc-investment-wave-188
+longtail,SLB / OneSubsea,awarded_this_project,,Umbilical supply to ExxonMobil Guyana (from SUBSEAWATCH award-feed headlines; verify),
+longtail,SBM Offshore,pre_feed_feed,,FPSO FEED contracts,https://epcintel.com/insight/ten-offshore-megaprojects-set-to-drive-the-next-subsea-epc-investment-wave-188
+bay-du-nord,SLB / OneSubsea,alliance_framework,,Subsea Integration Alliance (OneSubsea + Subsea7) selected for a long-term collaboration agreement,https://jpt.spe.org/equinor-operated-deepwater-bay-du-nord-inches-closer-to-fid
+bay-du-nord,Subsea7,alliance_framework,,Part of SLB's Subsea Integration Alliance selected for a long-term collaboration agreement,https://jpt.spe.org/equinor-operated-deepwater-bay-du-nord-inches-closer-to-fid
+bay-du-nord,BW Offshore,pre_feed_feed,,Awarded pre-FEED contract (FPSO),https://jpt.spe.org/equinor-operated-deepwater-bay-du-nord-inches-closer-to-fid
+bay-du-nord,Altera Infrastructure,pre_feed_feed,,Awarded pre-FEED contract (FPSO),https://jpt.spe.org/equinor-operated-deepwater-bay-du-nord-inches-closer-to-fid

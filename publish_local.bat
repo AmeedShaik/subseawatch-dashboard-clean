@@ -7,6 +7,7 @@ copy /y output\dashboard.html docs\index.html >nul
 copy /y output\analytics.html docs\analytics.html >nul
 copy /y output\technology.html docs\technology.html >nul
 copy /y output\bid-matrix.html docs\bid-matrix.html >nul
+copy /y output\opportunities.html docs\opportunities.html >nul
 copy /y output\favicon.ico docs\favicon.ico >nul 2>nul
 git add data docs
 git commit -m "Local dashboard refresh"

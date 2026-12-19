@@ -29,6 +29,7 @@ TABS = [
     ("analytics", "ANALYTICS", "analytics.html", None),
     ("technology", "TECHNOLOGY", "technology.html", "technology.html"),
     ("bids", "BID MATRIX", "bid-matrix.html", "bid-matrix.html"),
+    ("opportunities", "OPPORTUNITIES", "opportunities.html", None),
 ]
 NAV_MARK = "<!--sw-nav-->"
 
@@ -202,6 +203,11 @@ def render_all(output_dir=None, items=None, scrape=False):
         with open(out, "w", encoding="utf-8") as fh:
             fh.write(html)
         written.append(out)
+    try:
+        import opportunities                       # v2.13: OPPORTUNITIES tab
+        opportunities.render(items, os.path.join(output_dir, "opportunities.html"))
+    except Exception as exc:
+        log.warning("Opportunities page failed (%s)", exc)
     log.info("Rendered %d tab(s) with live panels: %s", len(written),
              ", ".join(os.path.basename(w) for w in written))
     return written
