@@ -604,24 +604,28 @@
     "project": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname",
     "region": "Guyana / Suriname",
     "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Nasdaq",
-    "value": "Undisclosed",
-    "band": "n/a",
+    "value": "$100–250M",
+    "band": "value",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
     "source": "Saipem (Google News RSS)",
     "kind": "award",
-    "confidence": 0.75,
+    "confidence": 0.8,
     "scope_type": "Services",
-    "value_usd_m": null,
+    "value_usd_m": 175,
     "quarter": "2026-Q4",
     "review": false,
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
         "source": "Saipem (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOakxMN0VWV3AzTnNkQ29wU0hIWm9vNFV3dDdlUFJISGdFbTdSR0NZc2VmZXBCaG52Ujh0bkU4Wm42UVF5MTVoV1A4dnk3clYtdEktYnAwdUxoNjhEdWNWOUZ2WEVFejVpNWlXYnBDbEJfNEpKdWNkelRNd1VoS2sxczNQSHg0REtQaGk1Z3lLTlEtZDVteUZ2M29CQlFJaHF3MUx5Q0tiX004NXREeGJ0WXNaX29KaHgwTEJ6VmdWX2NIQXdWeGE4V2NR?oc=5",
+        "source": "Saipem (Google News RSS)"
       }
     ],
-    "n_sources": 1
+    "n_sources": 2
   },
   {
     "date": "2026-11-18",
@@ -2621,6 +2625,32 @@
   },
   {
     "date": "2026-07-10",
+    "co": "S7",
+    "operator": "—",
+    "project": "Saipem and Subsea7 $4.6bn Merger Faces Phase 2 EU Review",
+    "region": "Global",
+    "scope": "Saipem and Subsea7 $4.6bn Merger Faces Phase 2 EU Review - The Capitol Forum",
+    "value": "$1B+",
+    "band": "value",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWE1Ga2ZvRzNzaEl5bHFlYnUyZHZKWnZibWI1WFViam5ScFFwdkFGV1JYSld6aWxET05WeFczQjVlSGYzLWJLS3RLUFcxN1V6Ul9TUnFmaFdoSllJN2JRdDhUUVYzN3VQbHFoLUg3OG9OWGdUUXFOLVZDVG52ZGd2TkJWZzlrX0E?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "merger",
+    "confidence": 0.75,
+    "scope_type": "Other",
+    "value_usd_m": 1250,
+    "quarter": "2026-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWE1Ga2ZvRzNzaEl5bHFlYnUyZHZKWnZibWI1WFViam5ScFFwdkFGV1JYSld6aWxET05WeFczQjVlSGYzLWJLS3RLUFcxN1V6Ul9TUnFmaFdoSllJN2JRdDhUUVYzN3VQbHFoLUg3OG9OWGdUUXFOLVZDVG52ZGd2TkJWZzlrX0E?oc=5",
+        "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-07-10",
     "co": "SLB",
     "operator": "—",
     "project": "OneSubsea nets ‘one of industry’s largest umbilical contracts to date’",
@@ -3048,7 +3078,7 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3daXzlUODlUQ3I0VEg0aFM2RWZERVJnZllmQktPNTR4NE9wa2lJNy1Mb3RhXzhqR2U0NHlfaVMzQ3RVd21IaXNZdENJU3Nvc0tPeFNBODNHMnBJR096M2g1N3FRb0p3YkZuT2thUFpzLXM3cjdlYUxrUHBxLU9RTVZnMVhpbDYwSVRwTnI3MzNBOGR5TXZBQU1PdnFzdw?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "award",
-    "confidence": 0.9,
+    "confidence": 0.95,
     "scope_type": "SPS",
     "value_usd_m": null,
     "quarter": "2026-Q2",
@@ -3269,6 +3299,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXgwaTVzY3Q1TmtsZXdSNUk4bWI3ejk2dHdQbERuTEZjWnIwdjNucmhhMVFXYjRReHFnOEhYRTFNU2c5MEdLYWZMNm5PSHF3X0drdFRXQzV1TTRNaEgyTXZlbk5tUExlaU1GeU9uczM4SFkxTVRnaXFrUDRBcGxSZ2RMV1BoX0dST19CNzMxLVVRbnRPQzRidGEtcHdQdkthMFFOaHpDaHdhdw?oc=5",
         "source": "TechnipFMC (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-04-10",
+    "co": "SLB",
+    "operator": "—",
+    "project": "OneSubsea lands contract for Shenandoah deepwater boosting system",
+    "region": "Global",
+    "scope": "OneSubsea lands contract for Shenandoah deepwater boosting system - WorkBoat",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFZYMWswd3A2eGZsWTZmUmk0V09YYzhOY0JnN2t0Q3lDTlVVZXc4Wm5BeG9hTEVxNXM2UzI5c19fc01sdnNzQU9qbU5NT1ZiUG81VlZtNWNlR29GakxBcnV5UkVKTHJZVFFHc0xLSG1FNXFOejhZOFRxNjJXcHVmdkRyeFhqZEtPY1dFZ09HbXQwdVlz?oc=5",
+    "source": "SLB Newsroom (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.75,
+    "scope_type": "SPS",
+    "value_usd_m": null,
+    "quarter": "2026-Q2",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFZYMWswd3A2eGZsWTZmUmk0V09YYzhOY0JnN2t0Q3lDTlVVZXc4Wm5BeG9hTEVxNXM2UzI5c19fc01sdnNzQU9qbU5NT1ZiUG81VlZtNWNlR29GakxBcnV5UkVKTHJZVFFHc0xLSG1FNXFOejhZOFRxNjJXcHVmdkRyeFhqZEtPY1dFZ09HbXQwdVlz?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
     "n_sources": 1
