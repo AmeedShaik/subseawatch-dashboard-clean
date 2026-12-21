@@ -87,7 +87,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/awards.json data/tech_signals.json data/market_news.json data/run_status.json data/company_facts_auto.json data/watch_auto.json data/autopilot_log.json docs/
+          git add -A -- data docs
           git diff --cached --quiet || git commit -m "chore: refresh competitor intel $(date -u +'%Y-%m-%d %H:%M')"
           git push || echo "Push skipped"
 
