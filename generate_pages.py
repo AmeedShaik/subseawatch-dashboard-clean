@@ -157,7 +157,8 @@ def inject_nav(html, active, note=""):
     else:
         html = html[:m.end()] + "\n" + nav_html(active, note) + "\n" + html[m.end():]
     import sw_labels                     # v2.9: FTI -> TechnipFMC on every page
-    return sw_labels.relabel(apply_theme(html))
+    import freshness                       # v2.20: status chip on every page
+    return freshness.chip(sw_labels.relabel(apply_theme(html)))
 
 
 def _load_awards():

@@ -68,6 +68,11 @@ def run(scrape=True):
 
     if scrape:
         raw = scrapers.main()
+        try:                                          # v2.20: heartbeat - did the scrape really return data?
+            import freshness
+            freshness.record_scrape(len(raw or []))
+        except Exception as exc:
+            log.warning("freshness heartbeat failed (%s)", exc)
         classified = classify.classify_all(raw)
         log.info("Classified %d competitor items", len(classified))
     else:

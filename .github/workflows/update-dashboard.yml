@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
   models: read          # free GitHub Models for AI classification
@@ -60,11 +61,31 @@ jobs:
           cp output/favicon.ico docs/favicon.ico || true
           touch docs/.nojekyll
 
+      - name: Freshness check and alert
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO_OWNER: ${{ github.repository_owner }}
+        run: |
+          NEED=0
+          python freshness.py check --md freshness.md || NEED=1
+          NUM=$(gh issue list --state open --label subseawatch-freshness --json number --jq '.[0].number' 2>/dev/null || true)
+          if [ "$NEED" = "1" ]; then
+            if [ -n "$NUM" ]; then
+              gh issue edit "$NUM" --body-file freshness.md || true
+            else
+              gh label create subseawatch-freshness --color D93F0B --description "SUBSEAWATCH data needs attention" --force || true
+              gh issue create --title "SUBSEAWATCH data needs attention" --label subseawatch-freshness --assignee "$REPO_OWNER" --body-file freshness.md \
+                || gh issue create --title "SUBSEAWATCH data needs attention" --label subseawatch-freshness --body-file freshness.md || true
+            fi
+          elif [ -n "$NUM" ]; then
+            gh issue close "$NUM" --comment "All SUBSEAWATCH data is fresh again." || true
+          fi
       - name: Save updated store + docs
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/awards.json data/tech_signals.json data/market_news.json docs/
+          git add data/awards.json data/tech_signals.json data/market_news.json data/run_status.json docs/
           git diff --cached --quiet || git commit -m "chore: refresh competitor intel $(date -u +'%Y-%m-%d %H:%M')"
           git push || echo "Push skipped"
 
