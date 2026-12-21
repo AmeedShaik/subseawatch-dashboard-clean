@@ -497,32 +497,6 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - The Globe and Mail",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnRIMWxRVV92MnRqUDJvTW83UkQzd0dHZmRxYjQ4VkZZcnZJbWNFamxyQUpmeWhqMXhmSHFIeUpQdzFzeS1yUjh1V1RoTWdQUklyYzJ6OWNQWEJJcndvcU8tUGZxT2xlcmhJMlYzWWFRcV9hVUZ1ZUNzQ0R0bDB0bXRud0pDY1YyLVp3enFDOVNsNEJCcFVUanIwOWY0eHA0bjFmcEQ4NUVhVG9PMUZCMFd1T3p2b05id0xleXhQYWF1UmRjcFo2ZEhReGNGWDhoMjA2V2Z2WTBoWEx3d1hqSUU4LUQyME5wOFE?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.65,
-    "scope_type": "EPCI",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTnRIMWxRVV92MnRqUDJvTW83UkQzd0dHZmRxYjQ4VkZZcnZJbWNFamxyQUpmeWhqMXhmSHFIeUpQdzFzeS1yUjh1V1RoTWdQUklyYzJ6OWNQWEJJcndvcU8tUGZxT2xlcmhJMlYzWWFRcV9hVUZ1ZUNzQ0R0bDB0bXRud0pDY1YyLVp3enFDOVNsNEJCcFVUanIwOWY0eHA0bjFmcEQ4NUVhVG9PMUZCMFd1T3p2b05id0xleXhQYWF1UmRjcFo2ZEhReGNGWDhoMjA2V2Z2WTBoWEx3d1hqSUU4LUQyME5wOFE?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network",
     "region": "Global",
     "scope": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network - Inspenet",
@@ -566,6 +540,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGlvb1cySnhUaWs1V0l6b1BhWXkyeVVqX3EtdUJFV2tGY3dmWjNaYUVqYnc5Yl9vTm1YZHNQcy02bmtmdzlzZ19DT0ZsNXNsVzROY1hyQ29MeTdkc2tCcjdNQnBEeFNWT01WMUl5WUVvYTJCZWVsQ2RJbXp2a3Nld05seC03Y0htVElCMEFNNjFBNFEzSnNidng0QUNYQ01VQnNoSEVHZzd4ci1SSVdidTg4OWVranVMQ3dMZkMzRm1xQQ?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
@@ -835,9 +835,13 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEFmLUZoUFNCTnU1Wm9PR0gzcWg4VkRwRXQ4R2JKU0ItZ1h5R0QwOTI2c2dCQV9hUDRITVJVdGM1S2s4OFN0Yl9RUjlBa2V3N0lPLW9xU2JucEEtUzBZS19rbjdiV1RsM1V5WTM1QXJFSm1sb0hhSFM0b3k1d3Y1VHh2UlFmRVVTSmdYcTVkcUlTNE9DVlE0ODdncUFLR3BJLTJyM3hqby1wYWp4STlXUGFIdzNSLWkwcmc?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3JJbXlqVGNTLXBxdWFkTmYzNWZXWTV2eFJhU0JmajN0UkwwZHVXdWdjczg3RmhQekIxOVB0aXk4VjJwaFU1SzlCWm4tYWpVQnFYdWc2X3RlMzFLTEtXWUd6Ylp5Z1UwUGhnVTVPQVBsMG1fTUdmY3p6UzJTY3RkaVhEMjdPTk11eE13?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
-    "n_sources": 2
+    "n_sources": 3
   },
   {
     "date": "2026-11-05",
@@ -861,32 +865,6 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRkV6MVk1czBKOTJvRHc0UUVDSTRYODF2YlRrZVpZTmMwZ0ZQeUFmRGlKcE9PRGV1QmRjM0N6eTJwY1JOWHkydnJMa0FuVFRsd0xXTFhvZUFQZmRKeHdGcnVaMEpaY0ZsM2dvZXo5R2w5dTBSUVlWRFZsN1h2Y1NpOHFJQ2dDYk9tMUlzWUIxTmJJbFZBLUtLN1hCeWc0OTN5SHpFeUxoQU8yRkNjLUNibXVFdw?oc=5",
         "source": "Subsea7 (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-05",
-    "co": "SLB",
-    "operator": "—",
-    "project": "SLB OneSubsea Awarded Contract for Lyra Field Development Offshore Norway",
-    "region": "North Sea",
-    "scope": "SLB OneSubsea Awarded Contract for Lyra Field Development Offshore Norway - Yahoo Finance",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdTJmaXJ2WWZPYjZTa0FEaWNIblNQbVR3ZkhLZV95ZGFJRnVxSjVibHYxV09GVjdJcUplYWxLcjBTaFpuQWNQOGRpajRqUURkUzhOYms2dkNzZ0dOVkluS2lRVGU4bWphYnI4eVdkQnJpUW9JS3BkalpicE9aS3Q1YkVvT2FPQjdUMjNlcm9hMDMtUi1pTENF?oc=5",
-    "source": "SLB Newsroom (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.75,
-    "scope_type": "SPS",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdTJmaXJ2WWZPYjZTa0FEaWNIblNQbVR3ZkhLZV95ZGFJRnVxSjVibHYxV09GVjdJcUplYWxLcjBTaFpuQWNQOGRpajRqUURkUzhOYms2dkNzZ0dOVkluS2lRVGU4bWphYnI4eVdkQnJpUW9JS3BkalpicE9aS3Q1YkVvT2FPQjdUMjNlcm9hMDMtUi1pTENF?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
     "n_sources": 1
