@@ -31,6 +31,7 @@ TABS = [
     ("bids", "BID MATRIX", "bid-matrix.html", "bid-matrix.html"),
     ("opportunities", "OPPORTUNITIES", "opportunities.html", None),
     ("warroom", "WAR-ROOM", "war-room.html", "war-room.html"),
+    ("help", "HELP", "help.html", None),
 ]
 NAV_MARK = "<!--sw-nav-->"
 
@@ -215,6 +216,11 @@ def render_all(output_dir=None, items=None, scrape=False):
         opportunities.render(items, os.path.join(output_dir, "opportunities.html"))
     except Exception as exc:
         log.warning("Opportunities page failed (%s)", exc)
+    try:
+        import help_page                           # v2.19: HELP tab
+        help_page.render(items, os.path.join(output_dir, "help.html"))
+    except Exception as exc:
+        log.warning("Help page failed (%s)", exc)
     log.info("Rendered %d tab(s) with live panels: %s", len(written),
              ", ".join(os.path.basename(w) for w in written))
     return written
