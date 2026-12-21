@@ -79,9 +79,13 @@
       {
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQakYwMzhWYzl4ZXdxN1J0Z0FybWZCSEM5ZVAwd1VLYkJMVENUWkN4RzA0R25RSjJBV2NXT2d0Y3lCeWhQQlFiQlBVZ1EzVmo3MF9GSEdqUF9SQklfaVBweEJORE1TNWoyeTlQQjJXQm5pcHNlVHNVTHYyLXhsdy1uaFhBRHNsX0Q0RzVNcElwRDN3TWlxRnJvS1pwZHRoN2RRa29jY2xvdzdBSkN2dXBmYUxnSEc?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcVdFN3cyM19PMHl2bkJNTzNGcDJ2UHBidlBiaFlHeWZacVRlTGk2VnVzSF8tZmVnaEF3aVFRT09JTklzWE5yRmotVXBudHlJN0pQZVZvUmVoU2ZTZDZKNzdLZDZTZ0FYcjVsY3ZMSVlLSk5pZVczNU1lQTBBZllQdVowMDM0VWFjV01Zb0Q2XzBHWDY2M05GZUpwNnRtUzV5TVYtNTlyMlRQaWt4V0E?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
-    "n_sources": 3
+    "n_sources": 4
   },
   {
     "date": "2026-12-15",
@@ -497,6 +501,32 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
+    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
+    "region": "Global",
+    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.65,
+    "scope_type": "EPCI",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
     "project": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network",
     "region": "Global",
     "scope": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network - Inspenet",
@@ -549,49 +579,23 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development",
+    "project": "Does Ichthys LNG Contract Win Change The Bull Case For Baker Hughes Stock?",
     "region": "Global",
-    "scope": "INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development - Yahoo Finance",
+    "scope": "Does Ichthys LNG Contract Win Change The Bull Case For Baker Hughes Stock? - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2R1ajBJb2xLNUJrdW1BSndoRVIxb0FxZUY0dkpxOW9rUTdvR0RoSFREZ1AtY01DcHJmWjZaMEdYZGk4VDA5MXZ5aWlPNnNOVVYtd3pNZkNLeGQ3MVRBeWp1OW9rbUtfNTAxMV9mSktHd3puWEhmWXZKQXBjWmdHZ1M5dzVFRDRnZEF4M0lzdlR6LVItVU0w?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1J0Zk9TRnNhdDEzTDdhbVVXbGVNR0J4RWZ2d0RCWWlFSmFJVWc3TVFnek10b3k5ZFFTSjduZkF0UWM3VTBpbUZKTW5NMV8zeTg4NVRYLVpXZ0hXYnM2VTN4X2p1N0RybUNSQ01VRkdmLUtXSnU0b0J3RlkzOElZWHBqcUtEeHJUcXJxZkY0dw?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)",
     "kind": "award",
-    "confidence": 0.65,
+    "confidence": 0.55,
     "scope_type": "EPCI",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2R1ajBJb2xLNUJrdW1BSndoRVIxb0FxZUY0dkpxOW9rUTdvR0RoSFREZ1AtY01DcHJmWjZaMEdYZGk4VDA5MXZ5aWlPNnNOVVYtd3pNZkNLeGQ3MVRBeWp1OW9rbUtfNTAxMV9mSktHd3puWEhmWXZKQXBjWmdHZ1M5dzVFRDRnZEF4M0lzdlR6LVItVU0w?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
-    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
-    "region": "Global",
-    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "corporate",
-    "confidence": 0.5,
-    "scope_type": "Other",
     "value_usd_m": null,
     "quarter": "2026-Q4",
     "review": true,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1J0Zk9TRnNhdDEzTDdhbVVXbGVNR0J4RWZ2d0RCWWlFSmFJVWc3TVFnek10b3k5ZFFTSjduZkF0UWM3VTBpbUZKTW5NMV8zeTg4NVRYLVpXZ0hXYnM2VTN4X2p1N0RybUNSQ01VRkdmLUtXSnU0b0J3RlkzOElZWHBqcUtEeHJUcXJxZkY0dw?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
@@ -630,15 +634,15 @@
     "project": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname",
     "region": "Guyana / Suriname",
     "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Nasdaq",
-    "value": "$100–250M",
-    "band": "value",
+    "value": "Undisclosed",
+    "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
     "source": "Saipem (Google News RSS)",
     "kind": "award",
     "confidence": 0.8,
     "scope_type": "Services",
-    "value_usd_m": 175,
+    "value_usd_m": null,
     "quarter": "2026-Q4",
     "review": false,
     "sources": [
