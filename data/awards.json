@@ -497,32 +497,6 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.65,
-    "scope_type": "EPCI",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network",
     "region": "Global",
     "scope": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network - Inspenet",
@@ -566,6 +540,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGlvb1cySnhUaWs1V0l6b1BhWXkyeVVqX3EtdUJFV2tGY3dmWjNaYUVqYnc5Yl9vTm1YZHNQcy02bmtmdzlzZ19DT0ZsNXNsVzROY1hyQ29MeTdkc2tCcjdNQnBEeFNWT01WMUl5WUVvYTJCZWVsQ2RJbXp2a3Nld05seC03Y0htVElCMEFNNjFBNFEzSnNidng0QUNYQ01VQnNoSEVHZzd4ci1SSVdidTg4OWVranVMQ3dMZkMzRm1xQQ?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
@@ -3620,6 +3620,32 @@
     "n_sources": 1
   },
   {
+    "date": "2026-03-03",
+    "co": "S7",
+    "operator": "—",
+    "project": "Subsea7 reveals CEO change ahead of Saipem merger",
+    "region": "Global",
+    "scope": "Subsea7 reveals CEO change ahead of Saipem merger - Upstream Online",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZEJlMmc2c01sZy0tRWhTVWVUdU8yTEl2ZEk4eFl1czduaEVhSl96X3FUSkxEVEJGV3BKY2hmYy15YUJQTE1FVXJzSnhKZVl6MlZkMjloZDFCbUI0cFlxNzB2dkJzdkREcVNBb3BuWFY5U1RRaXhMcnlDY0lIbDFRRXlHY3BkTmZiRDlBdmRDcnZma0lZcms2TURFTzd3VU5Y?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.7,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q1",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZEJlMmc2c01sZy0tRWhTVWVUdU8yTEl2ZEk4eFl1czduaEVhSl96X3FUSkxEVEJGV3BKY2hmYy15YUJQTE1FVXJzSnhKZVl6MlZkMjloZDFCbUI0cFlxNzB2dkJzdkREcVNBb3BuWFY5U1RRaXhMcnlDY0lIbDFRRXlHY3BkTmZiRDlBdmRDcnZma0lZcms2TURFTzd3VU5Y?oc=5",
+        "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2026-02-25",
     "co": "SAI",
     "operator": "Aramco",
@@ -4733,7 +4759,7 @@
   },
   {
     "date": "2025-09-23",
-    "co": "FTI",
+    "co": "BH",
     "operator": "Petrobras",
     "project": "Petrobras taps TechnipFMC for subsea work, Baker Hughes for stimulation vessels",
     "region": "Brazil",
@@ -4742,7 +4768,7 @@
     "band": "n/a",
     "tag": "award",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbVpINVBQcm1kODFUOHd0Y1d2RlNDbWJlcUw2eEtPcmtsd2FOYVN3UjhvMndrUjhQc0NURWRxbGtYWEZpSjRZQjBLZHM0enVtazZCTlNVLXdMNjVTd3dDVmxfN20wSmpKWmtsT0FDdUtnYzR4N1hKYVNwNHF0R05kb0hYd242djF3NDl2b2YycWh0YzJveHpZbnhhMVdOWGFhOXhUZEtwN3ZyN2F1ZVYtQUUza0VtMVlaYXVPSEdqUTByeGtuQVdPMjdORkpCWU15NG5JT0FB?oc=5",
-    "source": "TechnipFMC (Google News RSS)",
+    "source": "Baker Hughes Subsea (Google News RSS)",
     "kind": "award",
     "confidence": 0.85,
     "scope_type": "Other",
@@ -5017,6 +5043,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2Zxc0ZTTUMzQ2YtZ2NGS0gwVE14SzlJN1hsV3U4VTNHMGRtdmRFdlJYRHZSdE5qSU83LUZUdE0xT21MRjU4Y0xfN2Z2VnpISFY0WDhtOEozOHlGZUFUNzZKdm1iQXh3NEFTMWljWE92dmNqY2xSZ1hqMnplVGY1VTFiLTlZTjJLUDREdEl4R0g0cjg4M2Y2enNLdTdjX1dHNWRqWW43dXRrbjJNaVN0QlBWbTFWaFVaQ1E?oc=5",
         "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2025-07-24",
+    "co": "BH",
+    "operator": "—",
+    "project": "Baker Hughes to Supply Drag-reducing Agents to Genesis Energy, Increasing Offshore Pipeline Capacity",
+    "region": "Global",
+    "scope": "Baker Hughes to Supply Drag-reducing Agents to Genesis Energy, Increasing Offshore Pipeline Capacity - Baker Hughes",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVlVScDMxS0tuN2RQOUp4dVlEcG1qNnd3VzhDZW5DSTQ4Ulo4Rl9ZRS01UzZORGtPRnpqOVFORkZXdkJQdDdMMG5GcFNLYzZ0SG82UlZ1dkpTeTFpeFdTVExtbi1uZDYzUF95RllBUGNWaXJpTjVOUGNoM2tZN0xrYy1mTUdDSlhUVVNzRUVrcTdybERlMXZTVXljRmhIX000akNiNVpjQU1ycjlJT2JJYWZtUDVQWkpyS0E2QTdIc2xEQQ?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.75,
+    "scope_type": "SURF",
+    "value_usd_m": null,
+    "quarter": "2025-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVlVScDMxS0tuN2RQOUp4dVlEcG1qNnd3VzhDZW5DSTQ4Ulo4Rl9ZRS01UzZORGtPRnpqOVFORkZXdkJQdDdMMG5GcFNLYzZ0SG82UlZ1dkpTeTFpeFdTVExtbi1uZDYzUF95RllBUGNWaXJpTjVOUGNoM2tZN0xrYy1mTUdDSlhUVVNzRUVrcTdybERlMXZTVXljRmhIX000akNiNVpjQU1ycjlJT2JJYWZtUDVQWkpyS0E2QTdIc2xEQQ?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
     "n_sources": 1
