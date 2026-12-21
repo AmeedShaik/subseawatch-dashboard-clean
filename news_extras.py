@@ -24,7 +24,7 @@ def _load(path, default):
 
 
 def inject(html):
-    payload = {"watch": _load(WATCH, []), "facts": _load(FACTS, {}),
+    payload = {"watch": _load(WATCH, []), "facts": _merged_facts(),
                "run": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     js = "<script>window.SW_NEWS=" + json.dumps(payload, ensure_ascii=False).replace("</", "<\\/") + ";</script>"
     return html.replace("</head>", js + "\n</head>", 1)
@@ -119,3 +119,12 @@ function tagNew(){document.querySelectorAll('#feedList .feed-item').forEach(el=>
 tagNew();const fl=$('feedList');if(fl)new MutationObserver(tagNew).observe(fl,{childList:true});
 })();
 </script>"""
+
+
+def _merged_facts():
+    """v2.21: company_facts.json plus the automatic TechnipFMC block when it is newer."""
+    try:
+        import autopilot
+        return autopilot.merged_facts(config.DATA_DIR)
+    except Exception:
+        return _load(FACTS, {})

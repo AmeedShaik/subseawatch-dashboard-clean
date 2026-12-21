@@ -1580,6 +1580,32 @@
     "n_sources": 1
   },
   {
+    "date": "2026-09-15",
+    "co": "SAI",
+    "operator": "—",
+    "project": "Saipem Lands $350M Contract for West Hub Tails Project in Angola",
+    "region": "West Africa",
+    "scope": "Saipem Lands $350M Contract for West Hub Tails Project in Angola - Yahoo Finance",
+    "value": "$250–500M",
+    "band": "value",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnY2dUFlVHVkcTVOVmlyQlQyUFMwc0xOMnhZWG56b2hNRkZnb0FFbkNfNjlrV2taR25uR0JKRzM4RkRGQ3FzMFUzQ0VSX2lWd3VnQ2hfNmlVTkVZQnIyT2cxNmVkbzFRSnowN1lKbmZ3UkJ5eG55NC12VkNEdDlQQ3BxY2tzQngzRi1nVGRnU09ndw?oc=5",
+    "source": "Saipem (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.75,
+    "scope_type": "Other",
+    "value_usd_m": 375,
+    "quarter": "2026-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnY2dUFlVHVkcTVOVmlyQlQyUFMwc0xOMnhZWG56b2hNRkZnb0FFbkNfNjlrV2taR25uR0JKRzM4RkRGQ3FzMFUzQ0VSX2lWd3VnQ2hfNmlVTkVZQnIyT2cxNmVkbzFRSnowN1lKbmZ3UkJ5eG55NC12VkNEdDlQQ3BxY2tzQngzRi1nVGRnU09ndw?oc=5",
+        "source": "Saipem (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2026-09-14",
     "co": "SAI",
     "operator": "—",

@@ -89,6 +89,8 @@ def render(items, template_path=None, output_path=None):
     html = news_extras.inject(html)
     import market_news                  # v2.9: worldwide subsea market section
     html = market_news.inject(html)
+    import autopilot                   # v2.21: latest reports under the watch banner
+    html = autopilot.inject(html)
     out_dir = os.path.dirname(output_path)
     os.makedirs(out_dir, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as fh:

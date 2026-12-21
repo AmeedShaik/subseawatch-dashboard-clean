@@ -136,6 +136,15 @@ def prompts(awards=None, news=None, watch=None, facts=None, opps=None):
 
 
 # ------------------------------------------------------------------ report + alert text
+def _facts_for(dd):
+    """company_facts.json plus the automatic TechnipFMC block when it is newer (v2.21)."""
+    try:
+        import autopilot
+        return autopilot.merged_facts(dd)
+    except Exception:
+        return _read(os.path.join(dd, "company_facts.json"), {})
+
+
 def report(today=None, now=None, data_dir=None, opps=None, rows=None):
     now = now or _now()
     today = today or now.date()
@@ -144,7 +153,7 @@ def report(today=None, now=None, data_dir=None, opps=None, rows=None):
         import help_page
         rows = help_page.health(dd, today)
     scr = scrape_state(_read(os.path.join(dd, "run_status.json"), {}), now)
-    watch, facts = _read(os.path.join(dd, "watch_items.json"), []), _read(os.path.join(dd, "company_facts.json"), {})
+    watch, facts = _read(os.path.join(dd, "watch_items.json"), []), _facts_for(dd)
     pr = prompts(_read(os.path.join(dd, "awards.json"), []), _read(os.path.join(dd, "market_news.json"), []),
                  watch if isinstance(watch, list) else [], facts if isinstance(facts, dict) else {}, opps)
     problems = []

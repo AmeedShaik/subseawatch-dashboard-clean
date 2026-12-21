@@ -87,6 +87,11 @@ def run(scrape=True):
 
     import market_news                     # v2.9
     market_news.update(scrape_now=scrape)
+    try:                                          # v2.21: autopilot - company figures + watch evidence
+        import autopilot
+        autopilot.run(network=scrape)
+    except Exception as exc:
+        log.warning("autopilot failed (%s)", exc)
     out = generate_dashboard.render(enrich.visible(merged))   # noise hidden from feed
     generate_analytics.render(merged)                          # Phase B: analytics.html
     generate_pages.render_all(items=merged, scrape=scrape)                                 # v2.3: static tabs

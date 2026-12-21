@@ -43,6 +43,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           AI_MAX_ITEMS: "200"
+          SEC_CONTACT: ${{ vars.SEC_CONTACT }}
         run: python run_pipeline.py --source rss || python run_pipeline.py --no-scrape
 
       - name: Verify dashboard was rendered
@@ -66,6 +67,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO_OWNER: ${{ github.repository_owner }}
+          FRESHNESS_ASSIGNEES: ${{ vars.FRESHNESS_ASSIGNEES }}
         run: |
           NEED=0
           python freshness.py check --md freshness.md || NEED=1
@@ -75,7 +77,7 @@ jobs:
               gh issue edit "$NUM" --body-file freshness.md || true
             else
               gh label create subseawatch-freshness --color D93F0B --description "SUBSEAWATCH data needs attention" --force || true
-              gh issue create --title "SUBSEAWATCH data needs attention" --label subseawatch-freshness --assignee "$REPO_OWNER" --body-file freshness.md \
+              gh issue create --title "SUBSEAWATCH data needs attention" --label subseawatch-freshness --assignee "${FRESHNESS_ASSIGNEES:-$REPO_OWNER}" --body-file freshness.md \
                 || gh issue create --title "SUBSEAWATCH data needs attention" --label subseawatch-freshness --body-file freshness.md || true
             fi
           elif [ -n "$NUM" ]; then
@@ -85,7 +87,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/awards.json data/tech_signals.json data/market_news.json data/run_status.json docs/
+          git add data/awards.json data/tech_signals.json data/market_news.json data/run_status.json data/company_facts_auto.json data/watch_auto.json data/autopilot_log.json docs/
           git diff --cached --quiet || git commit -m "chore: refresh competitor intel $(date -u +'%Y-%m-%d %H:%M')"
           git push || echo "Push skipped"
 

@@ -139,8 +139,8 @@ SOURCES = [
     ("Awards feed", "awards.json", "auto", "News feed, Analytics, Bid matrix", (7, 21), "Automatic. If stale, check the Actions / pipeline run."),
     ("Subsea market news", "market_news.json", "auto", "News feed (right panel), War-Room", (3, 10), "Automatic. If stale, check the scheduled run."),
     ("Technology headlines", "tech_signals.json", "auto", "Technology", (14, 45), "Automatic. If stale, check the scheduled run."),
-    ("Watch banner", "watch_items.json", "you", "News feed banner, War-Room", (20, 30), "Edit data/watch_items.json: text and as_of date."),
-    ("Company figures", "company_facts.json", "you", "News feed (backlog, Saipem7)", (80, 100), "After each earnings release edit data/company_facts.json."),
+    ("Watch banner", "watch_items.json", "you", "News feed banner, War-Room", (20, 30), "Edit data/watch_items.json: text and as_of date. The newest headlines are added under the banner automatically."),
+    ("Company figures", "company_facts.json", "auto", "News feed (backlog, Saipem7)", (110, 130), "Automatic from TechnipFMC's SEC earnings filings (needs repo variable SEC_CONTACT). If stale, read data/autopilot_log.json."),
     ("Technology scores", "report_meta.json:technology_reviewed", "you", "Technology", (120, 180), "Review data/tech_scores.csv, then set technology_reviewed in data/report_meta.json."),
     ("Bid matrix scores", "report_meta.json:bid_reviewed", "you", "Bid matrix, Opportunities", (120, 180), "Review data/bid_matrix.csv, then set bid_reviewed in data/report_meta.json."),
     ("Opportunity rows", "opportunities.csv", "you", "Opportunities, War-Room", (60, 90), "Re-check the oldest rows; update stage, dates and as_of in data/opportunities.csv."),
@@ -190,7 +190,11 @@ def _measure(file, dd):
         d, n = _latest(_json(path), "as_of", min)
         return d, "%d item(s), oldest as_of" % n, True
     if name == "company_facts.json":
-        facts = _json(path) or {}
+        try:
+            import autopilot                           # v2.21: automatic TechnipFMC figures count too
+            facts = autopilot.merged_facts(dd)
+        except Exception:
+            facts = _json(path) or {}
         d, n = _latest(list(facts.values()), "as_of", min)
         return d, "oldest as_of", True
     if name in ("report_meta.json", "warroom_meta.json"):
