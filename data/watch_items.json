@@ -1,5 +1,9 @@
 [
- {"title": "SAIPEM7 MERGER", "severity": "high", "as_of": "2026-11-19",
-  "text": "Saipem + Subsea7 have 13 of 16 antitrust approvals; completion targeted early 2027. Brazil (CADE) approved on 4 Nov 2026 on condition Seven Borealis is divested. EU review suspended pending information; Australia determination period ends 22 Dec; all conditions must be met or waived by 31 Dec 2026. Treat S7 and SAI rows as pre-merger baseline.",
-  "source": "https://www.oedigital.com/news/544461-saipem-subsea7-target-early-2027-merger-completion"}
+  {
+    "title": "SAIPEM7 MERGER",
+    "severity": "high",
+    "as_of": "2026-12-21",
+    "text": "Australia's ACCC approved the Saipem-Subsea7 merger on 1 Dec 2026. Brazil's CADE approved on 4 Nov on condition Seven Borealis is sold, and 13 of 16 approvals were in by mid-Nov. The European Commission's Phase II review (opened 22 Jul, clock suspended since 25 Aug) had no clearance announced in the sources found; ECOWAS was also still open in Nov. Completion is targeted for early 2027. ExxonMobil and Petrobras oppose the deal. Treat S7 and SAI rows as pre-merger baseline.",
+    "source": "https://www.accc.gov.au/media-release/accc-approves-saipem-and-subsea7-merger"
+  }
 ]
