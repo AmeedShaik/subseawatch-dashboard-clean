@@ -1,0 +1,2681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subsea Tender War-Room v2: Bid / No-Bid, MEAT &amp; Commercial Evaluation Scorecard (Dec 2026)</title>
+  <style>
+    /* =========================================================================
+       DESIGN SYSTEM & TOKENS — DARK OBSIDIAN / SLATE WAR-ROOM AESTHETIC
+       ========================================================================= */
+    :root {
+      --bg-base: #080d16;
+      --bg-panel: #0f172a;
+      --bg-card: #131f35;
+      --bg-card-hover: #1a2944;
+      --bg-input: #09101d;
+      --border-subtle: #1e293b;
+      --border-strong: #334155;
+
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+
+      /* Bidder Identity Colors */
+      --b1: #2dd4bf;         /* Bidder 1 (TechnipFMC) - Cyan */
+      --b1-dim: rgba(45, 212, 191, 0.15);
+      --b2: #f59e0b;         /* Bidder 2 (SIA / Saipem7) - Amber */
+      --b2-dim: rgba(245, 158, 11, 0.15);
+      --b3: #a78bfa;         /* Bidder 3 (Split-Package) - Violet */
+      --b3-dim: rgba(167, 139, 250, 0.15);
+
+      /* Status Colors */
+      --win: #10b981;
+      --win-dim: rgba(16, 185, 129, 0.15);
+      --alert: #f43f5e;
+      --alert-dim: rgba(244, 63, 94, 0.16);
+      --warn: #f59e0b;
+      --warn-dim: rgba(245, 158, 11, 0.15);
+
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.45;
+      min-height: 100vh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+    .app-shell {
+      max-width: 1560px;
+      margin: 0 auto;
+      padding: 14px 18px 48px;
+    }
+
+    /* =========================================================================
+       1. TOP COMMAND BAR (LEFT TITLE / RIGHT COMPACT TOOLBAR)
+       ========================================================================= */
+    .command-bar {
+      background: linear-gradient(135deg, #0f172a 0%, #0b1324 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-block { display: flex; flex-direction: column; gap: 4px; min-width: 280px; flex: 1; }
+
+    .brand-top { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .baseline-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--b1-dim);
+      color: var(--b1);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+      white-space: nowrap;
+    }
+
+    .baseline-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--win); box-shadow: 0 0 8px var(--win);
+    }
+
+    .brand-subtitle { font-size: 0.78rem; color: var(--text-muted); }
+
+    .command-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 11px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover { background: var(--bg-card-hover); border-color: var(--b1); }
+    .btn-primary {
+      background: linear-gradient(135deg, #0891b2 0%, #0e7490 100%);
+      border-color: rgba(45, 212, 191, 0.6);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: linear-gradient(135deg, #2dd4bf 0%, #0891b2 100%); }
+    .btn-sm { padding: 4px 8px; font-size: 0.72rem; }
+    .btn-ghost { background: transparent; border-color: var(--border-subtle); color: var(--text-secondary); }
+
+    /* =========================================================================
+       2. 4-CARD KPI STRIP (ALIGNED HEADERS + INLINE EDITABLE NAMES)
+       ========================================================================= */
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .kpi-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      min-height: 118px;
+    }
+
+    .kpi-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 3px;
+    }
+    .kpi-card.b1::before { background: var(--b1); }
+    .kpi-card.b2::before { background: var(--b2); }
+    .kpi-card.b3::before { background: var(--b3); }
+    .kpi-card.gate::before { background: var(--win); }
+    .kpi-card.gate.warn::before { background: var(--warn); }
+    .kpi-card.gate.alert::before { background: var(--alert); }
+
+    .kpi-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 24px;
+    }
+
+    .bidder-name-wrap {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .bidder-name-input {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      width: 100%;
+      min-width: 0;
+      padding: 2px 4px;
+      border-radius: 4px;
+      outline: none;
+      text-overflow: ellipsis;
+    }
+    .bidder-name-input:hover { border-color: var(--border-strong); background: rgba(255,255,255,0.03); }
+    .bidder-name-input:focus { border-color: var(--b1); background: var(--bg-input); }
+
+    .edit-hint {
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .model-tag {
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .model-tag.b1 { background: var(--b1-dim); color: var(--b1); }
+    .model-tag.b2 { background: var(--b2-dim); color: var(--b2); }
+    .model-tag.b3 { background: var(--b3-dim); color: var(--b3); }
+
+    .kpi-val-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin: 6px 0 4px;
+    }
+
+    .kpi-score { font-size: 1.75rem; font-weight: 800; line-height: 1; }
+    .kpi-score.b1 { color: var(--b1); }
+    .kpi-score.b2 { color: var(--b2); }
+    .kpi-score.b3 { color: var(--b3); }
+
+    .kpi-denom { font-size: 0.8rem; color: var(--text-muted); }
+
+    .kpi-delta {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .kpi-delta.leader { background: var(--win-dim); color: var(--win); }
+    .kpi-delta.trail { background: rgba(148, 163, 184, 0.14); color: var(--text-secondary); }
+
+    .kpi-sub { font-size: 0.72rem; color: var(--text-muted); display: flex; justify-content: space-between; gap: 6px; }
+
+    .gate-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      margin: 5px 0;
+      width: fit-content;
+      letter-spacing: 0.03em;
+    }
+    .gate-badge.b1 { background: var(--b1-dim); color: var(--b1); border: 1px solid rgba(45, 212, 191, 0.45); }
+    .gate-badge.b2 { background: var(--b2-dim); color: var(--b2); border: 1px solid rgba(245, 158, 11, 0.45); }
+    .gate-badge.b3 { background: var(--b3-dim); color: var(--b3); border: 1px solid rgba(167, 139, 250, 0.45); }
+    .gate-badge.win { background: var(--win-dim); color: var(--win); border: 1px solid rgba(16, 185, 129, 0.45); }
+    .gate-badge.warn { background: var(--warn-dim); color: var(--warn); border: 1px solid rgba(245, 158, 11, 0.55); }
+    .gate-badge.alert { background: var(--alert-dim); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.6); }
+
+    /* =========================================================================
+       3. CLEAN 4-COLUMN NAVIGATION TABS (ZERO SCROLLBARS / ZERO CLIPPING)
+       ========================================================================= */
+    .tab-nav {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      padding: 10px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      border-radius: var(--radius-sm);
+      transition: all 0.15s ease;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .tab-btn:hover { color: var(--text-primary); border-color: var(--border-strong); }
+    .tab-btn.active {
+      color: var(--b1);
+      background: rgba(45, 212, 191, 0.1);
+      border-color: var(--b1);
+      box-shadow: inset 0 -2px 0 var(--b1);
+    }
+
+    .tab-panel { display: none; animation: fadeIn 0.18s ease-out; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* =========================================================================
+       4. PRESET BAR (LABEL ABOVE 5-COLUMN EQUAL GRID) & UTILITY STRIP
+       ========================================================================= */
+    .preset-section { margin-bottom: 12px; }
+    .section-eyebrow {
+      font-size: 0.69rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .preset-pill {
+      padding: 8px 10px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+      line-height: 1.25;
+    }
+    .preset-pill:hover { border-color: var(--b1); color: var(--text-primary); }
+    .preset-pill.active {
+      background: var(--b1-dim);
+      border-color: var(--b1);
+      color: var(--b1);
+      font-weight: 700;
+    }
+
+    /* Utility Strip: Knock-Out Flags + Stress-Test Modes */
+    .utility-strip {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .util-box {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 10px 13px;
+    }
+
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .ko-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .ko-chip:hover { border-color: var(--alert); color: var(--text-primary); }
+    .ko-chip.active {
+      background: var(--alert-dim);
+      border-color: var(--alert);
+      color: #fda4af;
+    }
+
+    .stress-chip {
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .stress-chip.active {
+      background: var(--warn-dim);
+      border-color: var(--warn);
+      color: var(--warn);
+    }
+
+    .ko-banner {
+      display: none;
+      background: var(--alert-dim);
+      border: 1px solid var(--alert);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      font-size: 0.8rem;
+      color: #ffe4e6;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .ko-banner.show { display: flex; }
+
+    /* =========================================================================
+       SHARED PANEL STYLES
+       ========================================================================= */
+    .panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .panel-title { font-size: 0.92rem; font-weight: 700; color: var(--text-primary); }
+    .panel-subtitle { font-size: 0.74rem; color: var(--text-muted); }
+
+    /* =========================================================================
+       TAB 1: SCORECARD 2-COLUMN LAYOUT & SPACIOUS 2-ROW CRITERION CARDS
+       ========================================================================= */
+    .scorecard-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .criteria-list { display: flex; flex-direction: column; gap: 10px; }
+
+    .criterion-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .criterion-card:hover, .criterion-card.highlight {
+      border-color: var(--b1);
+      box-shadow: 0 0 0 1px rgba(45, 212, 191, 0.35);
+    }
+
+    /* Row 1: Title, Lock, Weight Slider + Input, Intel Toggle */
+    .crit-row-1 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 9px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed rgba(51, 65, 85, 0.6);
+    }
+
+    .crit-title-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1;
+      min-width: 180px;
+    }
+
+    .crit-title { font-size: 0.84rem; font-weight: 700; color: var(--text-primary); }
+
+    .crit-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lock-btn {
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      color: var(--text-muted);
+      width: 24px; height: 24px;
+      border-radius: 4px;
+      display: inline-flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      font-size: 0.72rem;
+    }
+    .lock-btn.locked { border-color: var(--warn); color: var(--warn); background: var(--warn-dim); }
+
+    .weight-slider-wrap { display: flex; align-items: center; gap: 6px; }
+    .weight-slider-wrap input[type="range"] { width: 72px; }
+
+    .num-input {
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      width: 50px;
+      padding: 3px 5px;
+      border-radius: 4px;
+      text-align: right;
+      outline: none;
+    }
+    .num-input:focus { border-color: var(--b1); }
+    .num-input.b1 { color: var(--b1); }
+    .num-input.b2 { color: var(--b2); }
+    .num-input.b3 { color: var(--b3); }
+
+    .intel-btn {
+      background: rgba(45, 212, 191, 0.08);
+      border: 1px solid rgba(45, 212, 191, 0.3);
+      color: var(--b1);
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 3px 7px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .del-crit-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 0.78rem;
+      padding: 0 4px;
+    }
+    .del-crit-btn:hover { color: var(--alert); }
+
+    .rationale-box {
+      display: none;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      background: rgba(8, 13, 22, 0.75);
+      border-left: 3px solid var(--b1);
+      padding: 7px 10px;
+      border-radius: 0 4px 4px 0;
+      margin-bottom: 9px;
+    }
+    .rationale-box.open { display: block; }
+
+    /* Row 2: 3 Wide Bidder Sliders */
+    .crit-row-2 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .bidder-slider-box { display: flex; flex-direction: column; gap: 5px; }
+    .bidder-slider-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+    .bidder-short-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background: #080d16;
+      outline: none;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 13px; height: 13px;
+      border-radius: 50%;
+      background: var(--text-primary);
+      border: 2px solid var(--bg-base);
+      cursor: pointer;
+    }
+    input[type="range"].r-b1::-webkit-slider-thumb { background: var(--b1); }
+    input[type="range"].r-b2::-webkit-slider-thumb { background: var(--b2); }
+    input[type="range"].r-b3::-webkit-slider-thumb { background: var(--b3); }
+    input[type="range"].r-w::-webkit-slider-thumb { background: #94a3b8; }
+
+    /* Custom Criterion Inline Form */
+    .add-crit-form {
+      display: none;
+      background: var(--bg-card);
+      border: 1px dashed var(--b1);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      margin-bottom: 12px;
+      gap: 8px;
+      flex-direction: column;
+    }
+    .add-crit-form.open { display: flex; }
+    .add-crit-row { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 8px; }
+
+    /* Right Column Analytics Stack */
+    .viz-stack { display: flex; flex-direction: column; gap: 14px; }
+
+    .svg-box {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .svg-tooltip {
+      position: fixed;
+      pointer-events: none;
+      background: #0b1324;
+      border: 1px solid var(--b1);
+      color: var(--text-primary);
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 0.74rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+      z-index: 1000;
+      display: none;
+      max-width: 240px;
+    }
+
+    .chart-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 6px;
+      font-size: 0.73rem;
+      color: var(--text-secondary);
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 5px; }
+    .legend-swatch { width: 10px; height: 10px; border-radius: 2px; }
+
+    /* MEAT Split Bar */
+    .meat-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      margin-bottom: 10px;
+      font-size: 0.74rem;
+    }
+    .meat-scores-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 8px;
+      width: 100%;
+    }
+    .meat-mini {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 6px 8px;
+      text-align: center;
+      font-size: 0.72rem;
+    }
+
+    /* Weighted Contribution Bars */
+    .contrib-list { display: flex; flex-direction: column; gap: 8px; }
+    .contrib-row {
+      padding: 4px 6px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.14s ease;
+    }
+    .contrib-row:hover { background: rgba(45, 212, 191, 0.08); }
+    .contrib-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+      margin-bottom: 3px;
+    }
+    .bar-track { height: 5px; background: #080d16; border-radius: 999px; overflow: hidden; margin-bottom: 2px; }
+    .bar-fill { height: 100%; border-radius: 999px; transition: width 0.2s ease; }
+
+    /* Flip-the-Bid Sensitivity Solver */
+    .rec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+    .rec-col h4 { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px; }
+    .rec-col.win h4 { color: var(--win); }
+    .rec-col.risk h4 { color: var(--alert); }
+    .rec-col ul { list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: 0.75rem; color: var(--text-secondary); }
+
+    .flip-box {
+      background: rgba(45, 212, 191, 0.06);
+      border: 1px solid rgba(45, 212, 191, 0.3);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+    .flip-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 7px;
+      padding-top: 7px;
+      border-top: 1px dashed rgba(51, 65, 85, 0.6);
+      font-size: 0.75rem;
+    }
+
+    /* =========================================================================
+       TAB 2: FIRST-OIL NPV & SCHEDULE SIMULATOR
+       ========================================================================= */
+    .sim-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .sim-inputs { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .sim-input-row {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+    }
+    .sim-input-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 5px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .verdict-banner {
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .verdict-banner.positive { background: var(--win-dim); border: 1px solid rgba(16, 185, 129, 0.45); }
+    .verdict-banner.negative { background: var(--alert-dim); border: 1px solid rgba(244, 63, 94, 0.45); }
+    .verdict-title { font-size: 1rem; font-weight: 800; }
+    .verdict-banner.positive .verdict-title { color: var(--win); }
+    .verdict-banner.negative .verdict-title { color: #fda4af; }
+
+    .sim-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .sim-kpi-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+    .sim-kpi-box .label { font-size: 0.68rem; text-transform: uppercase; color: var(--text-muted); }
+    .sim-kpi-box .val { font-size: 1.15rem; font-weight: 800; margin: 3px 0; }
+
+    .gantt-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+    .gantt-row { margin-bottom: 12px; }
+    .gantt-row-label { display: flex; justify-content: space-between; font-size: 0.76rem; font-weight: 700; margin-bottom: 5px; }
+    .gantt-track {
+      height: 24px;
+      background: #080d16;
+      border-radius: 5px;
+      display: flex;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+    }
+    .gantt-seg {
+      height: 100%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.66rem; font-weight: 700; color: #080d16;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 0 4px;
+    }
+    .gantt-axis {
+      display: flex; justify-content: space-between;
+      font-size: 0.68rem; color: var(--text-muted); margin-top: 6px;
+    }
+
+    /* =========================================================================
+       TAB 3: 2026 HARDWARE, FLEET & BASIN INTEL
+       ========================================================================= */
+    .basin-filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .basin-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .basin-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .basin-card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .basin-tag { font-size: 0.66rem; font-weight: 700; text-transform: uppercase; padding: 2px 7px; border-radius: 4px; background: rgba(148,163,184,0.14); color: var(--text-secondary); }
+    .winner-pill { font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+    .winner-pill.b1 { background: var(--b1-dim); color: var(--b1); }
+    .winner-pill.b2 { background: var(--b2-dim); color: var(--b2); }
+    .winner-pill.b3 { background: var(--b3-dim); color: var(--b3); }
+
+    .data-table-wrap { overflow-x: auto; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.78rem; text-align: left; }
+    th { background: #09101d; color: var(--text-secondary); font-weight: 700; padding: 10px 12px; border-bottom: 1px solid var(--border-subtle); }
+    td { padding: 10px 12px; border-bottom: 1px solid rgba(30, 41, 59, 0.8); color: var(--text-secondary); vertical-align: top; }
+    tr.clickable-row { cursor: pointer; }
+    tr.clickable-row:hover td { background: rgba(45, 212, 191, 0.06); }
+
+    .sev-badge { display: inline-block; font-size: 0.66rem; font-weight: 700; text-transform: uppercase; padding: 2px 6px; border-radius: 4px; margin-top: 4px; }
+    .sev-low { background: var(--win-dim); color: var(--win); }
+    .sev-med { background: var(--warn-dim); color: var(--warn); }
+    .sev-high { background: var(--alert-dim); color: #fda4af; }
+    .sev-crit { background: #7f1d1d; color: #fecaca; border: 1px solid var(--alert); }
+
+    .mitigation-drawer {
+      margin-top: 12px;
+      background: var(--bg-card);
+      border-left: 3px solid var(--b1);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 12px 14px;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    /* =========================================================================
+       TAB 4: RED-TEAM PLAYBOOK & NOTES
+       ========================================================================= */
+    .role-toggle-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+    .role-btn {
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-panel);
+      color: var(--text-secondary);
+      font-size: 0.82rem; font-weight: 700;
+      cursor: pointer; text-align: left;
+    }
+    .role-btn.active.mode-a { background: var(--b1-dim); border-color: var(--b1); color: var(--b1); }
+    .role-btn.active.mode-b { background: var(--alert-dim); border-color: var(--alert); color: #fda4af; }
+
+    .playbook-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+    .play-cards { display: flex; flex-direction: column; gap: 10px; }
+    .play-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      display: flex; gap: 10px; align-items: flex-start;
+    }
+    .play-card.checked { border-color: var(--win); background: rgba(16, 185, 129, 0.06); }
+    .play-check { width: 17px; height: 17px; accent-color: var(--win); margin-top: 2px; cursor: pointer; }
+
+    .progress-track { height: 6px; background: #080d16; border-radius: 999px; overflow: hidden; margin-bottom: 12px; }
+    .progress-fill { height: 100%; background: var(--win); transition: width 0.25s ease; }
+
+    .text-input, .textarea-input {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      outline: none;
+    }
+    .text-input:focus, .textarea-input:focus { border-color: var(--b1); }
+    .notes-form { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+    .notes-list { display: flex; flex-direction: column; gap: 8px; max-height: 360px; overflow-y: auto; }
+    .note-item { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 9px 11px; font-size: 0.78rem; }
+
+    /* =========================================================================
+       MODAL: SAVED CASES MANAGER
+       ========================================================================= */
+    .modal-backdrop {
+      position: fixed; inset: 0;
+      background: rgba(4, 8, 16, 0.78);
+      display: none; align-items: center; justify-content: center;
+      z-index: 2000; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      width: 100%; max-width: 540px;
+      padding: 18px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.65);
+    }
+    .saved-case-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      background: var(--bg-card); border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm); padding: 9px 11px; margin-bottom: 8px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed; bottom: 18px; right: 18px;
+      background: #0f172a; color: var(--text-primary);
+      border: 1px solid var(--b1); padding: 9px 14px;
+      border-radius: var(--radius-sm); font-size: 0.78rem; font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.55);
+      opacity: 0; transform: translateY(10px); pointer-events: none;
+      transition: all 0.2s ease; z-index: 3000;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* =========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================= */
+    @media (max-width: 1120px) {
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .preset-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .utility-strip, .scorecard-grid, .sim-grid, .playbook-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .kpi-strip, .tab-nav, .preset-grid, .crit-row-2, .sim-kpi-grid, .role-toggle-bar, .rec-grid { grid-template-columns: 1fr; }
+      .add-crit-row { grid-template-columns: 1fr 1fr; }
+    }
+
+    /* =========================================================================
+       CRITICAL LIGHT-MODE PRINT CSS (BOARDROOM PDF OUTPUT)
+       ========================================================================= */
+    @media print {
+      @page { margin: 12mm; }
+      body { background: #ffffff !important; color: #0f172a !important; font-size: 11px; }
+      .app-shell { padding: 0; max-width: 100%; }
+      .command-actions, .tab-nav, .preset-section, .utility-strip, .intel-btn, .lock-btn,
+      .del-crit-btn, .btn, .notes-form, .modal-backdrop, .toast, .svg-tooltip,
+      input[type="range"], .edit-hint { display: none !important; }
+
+      .tab-panel { display: block !important; page-break-after: always; }
+      .tab-panel:last-of-type { page-break-after: auto; }
+
+      .command-bar, .kpi-card, .panel, .criterion-card, .basin-card, .gantt-box,
+      .sim-kpi-box, .play-card, .note-item, .meat-mini, .flip-box, .mitigation-drawer {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .brand-title, .panel-title, .crit-title, .bidder-name-input, .num-input, th, td {
+        color: #0f172a !important;
+      }
+      .brand-subtitle, .panel-subtitle, .kpi-sub, .kpi-denom { color: #475569 !important; }
+      .num-input { border: none !important; background: transparent !important; }
+      svg text { fill: #0f172a !important; }
+      .bar-track, .gantt-track { background: #e2e8f0 !important; border-color: #cbd5e1 !important; }
+      .ko-banner.show { background: #fff1f2 !important; color: #9f1239 !important; border-color: #f43f5e !important; }
+    }
+  </style>
+<style>@media print{.sw-nav{display:none!important}}</style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- =====================================================================
+         1. HEADER BAR
+         ===================================================================== -->
+    <header class="command-bar">
+      <div class="brand-block">
+        <div class="brand-top">
+          <h1 class="brand-title">Subsea Tender War-Room v2: Bid / No-Bid, MEAT &amp; Commercial Scorecard</h1>
+          <span class="baseline-pill"><span class="baseline-dot"></span>DEC 2026 INTEL BASELINE</span>
+        </div>
+        <p class="brand-subtitle">
+          Integrated iEPCI™ vs. SIA / Pending Saipem7 Consortium vs. Open Split-Package (Baker Hughes / Expro-SSPS + SURF EPC)
+        </p>
+      </div>
+      <div class="command-actions">
+        <button class="btn" id="btnSavedCases">📁 Saved Cases (<span id="savedCount">0</span>)</button>
+        <button class="btn" id="btnReset">↺ Reset Baseline</button>
+        <button class="btn" id="btnExportCsv">📊 Export CSV</button>
+        <button class="btn" id="btnPrint">🖨 Print / PDF</button>
+        <button class="btn btn-primary" id="btnExportMd">⬇ Export Brief (.md)</button>
+      </div>
+    </header>
+
+    <!-- =====================================================================
+         2. 4-CARD KPI STRIP (INLINE EDITABLE BIDDER NAMES)
+         ===================================================================== -->
+    <section class="kpi-strip" aria-label="Live Weighted Scores">
+      <div class="kpi-card b1">
+        <div class="kpi-head">
+          <div class="bidder-name-wrap">
+            <input type="text" class="bidder-name-input" id="nameB1" value="TechnipFMC (iEPCI™)" aria-label="Edit Bidder 1 Name" />
+            <span class="edit-hint" title="Click name to rename">✎</span>
+          </div>
+          <span class="model-tag b1">SINGLE P&amp;L</span>
+        </div>
+        <div class="kpi-val-row">
+          <span class="kpi-score b1 mono" id="kpiB1Score">0.0</span>
+          <span class="kpi-denom mono">/100</span>
+          <span class="kpi-delta mono" id="kpiB1Delta">—</span>
+        </div>
+        <div class="kpi-sub">
+          <span>iFEED™ → Subsea 2.0™ CTO</span>
+          <span class="mono" id="kpiB1Meat">MEAT: 0.0</span>
+        </div>
+      </div>
+
+      <div class="kpi-card b2">
+        <div class="kpi-head">
+          <div class="bidder-name-wrap">
+            <input type="text" class="bidder-name-input" id="nameB2" value="SLB OneSubsea + Subsea 7" aria-label="Edit Bidder 2 Name" />
+            <span class="edit-hint" title="Click name to rename">✎</span>
+          </div>
+          <span class="model-tag b2">JV CONSORTIUM</span>
+        </div>
+        <div class="kpi-val-row">
+          <span class="kpi-score b2 mono" id="kpiB2Score">0.0</span>
+          <span class="kpi-denom mono">/100</span>
+          <span class="kpi-delta mono" id="kpiB2Delta">—</span>
+        </div>
+        <div class="kpi-sub">
+          <span>SIA / Pending Saipem7 Fleet</span>
+          <span class="mono" id="kpiB2Meat">MEAT: 0.0</span>
+        </div>
+      </div>
+
+      <div class="kpi-card b3">
+        <div class="kpi-head">
+          <div class="bidder-name-wrap">
+            <input type="text" class="bidder-name-input" id="nameB3" value="Split-Package (SPS + SURF)" aria-label="Edit Bidder 3 Name" />
+            <span class="edit-hint" title="Click name to rename">✎</span>
+          </div>
+          <span class="model-tag b3">OPEN SPLIT</span>
+        </div>
+        <div class="kpi-val-row">
+          <span class="kpi-score b3 mono" id="kpiB3Score">0.0</span>
+          <span class="kpi-denom mono">/100</span>
+          <span class="kpi-delta mono" id="kpiB3Delta">—</span>
+        </div>
+        <div class="kpi-sub">
+          <span>Baker Hughes / Expro-SSPS + EPC</span>
+          <span class="mono" id="kpiB3Meat">MEAT: 0.0</span>
+        </div>
+      </div>
+
+      <div class="kpi-card gate" id="kpiGateCard">
+        <div class="kpi-head">
+          <span style="font-size:0.74rem; font-weight:700; text-transform:uppercase; color:var(--text-muted);">Automated Gate Decision</span>
+          <span class="mono" style="font-size:0.72rem; color:var(--text-secondary);" id="kpiSpread">Spread: 0.0</span>
+        </div>
+        <div class="gate-badge b1" id="kpiGateBadge">CALCULATING...</div>
+        <div class="kpi-sub" id="kpiGateRationale">Evaluating technical &amp; MEAT commercial spread.</div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. CLEAN 4-COLUMN NAVIGATION TABS
+         ===================================================================== -->
+    <nav class="tab-nav" role="tablist">
+      <button class="tab-btn active" data-tab="tab-scorecard" role="tab">1. Bid Scorecard</button>
+      <button class="tab-btn" data-tab="tab-simulator" role="tab">2. NPV &amp; Schedule</button>
+      <button class="tab-btn" data-tab="tab-intel" role="tab">3. Fleet &amp; Basin Intel</button>
+      <button class="tab-btn" data-tab="tab-playbook" role="tab">4. Red-Team Playbook</button>
+    </nav>
+
+    <!-- =====================================================================
+         TAB 1: WEIGHTED BID / NO-BID SCORECARD & MEAT ENGINE
+         ===================================================================== -->
+    <main id="tab-scorecard" class="tab-panel active">
+      <!-- Preset Bar -->
+      <div class="preset-section">
+        <div class="section-eyebrow">Tender Scenario Presets</div>
+        <div class="preset-grid" id="presetGrid"></div>
+      </div>
+
+      <!-- Utility Strip: Hard Gate Knock-Out Flags + Stress-Test Risk Modes -->
+      <div class="utility-strip">
+        <div class="util-box">
+          <div class="section-eyebrow">Hard Gate Knock-Out Flags (Non-Compensatory Overrides)</div>
+          <div class="chip-wrap" id="koChipWrap"></div>
+        </div>
+        <div class="util-box">
+          <div class="section-eyebrow">Stress-Test Risk Mode (Live Score Sensitivity)</div>
+          <div class="chip-wrap" id="stressChipWrap"></div>
+        </div>
+      </div>
+
+      <!-- Active Knock-Out Warning Banner -->
+      <div class="ko-banner" id="koBanner">
+        <div>
+          <strong id="koBannerTitle">⚠ HARD GATE OVERRIDE ACTIVE:</strong>
+          <span id="koBannerText"></span>
+        </div>
+        <button class="btn btn-sm" id="btnClearKo">Clear Flags</button>
+      </div>
+
+      <!-- 2-Column Scorecard Workspace -->
+      <div class="scorecard-grid">
+        <!-- Left Column: Evaluation Matrix -->
+        <section class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Commercial &amp; Technical Evaluation Matrix</h2>
+              <p class="panel-subtitle">Lock individual weights to hold fixed; unlocked weights auto-normalize to 100.0%.</p>
+            </div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span class="mono" style="font-size:0.74rem; color:var(--win);">Total: 100.0%</span>
+              <button class="btn btn-sm" id="btnToggleAddCrit">+ Add Custom Criterion</button>
+            </div>
+          </div>
+
+          <!-- Inline Add Custom Criterion Form -->
+          <div class="add-crit-form" id="addCritForm">
+            <div style="font-size:0.74rem; font-weight:700; color:var(--b1);">Add Custom Tender Criterion</div>
+            <div class="add-crit-row">
+              <input type="text" class="text-input" id="newCritName" placeholder="Criterion Name (e.g., Scope 3 Vessel Emissions)" />
+              <input type="number" class="text-input mono" id="newCritW" placeholder="Weight %" value="10" min="1" max="50" />
+              <input type="number" class="text-input mono" id="newCritB1" placeholder="B1 (1-10)" value="8.0" min="1" max="10" step="0.1" />
+              <input type="number" class="text-input mono" id="newCritB2" placeholder="B2 (1-10)" value="7.5" min="1" max="10" step="0.1" />
+              <input type="number" class="text-input mono" id="newCritB3" placeholder="B3 (1-10)" value="6.5" min="1" max="10" step="0.1" />
+            </div>
+            <div style="display:flex; justify-content:flex-end; gap:6px;">
+              <button class="btn btn-sm btn-ghost" id="btnCancelCrit">Cancel</button>
+              <button class="btn btn-sm btn-primary" id="btnSaveCrit">Add Criterion</button>
+            </div>
+          </div>
+
+          <div class="criteria-list" id="criteriaList"></div>
+        </section>
+
+        <!-- Right Column: Radar, MEAT Quadrant, Contribution Bars, Flip-the-Bid Solver -->
+        <aside class="viz-stack">
+          <!-- 1. Multi-Axis Capability Radar -->
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Multi-Axis Capability Radar (1–10)</h2>
+                <p class="panel-subtitle">Hover vertices for deltas &amp; card cross-highlight</p>
+              </div>
+              <label style="display:inline-flex; align-items:center; gap:5px; font-size:0.72rem; color:var(--text-secondary); cursor:pointer;">
+                <input type="checkbox" id="chkGhost" style="accent-color:var(--b1);" />
+                Ghost Baseline
+              </label>
+            </div>
+            <div class="svg-box">
+              <svg id="radarSvg" viewBox="0 0 440 360" width="100%" style="max-width:440px; height:auto;"></svg>
+              <div class="chart-legend" id="radarLegend"></div>
+            </div>
+          </div>
+
+          <!-- 2. MEAT (Price vs. Quality) 2D Quadrant Chart -->
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">MEAT (Price vs. Quality) 2D Quadrant</h2>
+                <p class="panel-subtitle">Live-linked to Tab 2 Commercial NPV &amp; Tab 1 Technical Score</p>
+              </div>
+            </div>
+            <div class="meat-controls">
+              <span>MEAT Split:</span>
+              <input type="range" class="r-b1" id="meatSplitSlider" min="30" max="85" step="5" value="60" style="max-width:140px;" />
+              <span class="mono" style="color:var(--b1); font-weight:700;" id="meatSplitLabel">60% Tech / 40% Comm</span>
+            </div>
+            <div class="svg-box">
+              <svg id="meatSvg" viewBox="0 0 440 275" width="100%" style="max-width:440px; height:auto;"></svg>
+              <div class="meat-scores-row" id="meatMiniRow"></div>
+            </div>
+          </div>
+
+          <!-- 3. Weighted Point Contribution Breakdown -->
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Weighted Point Contribution Breakdown</h2>
+                <p class="panel-subtitle">Exact weighted points earned per criterion (sum = /100)</p>
+              </div>
+            </div>
+            <div class="contrib-list" id="contribList"></div>
+          </div>
+
+          <!-- 4. Dynamic Strategic Recommendation & Flip-the-Bid Sensitivity Solver -->
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Strategic Recommendation &amp; Flip-the-Bid Solver</h2>
+                <p class="panel-subtitle" id="recLeaderLabel">Analyzing leader vs. runner-up</p>
+              </div>
+            </div>
+            <div class="rec-grid">
+              <div class="rec-col win">
+                <h4>Top 2 Winning Drivers</h4>
+                <ul id="recWinList"></ul>
+              </div>
+              <div class="rec-col risk">
+                <h4>Top 2 Risk / Vulnerability Gaps</h4>
+                <ul id="recRiskList"></ul>
+              </div>
+            </div>
+            <div class="flip-box" id="flipBox"></div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- =====================================================================
+         TAB 2: FIRST-OIL NPV & SCHEDULE SIMULATOR (LINKED LIVE TO TAB 1 MEAT)
+         ===================================================================== -->
+    <section id="tab-simulator" class="tab-panel">
+      <div class="sim-grid">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Commercial Economics &amp; Schedule Inputs</h2>
+              <p class="panel-subtitle">Changes update Tab 1’s MEAT Quadrant X-axis &amp; Gate Decision in real time</p>
+            </div>
+          </div>
+          <div class="sim-inputs" id="simInputsContainer"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">3-Bidder Commercial Value &amp; 42-Month Schedule Gantt</h2>
+              <p class="panel-subtitle">Risk-adjusted CAPEX, accelerated First-Oil cashflow PV, and phase timelines</p>
+            </div>
+          </div>
+
+          <div class="verdict-banner positive" id="simVerdictBanner">
+            <div>
+              <div class="verdict-title" id="simVerdictTitle">Calculating...</div>
+              <div style="font-size:0.76rem; color:var(--text-secondary); margin-top:2px;" id="simVerdictSub"></div>
+            </div>
+            <div class="mono" style="text-align:right;">
+              <div style="font-size:0.68rem; color:var(--text-muted); text-transform:uppercase;">iEPCI™ Breakeven Accel.</div>
+              <div style="font-size:1.1rem; font-weight:800;" id="simBreakeven">0.0 Mo</div>
+            </div>
+          </div>
+
+          <div class="sim-kpi-grid" id="simKpiGrid"></div>
+
+          <div class="gantt-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <h3 style="font-size:0.84rem; font-weight:700;">42-Month Execution &amp; First-Oil Milestone Gantt</h3>
+              <span class="mono" style="font-size:0.72rem; color:var(--win);" id="ganttDeltaLabel"></span>
+            </div>
+            <div id="ganttRows"></div>
+            <div class="gantt-axis mono">
+              <span>Mo 0</span><span>Mo 7</span><span>Mo 14</span><span>Mo 21</span><span>Mo 28</span><span>Mo 35</span><span>Mo 42</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 3: 2026 HARDWARE, FLEET & BASIN INTEL
+         ===================================================================== -->
+    <section id="tab-intel" class="tab-panel">
+      <div class="section-eyebrow">Filter Deepwater Basin (Verified Dec 2026 Intelligence)</div>
+      <div class="basin-filter-bar" id="basinFilterBar"></div>
+      <div class="basin-cards-grid" id="basinCardsGrid"></div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title">2026 Supply-Chain &amp; Fleet Critical-Path Bottleneck Heatmap</h2>
+            <p class="panel-subtitle">Click any row below to inspect commercial mitigation &amp; contracting notes</p>
+          </div>
+        </div>
+        <div class="data-table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Critical-Path Bottleneck</th>
+                <th style="color:var(--b1)" id="thB1">TechnipFMC (iEPCI™)</th>
+                <th style="color:var(--b2)" id="thB2">SLB OneSubsea + Subsea 7</th>
+                <th style="color:var(--b3)" id="thB3">Split-Package (BH / Expro-SSPS)</th>
+              </tr>
+            </thead>
+            <tbody id="heatmapBody"></tbody>
+          </table>
+        </div>
+        <div class="mitigation-drawer" id="mitigationDrawer">
+          <strong>Click any bottleneck row above</strong> to view actionable 2026 tender mitigation clauses and supply-chain workarounds.
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 4: RED-TEAM PLAYBOOK & CLARIFICATION SCRATCHPAD
+         ===================================================================== -->
+    <section id="tab-playbook" class="tab-panel">
+      <div class="role-toggle-bar">
+        <button class="role-btn active mode-a" id="btnModeA">
+          <div>MODE A: Bidding AS / WITH TechnipFMC (3 Win-Themes)</div>
+          <div style="font-size:0.72rem; font-weight:500; opacity:0.85; margin-top:2px;">First-Oil NPV Anchoring, Rival M&amp;A Stability &amp; 20K Slot Bundling</div>
+        </button>
+        <button class="role-btn mode-b" id="btnModeB">
+          <div>MODE B: Countering / Red-Teaming TechnipFMC (3 Clarification Traps)</div>
+          <div style="font-size:0.72rem; font-weight:500; opacity:0.85; margin-top:2px;">Charter Vessel LDs, Proprietary Lock-In Unbundling &amp; Open-Book Rates</div>
+        </button>
+      </div>
+
+      <div class="playbook-grid">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title" id="playbookTitle">Actionable BD Win-Themes</h2>
+              <p class="panel-subtitle">Check off completed actions before Gate Review / ITT submission</p>
+            </div>
+            <span class="mono" style="font-size:0.76rem; color:var(--win);" id="playbookProgress">0 / 3 Ready</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="playbookBar" style="width:0%"></div></div>
+          <div class="play-cards" id="playbookCards"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Custom Tender Clarification Notes</h2>
+              <p class="panel-subtitle">Auto-saved to browser localStorage &amp; exported in Markdown Brief</p>
+            </div>
+          </div>
+          <div class="notes-form">
+            <input type="text" class="text-input" id="noteTitle" placeholder="Topic (e.g., 20K Forging Slot Guarantee / PLSV Substitution LD)" />
+            <textarea class="textarea-input" id="noteBody" rows="3" placeholder="Enter commercial clarification, technical deviation, or negotiation fallback..."></textarea>
+            <button class="btn btn-primary" id="btnAddNote">+ Save Clarification Note</button>
+          </div>
+          <div class="notes-list" id="notesList"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- =====================================================================
+       MODAL: SAVED CASES MANAGER (LOCALSTORAGE)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="casesModal">
+    <div class="modal-card">
+      <div class="panel-header" style="margin-bottom:12px;">
+        <div>
+          <h2 class="panel-title">Saved Tender Cases &amp; Ghost Baselines</h2>
+          <p class="panel-subtitle">Save full bid configurations locally, reload, or overlay as Radar Ghost Baseline</p>
+        </div>
+        <button class="btn btn-sm btn-ghost" id="btnCloseModal">✕</button>
+      </div>
+      <div style="display:flex; gap:8px; margin-bottom:14px;">
+        <input type="text" class="text-input" id="saveCaseName" placeholder="Case Name (e.g., Paleogene Post-Clarification v2)" />
+        <button class="btn btn-primary" id="btnSaveCase">Save Current</button>
+      </div>
+      <div id="savedCasesList" style="max-height:280px; overflow-y:auto;"></div>
+    </div>
+  </div>
+
+  <div class="svg-tooltip" id="svgTooltip"></div>
+  <div class="toast" id="toast"></div>
+
+  <script>
+    /* =========================================================================
+       1. DEC 2026 VERIFIED DATA MODELS
+       ========================================================================= */
+    const DEFAULT_CRITERIA = [
+      {
+        id: "schedule", short: ["Schedule", "& CTO"], label: "Schedule & CTO",
+        name: "1. Schedule-to-First-Oil & CTO Lead Time",
+        intel: "Subsea 2.0™ CTO delivers 15K trees in 12–16 mo (100+ trees delivered), backing Vår Energi's <24 mo North Sea iEPCI™ target vs. 6–9 mo multi-package ITT delays."
+      },
+      {
+        id: "interface", short: ["Interface", "Risk"], label: "Interface Risk",
+        name: "2. Single-Interface Risk Transfer",
+        intel: "TechnipFMC operates on a single P&L and corporate balance sheet. SIA relies on inter-company consortium indemnities; open split leaves SPS-to-SURF VO risk on the operator."
+      },
+      {
+        id: "capex", short: ["Headline", "CAPEX"], label: "Headline CAPEX",
+        name: "3. Headline Lump-Sum CAPEX Competitiveness",
+        intel: "TechnipFMC prices iEPCI™ for schedule-value and integrated risk transfer; aggressive LSTK and split-package tenders often undercut headline lump-sum CAPEX."
+      },
+      {
+        id: "fleet", short: ["Heavy", "Fleet"], label: "Heavy Fleet",
+        name: "4. Heavy Pipelay, J-Lay & Owned Vessel Fleet",
+        intel: "Lean FTI reel-lay/flex-lay fleet + DOF JV PLSVs + 3rd-party charters vs. pending Saipem7's 60+ vessel heavy-lift, J-lay, and S-lay fleet."
+      },
+      {
+        id: "processing", short: ["Processing", "/ Elec"], label: "Processing / Elec",
+        name: "5. Subsea Processing & All-Electric Readiness",
+        intel: "SLB OneSubsea leads high-power boosting (bp Tiber 20K boosting carve-out) and full-field all-electric trees (Equinor Fram Sør, 12 all-electric trees)."
+      },
+      {
+        id: "openarch", short: ["Open", "Arch."], label: "Open Arch.",
+        name: "6. Open Architecture & Non-Proprietary Interfaces",
+        intel: "iFEED™-to-iEPCI™ embeds proprietary Subsea 2.0™ geometry; NOCs (Petrobras) and multi-vendor IOCs (ExxonMobil Guyana) mandate open API/ISO split interfaces."
+      },
+      {
+        id: "stability", short: ["M&A", "Stability"], label: "M&A Stability",
+        name: "7. Counterparty & M&A Execution Stability",
+        intel: "FTI executes on a stable single entity vs. Saipem7 EU Case M.12236 clock-stopped & ACCC review into 2027, and Baker Hughes's $3.5B SSPS sale to Expro closing H2 2027."
+      },
+      {
+        id: "local", short: ["Local /", "Supply"], label: "Local / Supply",
+        name: "8. Local Content & Captive Supply Chain",
+        intel: "FTI owns captive flexible plants (Açu Brazil, Le Trait France, Malaysia) & Guyana base; Aker Solutions (SIA) won its 6th consecutive ExxonMobil Guyana umbilical award (Dec 2026)."
+      }
+    ];
+
+    const SCENARIOS = [
+      {
+        id: "tieback", name: "Deepwater Tie-Back (NCS / GoA <24 Mo)",
+        weights: [22, 18, 10, 8, 10, 6, 14, 12],
+        scores: { b1: [9.5, 9.5, 6.5, 7.5, 7.5, 5.5, 9.0, 8.5], b2: [7.5, 8.0, 7.5, 9.0, 9.0, 7.0, 6.5, 8.5], b3: [5.5, 4.5, 8.5, 7.5, 6.5, 9.0, 5.5, 7.0] }
+      },
+      {
+        id: "fpso", name: "Greenfield FPSO (Suriname / W. Africa)",
+        weights: [18, 18, 12, 14, 10, 8, 10, 10],
+        scores: { b1: [9.0, 9.2, 6.8, 7.2, 7.2, 6.0, 9.0, 8.2], b2: [7.8, 8.2, 7.5, 9.2, 8.8, 7.2, 6.8, 8.0], b3: [5.5, 4.8, 8.4, 8.0, 6.2, 8.8, 5.5, 7.2] }
+      },
+      {
+        id: "noc_split", name: "NOC Open Split (Brazil Pre-Salt)",
+        weights: [10, 8, 22, 16, 8, 18, 6, 12],
+        scores: { b1: [8.5, 8.8, 6.0, 7.5, 7.0, 5.0, 8.8, 8.8], b2: [7.5, 7.8, 7.8, 9.0, 8.5, 7.5, 7.0, 7.8], b3: [7.2, 6.0, 9.2, 8.2, 7.0, 9.5, 6.0, 8.5] }
+      },
+      {
+        id: "hpht_20k", name: "20K HPHT + Boosting (Paleogene)",
+        weights: [16, 16, 10, 12, 22, 8, 10, 6],
+        scores: { b1: [8.8, 9.0, 6.5, 7.5, 6.8, 6.0, 9.0, 8.0], b2: [7.5, 8.0, 7.5, 9.0, 9.6, 7.2, 6.8, 8.2], b3: [5.0, 4.5, 7.8, 7.5, 6.0, 8.5, 5.0, 6.5] }
+      },
+      {
+        id: "trunkline", name: "Heavy Rigid Trunkline (Med)",
+        weights: [10, 12, 16, 28, 8, 10, 8, 8],
+        scores: { b1: [8.0, 8.5, 6.2, 5.8, 7.0, 6.0, 8.8, 7.8], b2: [7.8, 8.2, 7.8, 9.6, 8.5, 7.5, 7.0, 8.0], b3: [6.5, 5.5, 8.5, 8.2, 6.5, 8.8, 5.8, 7.2] }
+      }
+    ];
+
+    const KNOCKOUT_FLAGS = [
+      { id: "ko_open", label: "Non-Proprietary Open Architecture Mandate", target: "Bidder 1", severity: "conditional" },
+      { id: "ko_forg", label: "20K Forging Slot Unavailable Pre-Q4 2027", target: "Bidder 1 / 3", severity: "conditional" },
+      { id: "ko_vess", label: "Peak Summer Vessel Charter Clash", target: "Bidder 1", severity: "conditional" },
+      { id: "ko_ld",   label: "Uncapped Liquidated Damages Exposure", target: "All / Escalate", severity: "nobid" }
+    ];
+
+    const STRESS_MODES = [
+      { id: "base", label: "Base Case", adj: {} },
+      { id: "eu_delay", label: "Saipem7 EU Delay (-1.5 M&A / -0.8 Fleet)", adj: { b2: { stability: -1.5, fleet: -0.8 } } },
+      { id: "charter_spike", label: "Charter Dayrate Spike (-1.2 CAPEX / -0.8 Fleet on FTI)", adj: { b1: { capex: -1.2, fleet: -0.8 } } }
+    ];
+
+    const BASIN_INTEL = [
+      {
+        basin: "Brazil", title: "Petrobras Pre-Salt Split-Package & PLSVs", winner: "b3", winnerText: "Split / Multi-Vendor",
+        summary: "FTI anchors Porto do Açu flexibles + DOF PLSV extensions + Q3 2026 flexibles award & Shell Gato do Mato iEPCI™. Baker Hughes holds a 50-tree frame (transitioning to Expro H2 2027); Subsea7 took Sépia 2; Allseas took Atapu 2.",
+        watchpoint: "CADE imposed a vessel divestiture remedy on Saipem7; Baker Hughes $3.5B SSPS carve-out to Expro creates Brazil tree execution watchpoint."
+      },
+      {
+        basin: "Guyana / Suriname", title: "ExxonMobil Stabroek & Suriname Block 52/58", winner: "b1", winnerText: "TechnipFMC Incumbent",
+        summary: "ExxonMobil runs split standardization: FTI won Longtail large SPS ($500M–$1B) & flexibles ($75M–$250M), while SLB OneSubsea won its 6th consecutive Guyana umbilical (Dec 2026). Suriname: FTI executes TotalEnergies GranMorgu iEPCI™.",
+        watchpoint: "SIA (Subsea7 + SLB OneSubsea) signed a PETRONAS Suriname Block 52 collaboration to counter FTI's iFEED™ lock-in."
+      },
+      {
+        basin: "North Sea / NCS", title: "Equinor, Vår Energi & All-Electric Tie-Backs", winner: "b1", winnerText: "iEPCI™ vs. All-Electric",
+        summary: "FTI executes Equinor Johan Sverdrup Ph3, Heidrun Ext, and Vår Energi <24-mo iEPCI™. SLB OneSubsea leads all-electric via Equinor Fram Sør (12 all-electric trees) & Lyra Norway.",
+        watchpoint: "EU Case M.12236 clock-stopped & Norway Konkurransetilsynet withdrawal watchpoint push Saipem7 close into 2027."
+      },
+      {
+        basin: "West Africa & Med", title: "FLNG, Deepwater Trunklines & Namibia", winner: "b2", winnerText: "Contested: iEPCI vs. SURF",
+        summary: "FTI won Coral North FLNG Mozambique, Energean Katlan iEPCI™, and leads early Namibia local content. SLB OneSubsea won Eni Baleine Phase 3 (13-well SPS EPC, July 2026). Saipem/Subsea7 dominate Sakarya & Egypt SURF.",
+        watchpoint: "Namibia (TotalEnergies Venus FID) is the next flagship greenfield iFEED™-to-iEPCI™ vs. SIA battleground."
+      }
+    ];
+
+    const HEATMAP_ROWS = [
+      {
+        dim: "Forgings (20K HPHT Valve Blocks)",
+        b1: "Pre-ordered Subsea 2.0™ 15K blocks; 20K open-die forgings tight.<br><span class='sev-badge sev-med'>Med Risk</span>",
+        b2: "20K boosting pump forgings proven (bp Tiber), long lead times.<br><span class='sev-badge sev-med'>Med Risk</span>",
+        b3: "Heavy reliance on external forging houses during Expro carve-out.<br><span class='sev-badge sev-high'>High Risk</span>",
+        mitigation: "Lock early-works forging reservation slots during FEED with milestone-backed cancellation curves; verify API 17D/20K material test reports (MTRs) before FID."
+      },
+      {
+        dim: "CRA Cladding (Inconel 625 / High-CO2)",
+        b1: "Strong qualified vendor pool for NEP CCS & 20K trees.<br><span class='sev-badge sev-med'>Med Risk</span>",
+        b2: "Deep CRA linepipe & rigid riser mill leverage via Saipem7.<br><span class='sev-badge sev-low'>Low Risk</span>",
+        b3: "Exposed to spot CRA mill queues on split-package tenders.<br><span class='sev-badge sev-high'>High Risk</span>",
+        mitigation: "Secure dual-qualified cladding subcontractors and lock nickel/alloy surcharge escalation caps in the commercial Schedule of Rates."
+      },
+      {
+        dim: "Subsea Controls (SCMs) & All-Electric",
+        b1: "Subsea 2.0™ mechatronics strong; trails full-field all-electric refs.<br><span class='sev-badge sev-med'>Med Risk</span>",
+        b2: "Market leader: Equinor Fram Sør (12 all-electric trees).<br><span class='sev-badge sev-low'>Low Risk</span>",
+        b3: "Standard electro-hydraulic SCMs; limited all-electric R&D post-divestiture.<br><span class='sev-badge sev-high'>High Risk</span>",
+        mitigation: "Mandate ISO 13628-6 open control interfaces and require 15-year capped SCM obsolescence & spares pricing to prevent lifecycle margin recapture."
+      },
+      {
+        dim: "Dynamic Umbilicals",
+        b1: "Captive umbilical plants; high utilization in North Sea/Brazil.<br><span class='sev-badge sev-med'>Med Risk</span>",
+        b2: "Captive Aker Solutions plants (6th consecutive ExxonMobil Guyana win).<br><span class='sev-badge sev-low'>Low Risk</span>",
+        b3: "Zero captive umbilical plants; relies on 3rd-party OEMs.<br><span class='sev-badge sev-high'>High Risk</span>",
+        mitigation: "Confirm factory carousel slot availability 18 months ahead of offshore campaign and audit super-duplex steel tube inventory."
+      },
+      {
+        dim: "Flexible Pipe Plants",
+        b1: "Captive plants in Açu (Brazil), Le Trait (France), Malaysia.<br><span class='sev-badge sev-low'>Low Risk</span>",
+        b2: "Zero captive flexible pipe plants (relies on NOV/peers).<br><span class='sev-badge sev-high'>High Risk</span>",
+        b3: "Niterói (Brazil) plant moving to Expro-SSPS in H2 2027.<br><span class='sev-badge sev-med'>Med Risk</span>",
+        mitigation: "For sour/high-CO2 dynamic risers, require full-scale fatigue qualification records and verify local-content manufacturing certificates (ANP/local rules)."
+      },
+      {
+        dim: "Heavy J-Lay / S-Lay & Construction Fleet",
+        b1: "Lean reel-lay/flex-lay fleet + DOF PLSVs + 3rd-party charters.<br><span class='sev-badge sev-high'>High Risk</span>",
+        b2: "Pending Saipem7 combines >60 heavy construction vessels.<br><span class='sev-badge sev-low'>Low Risk</span>",
+        b3: "Asset-light OEMs; depends entirely on operator-chartered vessels.<br><span class='sev-badge sev-crit'>Critical</span>",
+        mitigation: "Require binding vessel-nomination schedules, back-to-back charter assignment rights, and uncapped mobilization LDs for peak-season tonnage substitution."
+      }
+    ];
+
+    const PLAYBOOK = {
+      modeA: [
+        { id: "a1", tag: "WIN-THEME 1 • NPV ANCHOR", sev: "sev-low", title: "Quantify First-Oil Schedule NPV Over Headline CAPEX", body: "Anchor commercial evaluations on compressed cycle time (12–16 mo Subsea 2.0™ CTO + zero SPS-to-SURF handoffs). Use Tab 2 to prove 6–9 months earlier first oil + avoided VOs outweigh a 5–8% lump-sum premium." },
+        { id: "a2", tag: "WIN-THEME 2 • M&A STABILITY", sev: "sev-low", title: "Exploit Rival 2026–2027 M&A Execution Distraction", body: "Contrast TechnipFMC’s unchanged single-P&L balance sheet against Saipem7’s EU Case M.12236 / ACCC review delays into 2027 and Baker Hughes’s $3.5B SSPS carve-out to Expro (closing H2 2027)." },
+        { id: "a3", tag: "WIN-THEME 3 • SLOT BUNDLING", sev: "sev-med", title: "Bundle 20K HPHT Forging Slots & iLoF™ Frames", body: "Sell guaranteed manufacturing slots for constrained 20K forged valve blocks and CRA cladding alongside integrated Life-of-Field (iLoF™) agreements rather than competing on transactional hardware pricing." }
+      ],
+      modeB: [
+        { id: "b1", tag: "TRAP 1 • VESSEL CHARTER LDs", sev: "sev-crit", title: "Stress-Test Chartered Vessel Exposure & Substitution LDs", body: "Because TechnipFMC runs a leaner owned fleet than Saipem7, demand binding vessel-nomination schedules, charter-party assignment rights, and uncapped mobilization LDs if chartered tonnage slips in peak summer windows." },
+        { id: "b2", tag: "TRAP 2 • PROPRIETARY LOCK-IN", sev: "sev-high", title: "Unbundle Subsea 2.0™ & Cap 15-Year Spares Escalation", body: "Challenge proprietary iFEED™ lock-in: mandate open ISO/API ROV & control interfaces, priced tie-in options for third-party 20K boosting/all-electric trees, and a 15-year capped SCM obsolescence price schedule." },
+        { id: "b3", tag: "TRAP 3 • OPEN-BOOK PRICING", sev: "sev-high", title: "Force Open-Book SPS vs. SURF Price Transparency", body: "Bundled iEPCI™ lump sums obscure cross-subsidization between hardware margins, flexible pipe utilization, and vessel dayrates. Require an itemized Schedule of Rates and benchmark against a parallel split-package bid." }
+      ]
+    };
+
+    /* =========================================================================
+       2. APPLICATION STATE (DEFAULT: 20K HPHT + BOOSTING PALEOGENE)
+       ========================================================================= */
+    const STORAGE_KEY_CASES = "subsea_warroom_v2_cases";
+    const STORAGE_KEY_NOTES = "subsea_warroom_v2_notes";
+
+    function cloneCriteria(sc) {
+      return DEFAULT_CRITERIA.map((c, i) => ({
+        ...c,
+        custom: false,
+        weight: sc.weights[i],
+        locked: false,
+        scores: { b1: sc.scores.b1[i], b2: sc.scores.b2[i], b3: sc.scores.b3[i] }
+      }));
+    }
+
+    const defaultScenario = SCENARIOS.find(s => s.id === "hpht_20k");
+
+    const state = {
+      bidders: { b1: "TechnipFMC (iEPCI™)", b2: "SLB OneSubsea + Subsea 7", b3: "Split-Package (SPS + SURF)" },
+      activeScenarioId: defaultScenario.id,
+      criteria: cloneCriteria(defaultScenario),
+      ghostScores: {
+        b1: [...defaultScenario.scores.b1],
+        b2: [...defaultScenario.scores.b2],
+        b3: [...defaultScenario.scores.b3]
+      },
+      showGhost: false,
+      meatTechPct: 60,
+      knockouts: {},
+      stressMode: "base",
+      expandedIntel: {},
+      sim: {
+        baseCapex: 900,
+        b1Prem: 6.0,
+        b2Prem: 3.5,
+        rate: 75,
+        oilPrice: 74,
+        wacc: 10.0,
+        b1Accel: 7,
+        b2Accel: 4,
+        splitVo: 7.5
+      },
+      activeBasin: "All",
+      playbookMode: "modeA",
+      checkedPlays: {},
+      notes: loadNotes()
+    };
+
+    function loadNotes() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_NOTES);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return [{ id: 1, title: "20K Boosting Interface & Vessel LD", body: "Confirm open-interface provision for third-party 20K multiphase boosting tie-in and binding nomination of flagship reel-lay vessel." }];
+    }
+
+    function saveNotes() {
+      try { localStorage.setItem(STORAGE_KEY_NOTES, JSON.stringify(state.notes)); } catch (e) {}
+    }
+
+    function loadSavedCases() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY_CASES) || "[]"); } catch (e) { return []; }
+    }
+
+    function saveCasesList(list) {
+      try { localStorage.setItem(STORAGE_KEY_CASES, JSON.stringify(list)); } catch (e) {}
+      document.getElementById("savedCount").textContent = list.length;
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(window._toastT);
+      window._toastT = setTimeout(() => t.classList.remove("show"), 2500);
+    }
+
+    /* =========================================================================
+       3. CORE CALCULATION ENGINE (WEIGHTS, STRESS, NPV, MEAT)
+       ========================================================================= */
+    function getEffectiveScore(c, bKey) {
+      let s = c.scores[bKey];
+      const mode = STRESS_MODES.find(m => m.id === state.stressMode);
+      if (mode && mode.adj[bKey] && mode.adj[bKey][c.id]) {
+        s = Math.max(1, Math.min(10, s + mode.adj[bKey][c.id]));
+      }
+      return s;
+    }
+
+    function getNormalizedWeights() {
+      const lockedSum = state.criteria.filter(c => c.locked).reduce((a, c) => a + c.weight, 0);
+      const unlockedSum = state.criteria.filter(c => !c.locked).reduce((a, c) => a + c.weight, 0);
+      const remaining = Math.max(0, 100 - lockedSum);
+
+      return state.criteria.map(c => {
+        if (c.locked) return lockedSum > 100 ? (c.weight / lockedSum) * 100 : c.weight;
+        if (unlockedSum <= 0) return 0;
+        return (c.weight / unlockedSum) * remaining;
+      });
+    }
+
+    function computeNpvEconomics() {
+      const s = state.sim;
+      const b1Capex = s.baseCapex * (1 + s.b1Prem / 100);
+      const b2Capex = s.baseCapex * (1 + s.b2Prem / 100);
+      const b3VoCost = s.baseCapex * (s.splitVo / 100);
+      const b3Capex = s.baseCapex + b3VoCost;
+
+      const annualNetCF = (s.rate * 1000 * 365 * s.oilPrice * 0.65) / 1e6; // $M/yr
+      const r = s.wacc / 100;
+      const pv3Yr = annualNetCF * ((1 - Math.pow(1 + r, -3)) / r);
+
+      const b1AccelPv = pv3Yr * (Math.pow(1 + r, s.b1Accel / 12) - 1);
+      const b2AccelPv = pv3Yr * (Math.pow(1 + r, s.b2Accel / 12) - 1);
+
+      // Net Commercial Value Advantage vs Base Split-Package ($M)
+      const b1NetAdv = (b3Capex - b1Capex) + b1AccelPv;
+      const b2NetAdv = (b3Capex - b2Capex) + b2AccelPv;
+      const b3NetAdv = 0;
+
+      // Breakeven acceleration for B1 vs B3
+      const capexGap = b1Capex - b3Capex;
+      const breakevenMo = (capexGap > 0 && pv3Yr > 0)
+        ? 12 * (Math.log(1 + capexGap / pv3Yr) / Math.log(1 + r))
+        : 0;
+
+      // Normalize Commercial Value to 0-100 scale for MEAT
+      const vals = [b1NetAdv, b2NetAdv, b3NetAdv];
+      const minV = Math.min(...vals) - 40;
+      const maxV = Math.max(...vals) + 40;
+      const toCommScore = v => Math.max(20, Math.min(100, 50 + ((v - (minV + maxV) / 2) / Math.max(100, (maxV - minV) / 2)) * 42));
+
+      return {
+        b1Capex, b2Capex, b3Capex, b3VoCost,
+        b1AccelPv, b2AccelPv,
+        b1NetAdv, b2NetAdv, b3NetAdv,
+        breakevenMo,
+        commScore: { b1: toCommScore(b1NetAdv), b2: toCommScore(b2NetAdv), b3: toCommScore(b3NetAdv) }
+      };
+    }
+
+    function computeAllScores() {
+      const normW = getNormalizedWeights();
+      const totals = { b1: 0, b2: 0, b3: 0 };
+      const contrib = { b1: [], b2: [], b3: [] };
+
+      state.criteria.forEach((c, i) => {
+        const wf = normW[i] / 100;
+        ["b1", "b2", "b3"].forEach(k => {
+          const pts = getEffectiveScore(c, k) * 10 * wf;
+          totals[k] += pts;
+          contrib[k].push(pts);
+        });
+      });
+
+      const npv = computeNpvEconomics();
+      const tW = state.meatTechPct / 100;
+      const cW = 1 - tW;
+      const meat = {
+        b1: totals.b1 * tW + npv.commScore.b1 * cW,
+        b2: totals.b2 * tW + npv.commScore.b2 * cW,
+        b3: totals.b3 * tW + npv.commScore.b3 * cW
+      };
+
+      return { normW, totals, contrib, npv, meat };
+    }
+
+    /* =========================================================================
+       4. RENDER: KPI STRIP & GATE DECISION (WITH KNOCK-OUT OVERRIDE)
+       ========================================================================= */
+    function renderKPIs() {
+      const { totals, meat } = computeAllScores();
+      const maxT = Math.max(totals.b1, totals.b2, totals.b3);
+
+      ["b1", "b2", "b3"].forEach(k => {
+        const K = k.toUpperCase();
+        document.getElementById(`kpi${K}Score`).textContent = totals[k].toFixed(1);
+        document.getElementById(`kpi${K}Meat`).textContent = `MEAT: ${meat[k].toFixed(1)}`;
+        const diff = totals[k] - maxT;
+        const dEl = document.getElementById(`kpi${K}Delta`);
+        if (Math.abs(diff) < 0.05) {
+          dEl.textContent = "LEADER";
+          dEl.className = "kpi-delta mono leader";
+        } else {
+          dEl.textContent = `${diff.toFixed(1)} pts`;
+          dEl.className = "kpi-delta mono trail";
+        }
+      });
+
+      const ranked = ["b1", "b2", "b3"].map(k => ({ k, name: state.bidders[k], score: totals[k], meat: meat[k] }))
+        .sort((a, b) => b.score - a.score);
+      const meatLeader = [...ranked].sort((a, b) => b.meat - a.meat)[0];
+      const spread = ranked[0].score - ranked[1].score;
+      document.getElementById("kpiSpread").textContent = `Spread: +${spread.toFixed(1)}`;
+
+      // Check Hard Gate Knock-Out Flags
+      const activeKOs = KNOCKOUT_FLAGS.filter(f => state.knockouts[f.id]);
+      const hasNoBid = activeKOs.some(f => f.severity === "nobid") || activeKOs.length >= 2;
+
+      const card = document.getElementById("kpiGateCard");
+      const badge = document.getElementById("kpiGateBadge");
+      const rat = document.getElementById("kpiGateRationale");
+      const banner = document.getElementById("koBanner");
+
+      if (activeKOs.length > 0) {
+        banner.classList.add("show");
+        document.getElementById("koBannerTitle").textContent = hasNoBid ? "⛔ NO-BID / BOARD ESCALATION:" : "⚠ CONDITIONAL BID OVERRIDE:";
+        document.getElementById("koBannerText").textContent = " " + activeKOs.map(f => `${f.label} [${f.target}]`).join(" • ");
+
+        card.className = `kpi-card gate ${hasNoBid ? "alert" : "warn"}`;
+        badge.className = `gate-badge ${hasNoBid ? "alert" : "warn"}`;
+        badge.textContent = hasNoBid ? "NO-BID / BOARD ESCALATION" : "CONDITIONAL BID — MITIGATION REQ.";
+        rat.textContent = `${activeKOs.length} Hard Gate flag(s) active. Resolve non-compensatory risks before award. MEAT Leader: ${meatLeader.name}.`;
+      } else {
+        banner.classList.remove("show");
+        if (spread < 3.5) {
+          card.className = "kpi-card gate";
+          badge.className = "gate-badge win";
+          badge.textContent = "COMPETITIVE: DUAL-TRACK ITT";
+          rat.textContent = `Tight +${spread.toFixed(1)} pt spread. MEAT Winner: ${meatLeader.name} (${meatLeader.meat.toFixed(1)}).`;
+        } else {
+          card.className = "kpi-card gate";
+          badge.className = `gate-badge ${ranked[0].k}`;
+          badge.textContent = `FAVORS ${ranked[0].name.split(" ")[0].toUpperCase()}`;
+          rat.textContent = `Leads Tech by +${spread.toFixed(1)} pts. MEAT Winner: ${meatLeader.name} (${meatLeader.meat.toFixed(1)}).`;
+        }
+      }
+    }
+
+    /* =========================================================================
+       5. RENDER: TAB 1 PRESETS, UTILITY STRIP & 2-ROW CRITERION CARDS
+       ========================================================================= */
+    function renderPresetsAndUtility() {
+      const pGrid = document.getElementById("presetGrid");
+      pGrid.innerHTML = "";
+      SCENARIOS.forEach(sc => {
+        const b = document.createElement("button");
+        b.className = `preset-pill ${state.activeScenarioId === sc.id ? "active" : ""}`;
+        b.textContent = sc.name;
+        b.addEventListener("click", () => {
+          state.activeScenarioId = sc.id;
+          state.criteria = cloneCriteria(sc);
+          state.ghostScores = { b1: [...sc.scores.b1], b2: [...sc.scores.b2], b3: [...sc.scores.b3] };
+          renderAll();
+          showToast(`Preset loaded: ${sc.name}`);
+        });
+        pGrid.appendChild(b);
+      });
+
+      const koWrap = document.getElementById("koChipWrap");
+      koWrap.innerHTML = "";
+      KNOCKOUT_FLAGS.forEach(f => {
+        const btn = document.createElement("button");
+        btn.className = `ko-chip ${state.knockouts[f.id] ? "active" : ""}`;
+        btn.innerHTML = `<span>${state.knockouts[f.id] ? "⛔" : "○"}</span><span>${f.label}</span>`;
+        btn.addEventListener("click", () => {
+          state.knockouts[f.id] = !state.knockouts[f.id];
+          renderPresetsAndUtility();
+          renderKPIs();
+        });
+        koWrap.appendChild(btn);
+      });
+
+      const stWrap = document.getElementById("stressChipWrap");
+      stWrap.innerHTML = "";
+      STRESS_MODES.forEach(m => {
+        const btn = document.createElement("button");
+        btn.className = `stress-chip ${state.stressMode === m.id ? "active" : ""}`;
+        btn.textContent = m.label;
+        btn.addEventListener("click", () => {
+          state.stressMode = m.id;
+          renderAll();
+          showToast(`Stress Mode: ${m.label}`);
+        });
+        stWrap.appendChild(btn);
+      });
+    }
+
+    function renderMatrix() {
+      const list = document.getElementById("criteriaList");
+      const normW = getNormalizedWeights();
+      list.innerHTML = "";
+
+      state.criteria.forEach((c, idx) => {
+        const isOpen = !!state.expandedIntel[c.id];
+        const card = document.createElement("div");
+        card.className = "criterion-card";
+        card.id = `crit-card-${idx}`;
+        card.innerHTML = `
+          <div class="crit-row-1">
+            <div class="crit-title-group">
+              <span class="crit-title">${c.name}</span>
+              ${c.custom ? `<button class="del-crit-btn" data-del="${idx}" title="Delete custom criterion">✕</button>` : ""}
+            </div>
+            <div class="crit-controls">
+              <button class="lock-btn ${c.locked ? "locked" : ""}" data-lock="${idx}" title="${c.locked ? "Unlock weight" : "Lock weight during auto-normalization"}">${c.locked ? "🔒" : "🔓"}</button>
+              <div class="weight-slider-wrap">
+                <input type="range" class="r-w" min="0" max="45" step="1" value="${c.weight}" data-type="wRange" data-idx="${idx}" />
+                <input type="number" class="num-input" min="0" max="100" step="0.5" value="${normW[idx].toFixed(1)}" data-type="wNum" data-idx="${idx}" title="Normalized Weight %" />
+                <span style="font-size:0.7rem; color:var(--text-muted);">%</span>
+              </div>
+              <button class="intel-btn" data-intel="${c.id}">${isOpen ? "Hide Intel" : "2026 Intel"}</button>
+            </div>
+          </div>
+          <div class="rationale-box ${isOpen ? "open" : ""}" id="intel-${c.id}">${c.intel || "Custom tender-specific evaluation criterion."}</div>
+          <div class="crit-row-2">
+            ${["b1", "b2", "b3"].map(k => {
+              const eff = getEffectiveScore(c, k);
+              const stressed = Math.abs(eff - c.scores[k]) > 0.01;
+              return `
+                <div class="bidder-slider-box">
+                  <div class="bidder-slider-head">
+                    <span class="bidder-short-name">${state.bidders[k]}</span>
+                    <input type="number" class="num-input ${k}" min="1" max="10" step="0.1" value="${eff.toFixed(1)}" data-type="sNum" data-b="${k}" data-idx="${idx}" ${stressed ? 'title="Includes active Stress-Test adjustment"' : ""} />
+                  </div>
+                  <input type="range" class="r-${k}" min="1" max="10" step="0.1" value="${c.scores[k]}" data-type="sRange" data-b="${k}" data-idx="${idx}" />
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+        list.appendChild(card);
+      });
+
+      // Event listeners
+      list.querySelectorAll("[data-intel]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.intel;
+          state.expandedIntel[id] = !state.expandedIntel[id];
+          document.getElementById(`intel-${id}`).classList.toggle("open");
+          btn.textContent = state.expandedIntel[id] ? "Hide Intel" : "2026 Intel";
+        });
+      });
+
+      list.querySelectorAll("[data-lock]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = parseInt(btn.dataset.lock, 10);
+          const norm = getNormalizedWeights();
+          state.criteria[idx].weight = parseFloat(norm[idx].toFixed(1));
+          state.criteria[idx].locked = !state.criteria[idx].locked;
+          renderMatrix();
+          renderVisuals();
+        });
+      });
+
+      list.querySelectorAll("[data-del]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.criteria.splice(parseInt(btn.dataset.del, 10), 1);
+          renderAll();
+        });
+      });
+
+      list.querySelectorAll("input").forEach(inp => {
+        inp.addEventListener("input", e => {
+          const t = e.target.dataset.type;
+          const idx = parseInt(e.target.dataset.idx, 10);
+          const val = parseFloat(e.target.value);
+          if (isNaN(val)) return;
+
+          if (t === "wRange" || t === "wNum") {
+            state.criteria[idx].weight = Math.max(0, Math.min(100, val));
+            const nw = getNormalizedWeights();
+            state.criteria.forEach((_, i) => {
+              const wNumEl = list.querySelector(`input[data-type="wNum"][data-idx="${i}"]`);
+              if (wNumEl && document.activeElement !== wNumEl) wNumEl.value = nw[i].toFixed(1);
+            });
+          } else if (t === "sRange" || t === "sNum") {
+            const b = e.target.dataset.b;
+            const clamped = Math.max(1, Math.min(10, val));
+            state.criteria[idx].scores[b] = clamped;
+            const otherType = t === "sRange" ? "sNum" : "sRange";
+            const other = list.querySelector(`input[data-type="${otherType}"][data-b="${b}"][data-idx="${idx}"]`);
+            if (other) other.value = t === "sRange" ? getEffectiveScore(state.criteria[idx], b).toFixed(1) : clamped;
+          }
+          renderKPIs();
+          renderVisuals();
+        });
+      });
+    }
+
+    /* =========================================================================
+       6. RENDER: RADAR SVG, MEAT QUADRANT, CONTRIBUTION BARS, FLIP SOLVER
+       ========================================================================= */
+    function highlightCriterionCard(idx, on) {
+      const el = document.getElementById(`crit-card-${idx}`);
+      if (el) el.classList.toggle("highlight", on);
+    }
+
+    function showTooltip(e, html) {
+      const tt = document.getElementById("svgTooltip");
+      tt.innerHTML = html;
+      tt.style.display = "block";
+      tt.style.left = Math.min(window.innerWidth - 250, e.clientX + 14) + "px";
+      tt.style.top = Math.min(window.innerHeight - 110, e.clientY - 12) + "px";
+    }
+    function hideTooltip() { document.getElementById("svgTooltip").style.display = "none"; }
+
+    function renderRadar() {
+      const svg = document.getElementById("radarSvg");
+      const cx = 220, cy = 180, maxR = 112;
+      const n = state.criteria.length;
+      const step = (Math.PI * 2) / n;
+
+      const pt = (val, i) => {
+        const a = -Math.PI / 2 + i * step;
+        const r = (val / 10) * maxR;
+        return [cx + r * Math.cos(a), cy + r * Math.sin(a)];
+      };
+
+      let html = "";
+      [2.5, 5, 7.5, 10].forEach(lvl => {
+        const pts = state.criteria.map((_, i) => pt(lvl, i).join(",")).join(" ");
+        html += `<polygon points="${pts}" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="${lvl === 10 ? "none" : "3,3"}" />`;
+      });
+
+      // Axes & wrapped two-line <tspan> labels (ZERO CLIPPING)
+      state.criteria.forEach((c, i) => {
+        const [x, y] = pt(10, i);
+        html += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#1e293b" stroke-width="1" />`;
+        const [lx, ly] = pt(12.6, i);
+        const anchor = Math.abs(lx - cx) < 18 ? "middle" : (lx > cx ? "start" : "end");
+        const lines = Array.isArray(c.short) ? c.short : [c.label.slice(0, 12), c.label.slice(12, 24)].filter(Boolean);
+        html += `<text x="${lx}" y="${ly - (lines.length > 1 ? 4 : 0)}" fill="#cbd5e1" font-size="10.5" font-weight="600" text-anchor="${anchor}">
+          ${lines.map((ln, li) => `<tspan x="${lx}" dy="${li === 0 ? 0 : 12}">${ln}</tspan>`).join("")}
+        </text>`;
+      });
+
+      // Optional Ghost Baseline Polygon (Bidder 1 & 2 dashed)
+      if (state.showGhost && state.ghostScores && state.ghostScores.b1.length === n) {
+        const gPts = state.ghostScores.b1.map((v, i) => pt(v, i).join(",")).join(" ");
+        html += `<polygon points="${gPts}" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4,4" />`;
+      }
+
+      const drawPoly = (bKey, color, op) => {
+        const pts = state.criteria.map((c, i) => pt(getEffectiveScore(c, bKey), i).join(",")).join(" ");
+        let p = `<polygon points="${pts}" fill="${color}" fill-opacity="${op}" stroke="${color}" stroke-width="2" />`;
+        state.criteria.forEach((c, i) => {
+          const v = getEffectiveScore(c, bKey);
+          const [px, py] = pt(v, i);
+          p += `<circle class="radar-pt" data-idx="${i}" cx="${px}" cy="${py}" r="4" fill="${color}" stroke="#080d16" stroke-width="1.2" style="cursor:pointer;" />`;
+        });
+        return p;
+      };
+
+      html += drawPoly("b3", "#a78bfa", 0.13);
+      html += drawPoly("b2", "#f59e0b", 0.15);
+      html += drawPoly("b1", "#2dd4bf", 0.21);
+      svg.innerHTML = html;
+
+      // Hover tooltips & card cross-highlighting
+      svg.querySelectorAll(".radar-pt").forEach(el => {
+        el.addEventListener("mouseenter", e => {
+          const idx = parseInt(el.dataset.idx, 10);
+          highlightCriterionCard(idx, true);
+          const c = state.criteria[idx];
+          const nw = getNormalizedWeights()[idx];
+          showTooltip(e, `
+            <div style="font-weight:700; margin-bottom:4px; color:var(--b1);">${c.label} (${nw.toFixed(1)}%)</div>
+            <div>${state.bidders.b1}: <strong style="color:var(--b1)">${getEffectiveScore(c, "b1").toFixed(1)}</strong></div>
+            <div>${state.bidders.b2}: <strong style="color:var(--b2)">${getEffectiveScore(c, "b2").toFixed(1)}</strong></div>
+            <div>${state.bidders.b3}: <strong style="color:var(--b3)">${getEffectiveScore(c, "b3").toFixed(1)}</strong></div>
+          `);
+        });
+        el.addEventListener("mouseleave", () => {
+          highlightCriterionCard(parseInt(el.dataset.idx, 10), false);
+          hideTooltip();
+        });
+      });
+
+      document.getElementById("radarLegend").innerHTML = `
+        <span class="legend-item"><span class="legend-swatch" style="background:var(--b1)"></span>${state.bidders.b1}</span>
+        <span class="legend-item"><span class="legend-swatch" style="background:var(--b2)"></span>${state.bidders.b2}</span>
+        <span class="legend-item"><span class="legend-swatch" style="background:var(--b3)"></span>${state.bidders.b3}</span>
+      `;
+    }
+
+    function renderMeatQuadrant() {
+      const { totals, npv, meat } = computeAllScores();
+      const svg = document.getElementById("meatSvg");
+      const padL = 48, padR = 20, padT = 22, padB = 34;
+      const W = 440, H = 275;
+      const plotW = W - padL - padR, plotH = H - padT - padB;
+
+      // X-axis: Net Commercial Advantage (-$100M to +$250M dynamic)
+      const xVals = [npv.b1NetAdv, npv.b2NetAdv, npv.b3NetAdv];
+      const xMin = Math.min(-60, Math.min(...xVals) - 40);
+      const xMax = Math.max(160, Math.max(...xVals) + 40);
+      const yMin = 40, yMax = 100;
+
+      const mapX = v => padL + ((v - xMin) / (xMax - xMin)) * plotW;
+      const mapY = v => padT + plotH - ((Math.max(yMin, Math.min(yMax, v)) - yMin) / (yMax - yMin)) * plotH;
+
+      const midX = mapX((xMin + xMax) / 2);
+      const midY = mapY(70);
+
+      let html = `
+        <rect x="${padL}" y="${padT}" width="${plotW}" height="${plotH}" fill="#080d16" stroke="#1e293b" />
+        <line x1="${midX}" y1="${padT}" x2="${midX}" y2="${padT + plotH}" stroke="#334155" stroke-dasharray="4,4" />
+        <line x1="${padL}" y1="${midY}" x2="${padL + plotW}" y2="${midY}" stroke="#334155" stroke-dasharray="4,4" />
+        <text x="${padL + plotW - 6}" y="${padT + 14}" fill="#10b981" font-size="9" font-weight="700" text-anchor="end">OPTIMAL MEAT WINNER</text>
+        <text x="${padL + 6}" y="${padT + 14}" fill="#f59e0b" font-size="9" font-weight="700">TECH LEADER / PRICE RISK</text>
+        <text x="${padL + plotW - 6}" y="${padT + plotH - 6}" fill="#a78bfa" font-size="9" font-weight="700" text-anchor="end">LOW CAPEX / HIGH RISK</text>
+        <text x="${padL + 6}" y="${padT + plotH - 6}" fill="#94a3b8" font-size="9" font-weight="700">UNCOMPETITIVE</text>
+        <text x="${padL + plotW / 2}" y="${H - 6}" fill="#94a3b8" font-size="9.5" text-anchor="middle">Commercial Net NPV Advantage vs. Split ($M)</text>
+        <text x="14" y="${padT + plotH / 2}" fill="#94a3b8" font-size="9.5" text-anchor="middle" transform="rotate(-90 14 ${padT + plotH / 2})">Tech Score (/100)</text>
+      `;
+
+      const pts = [
+        { k: "b1", x: npv.b1NetAdv, y: totals.b1, c: "#2dd4bf", m: meat.b1 },
+        { k: "b2", x: npv.b2NetAdv, y: totals.b2, c: "#f59e0b", m: meat.b2 },
+        { k: "b3", x: npv.b3NetAdv, y: totals.b3, c: "#a78bfa", m: meat.b3 }
+      ];
+
+      pts.forEach(p => {
+        const cx = mapX(p.x), cy = mapY(p.y);
+        html += `
+          <circle cx="${cx}" cy="${cy}" r="9" fill="${p.c}" fill-opacity="0.22" stroke="${p.c}" stroke-width="2" />
+          <circle cx="${cx}" cy="${cy}" r="4" fill="${p.c}" />
+          <text x="${cx}" y="${cy - 12}" fill="${p.c}" font-size="9.5" font-weight="700" text-anchor="middle">${state.bidders[p.k].split(" ")[0]} (${p.m.toFixed(1)})</text>
+        `;
+      });
+
+      svg.innerHTML = html;
+
+      document.getElementById("meatMiniRow").innerHTML = pts.map(p => `
+        <div class="meat-mini">
+          <div style="color:${p.c}; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${state.bidders[p.k].split(" ")[0]}</div>
+          <div class="mono" style="font-size:0.95rem; font-weight:800;">${p.m.toFixed(1)}</div>
+          <div class="mono" style="font-size:0.66rem; color:var(--text-muted);">${p.x >= 0 ? "+" : ""}$${Math.round(p.x)}M NPV</div>
+        </div>
+      `).join("");
+    }
+
+    function renderContributionsAndFlip() {
+      const { totals, contrib, normW } = computeAllScores();
+      const maxPt = Math.max(...contrib.b1, ...contrib.b2, ...contrib.b3, 12);
+
+      const cList = document.getElementById("contribList");
+      cList.innerHTML = state.criteria.map((c, i) => `
+        <div class="contrib-row" data-cidx="${i}">
+          <div class="contrib-label">
+            <span>${c.label}</span>
+            <span class="mono">
+              <span style="color:var(--b1)">${contrib.b1[i].toFixed(1)}</span> ·
+              <span style="color:var(--b2)">${contrib.b2[i].toFixed(1)}</span> ·
+              <span style="color:var(--b3)">${contrib.b3[i].toFixed(1)}</span>
+            </span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(contrib.b1[i] / maxPt) * 100}%; background:var(--b1)"></div></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(contrib.b2[i] / maxPt) * 100}%; background:var(--b2)"></div></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(contrib.b3[i] / maxPt) * 100}%; background:var(--b3)"></div></div>
+        </div>
+      `).join("");
+
+      cList.querySelectorAll(".contrib-row").forEach(row => {
+        row.addEventListener("mouseenter", () => highlightCriterionCard(parseInt(row.dataset.cidx, 10), true));
+        row.addEventListener("mouseleave", () => highlightCriterionCard(parseInt(row.dataset.cidx, 10), false));
+      });
+
+      // Dynamic Recommendation & Flip-the-Bid Breakeven Solver
+      const ranked = ["b1", "b2", "b3"].map(k => ({ k, name: state.bidders[k], total: totals[k] })).sort((a, b) => b.total - a.total);
+      const leader = ranked[0], runner = ranked[1];
+      document.getElementById("recLeaderLabel").textContent = `Leader: ${leader.name} (+${(leader.total - runner.total).toFixed(1)} pts vs. ${runner.name})`;
+
+      const diffs = state.criteria.map((c, i) => ({
+        idx: i, label: c.label, w: normW[i],
+        delta: contrib[leader.k][i] - contrib[runner.k][i],
+        runnerScore: state.criteria[i].scores[runner.k]
+      }));
+
+      const topWins = [...diffs].sort((a, b) => b.delta - a.delta).slice(0, 2);
+      const topRisks = [...diffs].sort((a, b) => a.delta - b.delta).slice(0, 2);
+
+      document.getElementById("recWinList").innerHTML = topWins.map(d =>
+        `<li><strong>${d.label}</strong> (+${Math.max(0, d.delta).toFixed(1)} pts vs. ${runner.name.split(" ")[0]})</li>`
+      ).join("");
+      document.getElementById("recRiskList").innerHTML = topRisks.map(d =>
+        `<li><strong>${d.label}</strong> (${d.delta >= 0 ? "+" : ""}${d.delta.toFixed(1)} pts relative gap)</li>`
+      ).join("");
+
+      // Flip-the-Bid Solver: How can Runner-Up overtake Leader?
+      const gap = leader.total - runner.total;
+      const flipBox = document.getElementById("flipBox");
+      if (gap < 0.05) {
+        flipBox.innerHTML = `<div style="font-size:0.76rem; font-weight:700; color:var(--win);">Tie Score — Any +0.1 raw improvement flips the lead.</div>`;
+      } else {
+        // Find top 2 criteria where runner has headroom (< 9.8) and high weight
+        const levers = diffs
+          .filter(d => d.w > 0 && d.runnerScore < 9.9)
+          .map(d => {
+            const neededRaw = (gap + 0.2) / (d.w / 10);
+            const maxGain = 10 - d.runnerScore;
+            return { ...d, neededRaw, feasible: neededRaw <= maxGain, applyDelta: Math.min(maxGain, Math.max(0.5, parseFloat(neededRaw.toFixed(1)))) };
+          })
+          .sort((a, b) => a.neededRaw - b.neededRaw)
+          .slice(0, 2);
+
+        flipBox.innerHTML = `
+          <div style="font-size:0.75rem; font-weight:700; color:var(--b1);">⚡ Flip-the-Bid Breakeven Solver (To Flip ${runner.name.split(" ")[0]} Ahead by +0.2 pts)</div>
+          ${levers.map(lv => `
+            <div class="flip-row">
+              <span><strong>${lv.label}</strong>: Needs <span class="mono" style="color:var(--warn)">+${lv.neededRaw.toFixed(1)}</span> raw pts ${lv.feasible ? "(Feasible)" : "(Partial Lever)"}</span>
+              <button class="btn btn-sm" data-simfix="${lv.idx}" data-b="${runner.k}" data-add="${lv.applyDelta}">Simulate Fix</button>
+            </div>
+          `).join("")}
+        `;
+
+        flipBox.querySelectorAll("[data-simfix]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const idx = parseInt(btn.dataset.simfix, 10);
+            const b = btn.dataset.b;
+            const add = parseFloat(btn.dataset.add);
+            state.criteria[idx].scores[b] = Math.min(10, parseFloat((state.criteria[idx].scores[b] + add).toFixed(1)));
+            renderAll();
+            showToast(`Simulated +${add.toFixed(1)} on ${state.criteria[idx].label} for ${state.bidders[b]}`);
+          });
+        });
+      }
+    }
+
+    function renderVisuals() {
+      renderRadar();
+      renderMeatQuadrant();
+      renderContributionsAndFlip();
+    }
+
+    /* =========================================================================
+       7. RENDER: TAB 2 FIRST-OIL NPV & 42-MONTH SCHEDULE GANTT
+       ========================================================================= */
+    const SIM_FIELDS = [
+      { key: "baseCapex", label: "Base Split-Package Subsea CAPEX", unit: "$M", min: 250, max: 2500, step: 25 },
+      { key: "b1Prem", label: "Bidder 1 (iEPCI™) CAPEX Premium", unit: "%", min: 0, max: 18, step: 0.5 },
+      { key: "b2Prem", label: "Bidder 2 (SIA) CAPEX Premium", unit: "%", min: 0, max: 15, step: 0.5 },
+      { key: "rate", label: "Peak Oil Production Rate", unit: "kbopd", min: 15, max: 160, step: 5 },
+      { key: "oilPrice", label: "Brent Oil Price (Realized)", unit: "$/bbl", min: 45, max: 105, step: 1 },
+      { key: "wacc", label: "Corporate Discount Rate (WACC)", unit: "%", min: 6, max: 15, step: 0.5 },
+      { key: "b1Accel", label: "Bidder 1 Acceleration vs. Split", unit: "Mo", min: 0, max: 14, step: 1 },
+      { key: "b2Accel", label: "Bidder 2 Acceleration vs. Split", unit: "Mo", min: 0, max: 12, step: 1 },
+      { key: "splitVo", label: "Avoided Split Interface VOs", unit: "%", min: 0, max: 15, step: 0.5 }
+    ];
+
+    function buildSimInputs() {
+      const wrap = document.getElementById("simInputsContainer");
+      wrap.innerHTML = SIM_FIELDS.map(f => `
+        <div class="sim-input-row">
+          <div class="sim-input-head">
+            <span>${f.label}</span>
+            <div style="display:flex; align-items:center; gap:5px;">
+              <input type="number" class="num-input b1" id="simNum-${f.key}" value="${state.sim[f.key]}" min="${f.min}" max="${f.max}" step="${f.step}" style="width:62px;" />
+              <span style="font-size:0.72rem; color:var(--text-muted); min-width:34px;">${f.unit}</span>
+            </div>
+          </div>
+          <input type="range" class="r-b1" id="simRng-${f.key}" min="${f.min}" max="${f.max}" step="${f.step}" value="${state.sim[f.key]}" />
+        </div>
+      `).join("");
+
+      SIM_FIELDS.forEach(f => {
+        const rng = document.getElementById(`simRng-${f.key}`);
+        const num = document.getElementById(`simNum-${f.key}`);
+        const sync = val => {
+          const v = parseFloat(val);
+          if (isNaN(v)) return;
+          state.sim[f.key] = v;
+          rng.value = v;
+          num.value = v;
+          renderSimOutputs();
+          renderKPIs();
+          renderMeatQuadrant();
+        };
+        rng.addEventListener("input", e => sync(e.target.value));
+        num.addEventListener("input", e => sync(e.target.value));
+      });
+    }
+
+    function renderSimOutputs() {
+      const npv = computeNpvEconomics();
+      const s = state.sim;
+
+      const banner = document.getElementById("simVerdictBanner");
+      const vTitle = document.getElementById("simVerdictTitle");
+      const vSub = document.getElementById("simVerdictSub");
+      document.getElementById("simBreakeven").textContent = npv.breakevenMo <= 0.05 ? "0.0 Mo (VO-Covered)" : `${npv.breakevenMo.toFixed(1)} Mo`;
+
+      if (npv.b1NetAdv >= 0) {
+        banner.className = "verdict-banner positive";
+        vTitle.textContent = `${state.bidders.b1} Value-Accretive by +$${Math.round(npv.b1NetAdv)}M vs. Split`;
+        vSub.textContent = `Accelerated First-Oil PV (+$${Math.round(npv.b1AccelPv)}M) + avoided interface VOs (+$${Math.round(npv.b3VoCost)}M) outweigh headline CAPEX premium.`;
+      } else {
+        banner.className = "verdict-banner negative";
+        vTitle.textContent = `Split-Package Leads Commercial NPV by $${Math.abs(Math.round(npv.b1NetAdv))}M`;
+        vSub.textContent = `Headline iEPCI™ premium exceeds accelerated cashflow PV and avoided interface VO savings.`;
+      }
+
+      document.getElementById("simKpiGrid").innerHTML = `
+        <div class="sim-kpi-box">
+          <div class="label" style="color:var(--b1)">${state.bidders.b1.split(" ")[0]} Net Value Adv.</div>
+          <div class="val mono" style="color:var(--b1)">${npv.b1NetAdv >= 0 ? "+" : ""}$${Math.round(npv.b1NetAdv)}M</div>
+          <div style="font-size:0.7rem; color:var(--text-muted);">Eff. CAPEX: $${Math.round(npv.b1Capex)}M</div>
+        </div>
+        <div class="sim-kpi-box">
+          <div class="label" style="color:var(--b2)">${state.bidders.b2.split(" ")[0]} Net Value Adv.</div>
+          <div class="val mono" style="color:var(--b2)">${npv.b2NetAdv >= 0 ? "+" : ""}$${Math.round(npv.b2NetAdv)}M</div>
+          <div style="font-size:0.7rem; color:var(--text-muted);">Eff. CAPEX: $${Math.round(npv.b2Capex)}M</div>
+        </div>
+        <div class="sim-kpi-box">
+          <div class="label" style="color:var(--b3)">Split Risk-Adj CAPEX</div>
+          <div class="val mono" style="color:var(--b3)">$${Math.round(npv.b3Capex)}M</div>
+          <div style="font-size:0.7rem; color:var(--text-muted);">Includes +$${Math.round(npv.b3VoCost)}M VO risk</div>
+        </div>
+      `;
+
+      // 42-Month 3-Bidder Gantt
+      const maxM = 42, splitTot = 36;
+      const b1Tot = Math.max(18, splitTot - s.b1Accel);
+      const b2Tot = Math.max(20, splitTot - s.b2Accel);
+      document.getElementById("ganttDeltaLabel").textContent = `${splitTot - b1Tot} Mo Faster First Oil (iEPCI™)`;
+
+      const mkRow = (name, color, tot, segs) => `
+        <div class="gantt-row">
+          <div class="gantt-row-label">
+            <span style="color:${color}">${name}</span>
+            <span class="mono">First Oil: Mo ${tot}</span>
+          </div>
+          <div class="gantt-track">
+            ${segs.map(sg => `<div class="gantt-seg" style="width:${(sg.m / maxM) * 100}%; background:${sg.bg}; ${sg.dark ? "color:#f8fafc;" : ""}">${sg.t} (${sg.m}m)</div>`).join("")}
+          </div>
+        </div>
+      `;
+
+      document.getElementById("ganttRows").innerHTML =
+        mkRow(state.bidders.b1, "var(--b1)", b1Tot, [
+          { t: "iFEED", m: 4, bg: "#67e8f9" },
+          { t: "Subsea 2.0 CTO", m: Math.max(8, b1Tot - 14), bg: "#2dd4bf" },
+          { t: "SURF Fab", m: 5, bg: "#0891b2", dark: true },
+          { t: "Install", m: 5, bg: "#155e75", dark: true }
+        ]) +
+        mkRow(state.bidders.b2, "var(--b2)", b2Tot, [
+          { t: "FEED/JV", m: 5, bg: "#fcd34d" },
+          { t: "SPS / Trees", m: Math.max(9, b2Tot - 16), bg: "#f59e0b" },
+          { t: "SURF Fab", m: 6, bg: "#d97706", dark: true },
+          { t: "Install", m: 5, bg: "#92400e", dark: true }
+        ]) +
+        mkRow(state.bidders.b3, "var(--b3)", splitTot, [
+          { t: "Multi-ITT", m: 7, bg: "#d8b4fe" },
+          { t: "Split SPS", m: 14, bg: "#a78bfa" },
+          { t: "Interface/SURF", m: 8, bg: "#7e22ce", dark: true },
+          { t: "Install", m: 7, bg: "#581c87", dark: true }
+        ]);
+    }
+
+    /* =========================================================================
+       8. RENDER: TAB 3 INTEL & HEATMAP
+       ========================================================================= */
+    function renderIntel() {
+      const basins = ["All", ...BASIN_INTEL.map(b => b.basin)];
+      const fBar = document.getElementById("basinFilterBar");
+      fBar.innerHTML = "";
+      basins.forEach(b => {
+        const btn = document.createElement("button");
+        btn.className = `preset-pill ${state.activeBasin === b ? "active" : ""}`;
+        btn.style.padding = "5px 12px";
+        btn.textContent = b;
+        btn.addEventListener("click", () => { state.activeBasin = b; renderIntel(); });
+        fBar.appendChild(btn);
+      });
+
+      const list = state.activeBasin === "All" ? BASIN_INTEL : BASIN_INTEL.filter(x => x.basin === state.activeBasin);
+      document.getElementById("basinCardsGrid").innerHTML = list.map(b => `
+        <article class="basin-card">
+          <div class="basin-card-top">
+            <span class="basin-tag">${b.basin}</span>
+            <span class="winner-pill ${b.winner}">${b.winnerText}</span>
+          </div>
+          <h3 style="font-size:0.9rem; font-weight:700;">${b.title}</h3>
+          <p style="font-size:0.78rem; color:var(--text-secondary);">${b.summary}</p>
+          <div style="font-size:0.74rem; color:var(--warn); background:rgba(245,158,11,0.08); border-left:2px solid var(--warn); padding:6px 8px; border-radius:0 4px 4px 0;">
+            <strong>Dec 2026 Watchpoint:</strong> ${b.watchpoint}
+          </div>
+        </article>
+      `).join("");
+
+      document.getElementById("thB1").textContent = state.bidders.b1;
+      document.getElementById("thB2").textContent = state.bidders.b2;
+      document.getElementById("thB3").textContent = state.bidders.b3;
+
+      const tbody = document.getElementById("heatmapBody");
+      tbody.innerHTML = HEATMAP_ROWS.map((r, i) => `
+        <tr class="clickable-row" data-hidx="${i}">
+          <td style="font-weight:700; color:var(--text-primary);">${r.dim}</td>
+          <td>${r.b1}</td>
+          <td>${r.b2}</td>
+          <td>${r.b3}</td>
+        </tr>
+      `).join("");
+
+      tbody.querySelectorAll(".clickable-row").forEach(tr => {
+        tr.addEventListener("click", () => {
+          const r = HEATMAP_ROWS[parseInt(tr.dataset.hidx, 10)];
+          document.getElementById("mitigationDrawer").innerHTML = `
+            <strong style="color:var(--b1);">Contracting Mitigation — ${r.dim}:</strong> ${r.mitigation}
+          `;
+        });
+      });
+    }
+
+    /* =========================================================================
+       9. RENDER: TAB 4 PLAYBOOK & NOTES
+       ========================================================================= */
+    function renderPlaybook() {
+      const items = PLAYBOOK[state.playbookMode];
+      const isA = state.playbookMode === "modeA";
+      document.getElementById("btnModeA").className = `role-btn ${isA ? "active mode-a" : ""}`;
+      document.getElementById("btnModeB").className = `role-btn ${!isA ? "active mode-b" : ""}`;
+      document.getElementById("playbookTitle").textContent = isA ? "Actionable BD Win-Themes (Bidding AS / WITH TechnipFMC)" : "Red-Team Clarification Traps (Countering TechnipFMC)";
+
+      const done = items.filter(x => state.checkedPlays[x.id]).length;
+      document.getElementById("playbookProgress").textContent = `${done} / ${items.length} Ready`;
+      document.getElementById("playbookBar").style.width = `${(done / items.length) * 100}%`;
+
+      const wrap = document.getElementById("playbookCards");
+      wrap.innerHTML = items.map(it => {
+        const chk = !!state.checkedPlays[it.id];
+        return `
+          <div class="play-card ${chk ? "checked" : ""}">
+            <input type="checkbox" class="play-check" data-pid="${it.id}" ${chk ? "checked" : ""} />
+            <div>
+              <span class="sev-badge ${it.sev}" style="margin:0 0 4px;">${it.tag}</span>
+              <h4 style="font-size:0.86rem; font-weight:700; margin-bottom:3px;">${it.title}</h4>
+              <p style="font-size:0.77rem; color:var(--text-secondary);">${it.body}</p>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      wrap.querySelectorAll(".play-check").forEach(cb => {
+        cb.addEventListener("change", e => {
+          state.checkedPlays[e.target.dataset.pid] = e.target.checked;
+          renderPlaybook();
+        });
+      });
+
+      const nList = document.getElementById("notesList");
+      nList.innerHTML = state.notes.length === 0
+        ? `<div style="font-size:0.76rem; color:var(--text-muted); text-align:center; padding:14px;">No custom notes yet.</div>`
+        : state.notes.map(n => `
+          <div class="note-item">
+            <div style="display:flex; justify-content:space-between; font-weight:700; color:var(--b1); margin-bottom:3px;">
+              <span>${n.title}</span>
+              <button class="del-crit-btn" data-ndel="${n.id}">✕</button>
+            </div>
+            <div style="color:var(--text-secondary);">${n.body}</div>
+          </div>
+        `).join("");
+
+      nList.querySelectorAll("[data-ndel]").forEach(b => {
+        b.addEventListener("click", () => {
+          state.notes = state.notes.filter(x => x.id !== parseInt(b.dataset.ndel, 10));
+          saveNotes();
+          renderPlaybook();
+        });
+      });
+    }
+
+    /* =========================================================================
+       10. SAVED CASES MODAL, CSV EXPORT & MARKDOWN BRIEF EXPORT
+       ========================================================================= */
+    function renderSavedCasesModal() {
+      const list = loadSavedCases();
+      document.getElementById("savedCount").textContent = list.length;
+      const el = document.getElementById("savedCasesList");
+      if (list.length === 0) {
+        el.innerHTML = `<div style="font-size:0.78rem; color:var(--text-muted); text-align:center; padding:16px;">No saved cases yet. Save your current tender setup above.</div>`;
+        return;
+      }
+      el.innerHTML = list.map((c, i) => `
+        <div class="saved-case-row">
+          <div>
+            <div style="font-size:0.82rem; font-weight:700;">${c.name}</div>
+            <div style="font-size:0.7rem; color:var(--text-muted);">${c.date}</div>
+          </div>
+          <div style="display:flex; gap:5px;">
+            <button class="btn btn-sm" data-cload="${i}">Load</button>
+            <button class="btn btn-sm" data-cghost="${i}">Set Ghost</button>
+            <button class="btn btn-sm btn-ghost" data-cdel="${i}">✕</button>
+          </div>
+        </div>
+      `).join("");
+
+      el.querySelectorAll("[data-cload]").forEach(b => b.addEventListener("click", () => {
+        const snap = list[parseInt(b.dataset.cload, 10)].data;
+        Object.assign(state, JSON.parse(JSON.stringify(snap)));
+        document.getElementById("nameB1").value = state.bidders.b1;
+        document.getElementById("nameB2").value = state.bidders.b2;
+        document.getElementById("nameB3").value = state.bidders.b3;
+        buildSimInputs();
+        renderAll();
+        document.getElementById("casesModal").classList.remove("open");
+        showToast("Saved case loaded");
+      }));
+
+      el.querySelectorAll("[data-cghost]").forEach(b => b.addEventListener("click", () => {
+        const snap = list[parseInt(b.dataset.cghost, 10)].data;
+        state.ghostScores = {
+          b1: snap.criteria.map(c => c.scores.b1),
+          b2: snap.criteria.map(c => c.scores.b2),
+          b3: snap.criteria.map(c => c.scores.b3)
+        };
+        state.showGhost = true;
+        document.getElementById("chkGhost").checked = true;
+        renderRadar();
+        document.getElementById("casesModal").classList.remove("open");
+        showToast("Ghost Baseline updated on Radar");
+      }));
+
+      el.querySelectorAll("[data-cdel]").forEach(b => b.addEventListener("click", () => {
+        list.splice(parseInt(b.dataset.cdel, 10), 1);
+        saveCasesList(list);
+        renderSavedCasesModal();
+      }));
+    }
+
+    function downloadFile(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click();
+      document.body.removeChild(a); URL.revokeObjectURL(url);
+    }
+
+    function exportCSV() {
+      const { normW, totals, meat, npv } = computeAllScores();
+      const esc = v => `"${String(v).replace(/"/g, '""')}"`;
+      const rows = [
+        ["Subsea Tender War-Room v2 (Dec 2026)", "", "", "", ""],
+        ["Criterion", "Weight (%)", state.bidders.b1, state.bidders.b2, state.bidders.b3]
+      ];
+      state.criteria.forEach((c, i) => {
+        rows.push([c.name, normW[i].toFixed(1), getEffectiveScore(c, "b1").toFixed(1), getEffectiveScore(c, "b2").toFixed(1), getEffectiveScore(c, "b3").toFixed(1)]);
+      });
+      rows.push(["WEIGHTED TECH SCORE (/100)", "100.0", totals.b1.toFixed(1), totals.b2.toFixed(1), totals.b3.toFixed(1)]);
+      rows.push([`MEAT COMBINED SCORE (${state.meatTechPct}% Tech)`, "", meat.b1.toFixed(1), meat.b2.toFixed(1), meat.b3.toFixed(1)]);
+      rows.push(["NET NPV ADVANTAGE VS SPLIT ($M)", "", Math.round(npv.b1NetAdv), Math.round(npv.b2NetAdv), 0]);
+      const activeKOs = KNOCKOUT_FLAGS.filter(f => state.knockouts[f.id]).map(f => f.label).join("; ");
+      rows.push(["ACTIVE KNOCK-OUT FLAGS", activeKOs || "None", "", "", ""]);
+
+      downloadFile("Subsea_Tender_WarRoom_v2_2026.csv", rows.map(r => r.map(esc).join(",")).join("\n"), "text/csv;charset=utf-8;");
+      showToast("Excel-ready CSV exported");
+    }
+
+    function exportMarkdown() {
+      const { normW, totals, meat, npv } = computeAllScores();
+      const activeKOs = KNOCKOUT_FLAGS.filter(f => state.knockouts[f.id]);
+      let md = `# Subsea Tender War-Room v2: Executive Bid / No-Bid Brief (Dec 2026)\n\n`;
+      md += `**Gate Decision:** ${document.getElementById("kpiGateBadge").textContent}\n`;
+      md += `**Rationale:** ${document.getElementById("kpiGateRationale").textContent}\n`;
+      md += `**Active Hard Gate Knock-Outs:** ${activeKOs.length ? activeKOs.map(f => f.label).join(", ") : "None"}\n\n`;
+      md += `## 1. Scorecard & MEAT Summary (${state.meatTechPct}% Tech / ${100 - state.meatTechPct}% Comm)\n`;
+      md += `- **${state.bidders.b1}:** Tech ${totals.b1.toFixed(1)}/100 | MEAT ${meat.b1.toFixed(1)} | NPV Adv: +$${Math.round(npv.b1NetAdv)}M\n`;
+      md += `- **${state.bidders.b2}:** Tech ${totals.b2.toFixed(1)}/100 | MEAT ${meat.b2.toFixed(1)} | NPV Adv: +$${Math.round(npv.b2NetAdv)}M\n`;
+      md += `- **${state.bidders.b3}:** Tech ${totals.b3.toFixed(1)}/100 | MEAT ${meat.b3.toFixed(1)} | Risk-Adj CAPEX: $${Math.round(npv.b3Capex)}M\n\n`;
+      md += `| Criterion | Weight | ${state.bidders.b1} | ${state.bidders.b2} | ${state.bidders.b3} |\n| :--- | :---: | :---: | :---: | :---: |\n`;
+      state.criteria.forEach((c, i) => {
+        md += `| ${c.name} | ${normW[i].toFixed(1)}% | ${getEffectiveScore(c, "b1").toFixed(1)} | ${getEffectiveScore(c, "b2").toFixed(1)} | ${getEffectiveScore(c, "b3").toFixed(1)} |\n`;
+      });
+      md += `\n## 2. Custom Clarification Notes\n`;
+      state.notes.forEach(n => { md += `- **${n.title}:** ${n.body}\n`; });
+      downloadFile("Subsea_Tender_WarRoom_Brief_Dec2026.md", md, "text/markdown;charset=utf-8;");
+      showToast("Executive Brief (.md) downloaded");
+    }
+
+    /* =========================================================================
+       11. MASTER RENDER & INIT
+       ========================================================================= */
+    function renderAll() {
+      renderPresetsAndUtility();
+      renderMatrix();
+      renderKPIs();
+      renderVisuals();
+      renderSimOutputs();
+      renderIntel();
+      renderPlaybook();
+    }
+
+    function init() {
+      // Tabs
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+          document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+          btn.classList.add("active");
+          document.getElementById(btn.dataset.tab).classList.add("active");
+        });
+      });
+
+      // Inline editable bidder names
+      [["nameB1", "b1"], ["nameB2", "b2"], ["nameB3", "b3"]].forEach(([id, k]) => {
+        document.getElementById(id).addEventListener("input", e => {
+          state.bidders[k] = e.target.value.trim() || `Bidder ${k.slice(1)}`;
+          renderMatrix();
+          renderKPIs();
+          renderVisuals();
+          renderSimOutputs();
+          renderIntel();
+        });
+      });
+
+      // Clear Knock-Outs
+      document.getElementById("btnClearKo").addEventListener("click", () => {
+        state.knockouts = {};
+        renderPresetsAndUtility();
+        renderKPIs();
+      });
+
+      // Ghost Baseline & MEAT Split
+      document.getElementById("chkGhost").addEventListener("change", e => {
+        state.showGhost = e.target.checked;
+        renderRadar();
+      });
+      document.getElementById("meatSplitSlider").addEventListener("input", e => {
+        state.meatTechPct = parseInt(e.target.value, 10);
+        document.getElementById("meatSplitLabel").textContent = `${state.meatTechPct}% Tech / ${100 - state.meatTechPct}% Comm`;
+        renderKPIs();
+        renderMeatQuadrant();
+      });
+
+      // Add Custom Criterion
+      document.getElementById("btnToggleAddCrit").addEventListener("click", () => {
+        document.getElementById("addCritForm").classList.toggle("open");
+      });
+      document.getElementById("btnCancelCrit").addEventListener("click", () => {
+        document.getElementById("addCritForm").classList.remove("open");
+      });
+      document.getElementById("btnSaveCrit").addEventListener("click", () => {
+        const name = document.getElementById("newCritName").value.trim();
+        if (!name) return showToast("Enter a criterion name");
+        const w = parseFloat(document.getElementById("newCritW").value) || 10;
+        const b1 = parseFloat(document.getElementById("newCritB1").value) || 7;
+        const b2 = parseFloat(document.getElementById("newCritB2").value) || 7;
+        const b3 = parseFloat(document.getElementById("newCritB3").value) || 7;
+        state.criteria.push({
+          id: "cust_" + Date.now(), custom: true,
+          short: [name.slice(0, 10), name.slice(10, 20)].filter(Boolean),
+          label: name.slice(0, 16), name: `${state.criteria.length + 1}. ${name}`,
+          intel: "Custom tender-specific criterion added by evaluation team.",
+          weight: w, locked: false, scores: { b1, b2, b3 }
+        });
+        document.getElementById("newCritName").value = "";
+        document.getElementById("addCritForm").classList.remove("open");
+        renderAll();
+        showToast("Custom criterion added");
+      });
+
+      // Top Toolbar Actions
+      document.getElementById("btnReset").addEventListener("click", () => {
+        const sc = SCENARIOS.find(s => s.id === state.activeScenarioId) || defaultScenario;
+        state.criteria = cloneCriteria(sc);
+        state.knockouts = {};
+        state.stressMode = "base";
+        renderAll();
+        showToast("Reset to active scenario baseline");
+      });
+      document.getElementById("btnExportCsv").addEventListener("click", exportCSV);
+      document.getElementById("btnExportMd").addEventListener("click", exportMarkdown);
+      document.getElementById("btnPrint").addEventListener("click", () => window.print());
+
+      // Saved Cases Modal
+      document.getElementById("btnSavedCases").addEventListener("click", () => {
+        renderSavedCasesModal();
+        document.getElementById("casesModal").classList.add("open");
+      });
+      document.getElementById("btnCloseModal").addEventListener("click", () => {
+        document.getElementById("casesModal").classList.remove("open");
+      });
+      document.getElementById("btnSaveCase").addEventListener("click", () => {
+        const name = document.getElementById("saveCaseName").value.trim() || `Case ${new Date().toLocaleTimeString()}`;
+        const list = loadSavedCases();
+        list.unshift({ name, date: new Date().toLocaleString(), data: JSON.parse(JSON.stringify(state)) });
+        saveCasesList(list);
+        document.getElementById("saveCaseName").value = "";
+        renderSavedCasesModal();
+        showToast(`Saved "${name}"`);
+      });
+
+      // Playbook & Notes
+      document.getElementById("btnModeA").addEventListener("click", () => { state.playbookMode = "modeA"; renderPlaybook(); });
+      document.getElementById("btnModeB").addEventListener("click", () => { state.playbookMode = "modeB"; renderPlaybook(); });
+      document.getElementById("btnAddNote").addEventListener("click", () => {
+        const title = document.getElementById("noteTitle").value.trim();
+        const body = document.getElementById("noteBody").value.trim();
+        if (!title || !body) return showToast("Enter both topic and note");
+        state.notes.unshift({ id: Date.now(), title, body });
+        saveNotes();
+        document.getElementById("noteTitle").value = "";
+        document.getElementById("noteBody").value = "";
+        renderPlaybook();
+        showToast("Note saved to localStorage");
+      });
+
+      document.getElementById("savedCount").textContent = loadSavedCases().length;
+      buildSimInputs();
+      renderAll();
+    }
+
+    window.addEventListener("DOMContentLoaded", init);
+  </script>
+</body>
+</html>
