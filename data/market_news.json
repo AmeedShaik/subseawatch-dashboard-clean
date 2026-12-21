@@ -33,9 +33,47 @@
    {
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91V1Jna2tVaWRqdnZqai1kZlI4MGlYdFo3X3ZQY1JvLTBMbnVpMnZ6eEVRMzZJXzhUOGtLZFZ1SEl4cGE3aHNuVzZvQ2kyYjFQVjltTVdtZDZ5TjZOOVhvTUJYdUM?oc=5",
     "source": "아시아경제"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBibUR3bXBmLVp6WXRFdkpNcllGbExBSXd0S0FqelRwRXBnem1ZSEItazRmSEIwX21iRWhFeVZuR1FFcDd5TTRJU2dKTjBwNkxnaGEteVA3eGs?oc=5",
+    "source": "파이낸셜뉴스"
    }
   ],
-  "n_sources": 2
+  "n_sources": 3
+ },
+ {
+  "title": "Mubadala Energy Takes Final Investment Decision as Operator of Tangkulo Deepwater Gas Development in Indonesia, with First Gas Targeted for Early 2029 - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMm9idW54YlFYVGxEQmR5WjFGaXY0eFVWMGxVTThPdjlwMWc2QjNVLVhyM2YzUUZKUEhKSnRPekd1Ymk1UVdNYmtyMnVscVUwWTVyN1hNdnloVVJnWmUwUkQ4dUNYSGpmSktQMXlUaFlseDBVbFVTV3ZYaTJnNUdaVmhkaFRVOFdSLTR3R0pTRUdyLXhBWXRnc0Fsaw?oc=5",
+  "date": "2026-12-21",
+  "source": "Yahoo Finance",
+  "id": "9e8d1d6b7711",
+  "cat": "FID / Project",
+  "cos": [],
+  "region": "Middle East and Asia Pacific",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMm9idW54YlFYVGxEQmR5WjFGaXY0eFVWMGxVTThPdjlwMWc2QjNVLVhyM2YzUUZKUEhKSnRPekd1Ymk1UVdNYmtyMnVscVUwWTVyN1hNdnloVVJnWmUwUkQ4dUNYSGpmSktQMXlUaFlseDBVbFVTV3ZYaTJnNUdaVmhkaFRVOFdSLTR3R0pTRUdyLXhBWXRnc0Fsaw?oc=5",
+    "source": "Yahoo Finance"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Middle East Business: Mubadala Energy targets 2029 gas production at Indonesia deepwater project - Gulf Daily News (Bahrain)",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xU3Y2QTVWZW5WZWpjczg5REtGbnp6dnI2b185c3o1VFhBR09paEpGWE1aUmVOUFF1VF9kM3l1LWpGNGRmZWwwNXJ6TGR4TGw2NDVz?oc=5",
+  "date": "2026-12-21",
+  "source": "Gulf Daily News (Bahrain)",
+  "id": "56489386e122",
+  "cat": "Market / Outlook",
+  "cos": [],
+  "region": "Middle East and Asia Pacific",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xU3Y2QTVWZW5WZWpjczg5REtGbnp6dnI2b185c3o1VFhBR09paEpGWE1aUmVOUFF1VF9kM3l1LWpGNGRmZWwwNXJ6TGR4TGw2NDVz?oc=5",
+    "source": "Gulf Daily News (Bahrain)"
+   }
+  ],
+  "n_sources": 1
  },
  {
   "title": "BP Reshaping Upstream Portfolio Around Higher Returns, Deepwater Growth - JPT Homepage",
@@ -2056,8 +2094,8 @@
   "id": "d071cf4980fb",
   "cat": "Contract",
   "cos": [
-   "SLB / OneSubsea",
-   "ExxonMobil"
+   "ExxonMobil",
+   "SLB / OneSubsea"
   ],
   "region": "Brazil / Deepwater Americas",
   "sources": [
