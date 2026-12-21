@@ -197,7 +197,13 @@ def render_all(output_dir=None, items=None, scrape=False):
                 html = scorecards.inject_bid(html, items, stamp)
         except Exception as exc:
             log.warning("Live panel for %s failed (%s) - publishing report without it", label, exc)
-        html = inject_nav(html, key, note=("WORKING TOOL · YOUR INPUTS, NOT LIVE DATA" if key == "warroom" else "REPORT: STATIC · LIVE PANELS: " + stamp))
+        if key == "warroom":                                  # v2.18: live War-Room panels
+            try:
+                import warroom_live
+                html = warroom_live.inject(html, items, stamp)
+            except Exception as exc:
+                log.warning("War-Room live data failed (%s) - publishing the page without it", exc)
+        html = inject_nav(html, key, note=("WORKING TOOL · LIVE PANELS " + stamp if key == "warroom" else "REPORT: STATIC · LIVE PANELS: " + stamp))
         import sw_skin                      # v2.7: analytics design
         html = sw_skin.skin(html)
         out = os.path.join(output_dir, href)
