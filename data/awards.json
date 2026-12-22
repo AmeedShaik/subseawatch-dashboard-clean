@@ -501,6 +501,32 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
+    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
+    "region": "Global",
+    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.65,
+    "scope_type": "EPCI",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
     "project": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network",
     "region": "Global",
     "scope": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network - Inspenet",
@@ -570,32 +596,6 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1J0Zk9TRnNhdDEzTDdhbVVXbGVNR0J4RWZ2d0RCWWlFSmFJVWc3TVFnek10b3k5ZFFTSjduZkF0UWM3VTBpbUZKTW5NMV8zeTg4NVRYLVpXZ0hXYnM2VTN4X2p1N0RybUNSQ01VRkdmLUtXSnU0b0J3RlkzOElZWHBqcUtEeHJUcXJxZkY0dw?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
-    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
-    "region": "Global",
-    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "corporate",
-    "confidence": 0.5,
-    "scope_type": "Other",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": true,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
@@ -840,38 +840,30 @@
     "n_sources": 1
   },
   {
-    "date": "2026-11-07",
+    "date": "2026-11-06",
     "co": "SLB",
     "operator": "bp",
-    "project": "Aker BP awards OneSubsea Lyra field subsea systems contract",
-    "region": "Middle East",
-    "scope": "Aker BP awards OneSubsea Lyra field subsea systems contract - Oil & Gas Middle East",
+    "project": "SLB OneSubsea awarded Aker BP contract for Lyra subsea systems and umbilicals",
+    "region": "Global",
+    "scope": "SLB OneSubsea awarded Aker BP contract for Lyra subsea systems and umbilicals - World Oil",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVnZUZXRhb25GSXRUTDVIbkdoSDZfOFJFQUJsT2hIbk1qcHVGS1ZON0ZLZkJsSjB5ZHdibHBpaUt4T1g0WHhWLUFhd1dXMjhJUm12RVlQbzFyWUZmX3pKbnZGQXdyU1k5MFBwZVFSYnN5RWN5SHdjOE93?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEFmLUZoUFNCTnU1Wm9PR0gzcWg4VkRwRXQ4R2JKU0ItZ1h5R0QwOTI2c2dCQV9hUDRITVJVdGM1S2s4OFN0Yl9RUjlBa2V3N0lPLW9xU2JucEEtUzBZS19rbjdiV1RsM1V5WTM1QXJFSm1sb0hhSFM0b3k1d3Y1VHh2UlFmRVVTSmdYcTVkcUlTNE9DVlE0ODdncUFLR3BJLTJyM3hqby1wYWp4STlXUGFIdzNSLWkwcmc?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "award",
-    "confidence": 0.99,
-    "scope_type": "SPS",
+    "confidence": 0.9,
+    "scope_type": "Umbilicals",
     "value_usd_m": null,
     "quarter": "2026-Q4",
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVnZUZXRhb25GSXRUTDVIbkdoSDZfOFJFQUJsT2hIbk1qcHVGS1ZON0ZLZkJsSjB5ZHdibHBpaUt4T1g0WHhWLUFhd1dXMjhJUm12RVlQbzFyWUZmX3pKbnZGQXdyU1k5MFBwZVFSYnN5RWN5SHdjOE93?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
-      },
-      {
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEFmLUZoUFNCTnU1Wm9PR0gzcWg4VkRwRXQ4R2JKU0ItZ1h5R0QwOTI2c2dCQV9hUDRITVJVdGM1S2s4OFN0Yl9RUjlBa2V3N0lPLW9xU2JucEEtUzBZS19rbjdiV1RsM1V5WTM1QXJFSm1sb0hhSFM0b3k1d3Y1VHh2UlFmRVVTSmdYcTVkcUlTNE9DVlE0ODdncUFLR3BJLTJyM3hqby1wYWp4STlXUGFIdzNSLWkwcmc?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3JJbXlqVGNTLXBxdWFkTmYzNWZXWTV2eFJhU0JmajN0UkwwZHVXdWdjczg3RmhQekIxOVB0aXk4VjJwaFU1SzlCWm4tYWpVQnFYdWc2X3RlMzFLTEtXWUd6Ylp5Z1UwUGhnVTVPQVBsMG1fTUdmY3p6UzJTY3RkaVhEMjdPTk11eE13?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       }
     ],
-    "n_sources": 3
+    "n_sources": 1
   },
   {
     "date": "2026-11-05",
@@ -898,6 +890,40 @@
       }
     ],
     "n_sources": 1
+  },
+  {
+    "date": "2026-11-05",
+    "co": "SLB",
+    "operator": "—",
+    "project": "Lyra field: OneSubsea wins contract",
+    "region": "Middle East",
+    "scope": "Lyra field: OneSubsea wins contract - Oil & Gas Middle East",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVnZUZXRhb25GSXRUTDVIbkdoSDZfOFJFQUJsT2hIbk1qcHVGS1ZON0ZLZkJsSjB5ZHdibHBpaUt4T1g0WHhWLUFhd1dXMjhJUm12RVlQbzFyWUZmX3pKbnZGQXdyU1k5MFBwZVFSYnN5RWN5SHdjOE93?oc=5",
+    "source": "SLB Newsroom (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.85,
+    "scope_type": "SPS",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVnZUZXRhb25GSXRUTDVIbkdoSDZfOFJFQUJsT2hIbk1qcHVGS1ZON0ZLZkJsSjB5ZHdibHBpaUt4T1g0WHhWLUFhd1dXMjhJUm12RVlQbzFyWUZmX3pKbnZGQXdyU1k5MFBwZVFSYnN5RWN5SHdjOE93?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEFmLUZoUFNCTnU1Wm9PR0gzcWg4VkRwRXQ4R2JKU0ItZ1h5R0QwOTI2c2dCQV9hUDRITVJVdGM1S2s4OFN0Yl9RUjlBa2V3N0lPLW9xU2JucEEtUzBZS19rbjdiV1RsM1V5WTM1QXJFSm1sb0hhSFM0b3k1d3Y1VHh2UlFmRVVTSmdYcTVkcUlTNE9DVlE0ODdncUFLR3BJLTJyM3hqby1wYWp4STlXUGFIdzNSLWkwcmc?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3JJbXlqVGNTLXBxdWFkTmYzNWZXWTV2eFJhU0JmajN0UkwwZHVXdWdjczg3RmhQekIxOVB0aXk4VjJwaFU1SzlCWm4tYWpVQnFYdWc2X3RlMzFLTEtXWUd6Ylp5Z1UwUGhnVTVPQVBsMG1fTUdmY3p6UzJTY3RkaVhEMjdPTk11eE13?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
+      }
+    ],
+    "n_sources": 3
   },
   {
     "date": "2026-11-05",
@@ -4765,13 +4791,13 @@
     "date": "2025-09-23",
     "co": "FTI",
     "operator": "Petrobras",
-    "project": "TechnipFMC wins Petrobras contract for subsea production systems in Brazil",
+    "project": "TechnipFMC secures subsea production systems contract from Petrobras",
     "region": "Brazil",
-    "scope": "TechnipFMC wins Petrobras contract for subsea production systems in Brazil - World Oil",
+    "scope": "TechnipFMC secures subsea production systems contract from Petrobras - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbll4bkhKZ3lhZW02NnV4bkZaUWZZZllLOC1JTUEzSUQ1ZEJXYVNmVmJkcXFHWGJQOWlZaFYxdW82NmFjaERiR0ZTZjBhSjN5Wi1ZS1BOaFItcU1semRKS3NycG9YckYtVFNCazR1Tnhsay1YNHFqNTltQjllN0FiTDhfZV9TeVlranVmMmFOZ1EzU2sxMmFvOG9neS1pZmFXb09ER2pxMjNYR1cyMnBEeTFLR1VmQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRnotQ2tobmh5Y0dqWVp6U29EX3I3bU5fV3JIN0tKNjc5cUVaUTZ3MExXTHNpeWxyY0lHTFg3eFlybTQtQVJDOF92MVVHekxqSXNfMHVqR3Y1bzZBUnQ2Vi1nLUd4a0cxYjVyWkdJLW0xR0lRaS1wOS1vLUppd25DdlN1S1ZvRlNUUmdheHJsaDQ3T2Fy?oc=5",
     "source": "TechnipFMC (Google News RSS)",
     "kind": "award",
     "confidence": 0.9,
@@ -4781,7 +4807,7 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbll4bkhKZ3lhZW02NnV4bkZaUWZZZllLOC1JTUEzSUQ1ZEJXYVNmVmJkcXFHWGJQOWlZaFYxdW82NmFjaERiR0ZTZjBhSjN5Wi1ZS1BOaFItcU1semRKS3NycG9YckYtVFNCazR1Tnhsay1YNHFqNTltQjllN0FiTDhfZV9TeVlranVmMmFOZ1EzU2sxMmFvOG9neS1pZmFXb09ER2pxMjNYR1cyMnBEeTFLR1VmQQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRnotQ2tobmh5Y0dqWVp6U29EX3I3bU5fV3JIN0tKNjc5cUVaUTZ3MExXTHNpeWxyY0lHTFg3eFlybTQtQVJDOF92MVVHekxqSXNfMHVqR3Y1bzZBUnQ2Vi1nLUd4a0cxYjVyWkdJLW0xR0lRaS1wOS1vLUppd25DdlN1S1ZvRlNUUmdheHJsaDQ3T2Fy?oc=5",
         "source": "TechnipFMC (Google News RSS)"
       }
     ],
