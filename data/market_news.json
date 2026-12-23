@@ -306,9 +306,13 @@
    {
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1psVUwwQW1WNTNGVXctVTl3ay1SVHJWcEhULVlKNUhLUXpIWHlCbVBPZ0FsdFBINFdkZzVYSnJ2QU5sT253VmJjUlJmbnZCWEdYUE1SWGI0YTFJMzJPYlNuVTZ2alZnSkVMNkJqY1EzT0tYR1MzX2JBcGRGQTRsZmhIMVB5aUF5amFWb2dUMHVZQ3hT?oc=5",
     "source": "Business Post Nigeria"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HSWpOdXI0QjB1eGRVVzZXSnJIMEo5WGxlalYwS2I2eUVzVEhpdHJ0cjVKU2FFRXR6VjUzWE55VjBCdjd1YmpUSTRxakFGSlctT3NTUlk2d2I5MHhfSG9xMjFCX0xpVGdpYVQ0eU1xLUdxeUpE?oc=5",
+    "source": "Punch Newspapers"
    }
   ],
-  "n_sources": 2
+  "n_sources": 3
  },
  {
   "title": "NNPC, Partners Approve $2.5 Billion Floating LNG Project Offshore Akwa Ibom - Investors King",
@@ -586,6 +590,98 @@
    {
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQU2hSVDZ0bWFhSmNBVmpmY1NaRjZPWklSakVWV3lRUTRObzJ3U2dyY1NLR0xkcGFYaXpzUWw1UGtZTmE3TC1CejFxS2dLeElfTTJVX0lWTWFUZnVJVDJrYU04SE16MWpHWjhUZ3Byd1JldkhPRlJSekdVbWI3V0ZUV0VQV0VYaVJJNWQ4Z1Rva1pxcTcxUjFuN1BIVzM2WDRQeFhBczUxbFBOeV85WWZsRkdiN0VoYXp0SThDclMzMGpSYmg3WmtTYXBTYWs3MXA1NVMwS2VRRzhkczZqY2o4?oc=5",
     "source": "Upstream Online"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Yinson wins auction to build, operate Albacora FPSO for Petrobras - Offshore Magazine",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeXAzUWp3TUhzcC1DR3hlQzlZd2pEZHRvZlF6VkNKWnhsUTZlZkxKUkhsak5GNjZZc19ZUmhiWEtXc2VudVN1b09wQ1k5WDlLZTczc09PWkxxXzdqNk4tOGZKZWhnRTRVb3p2T2NiTlN6MkcxdW05RmFmdjJ4YjUyaFhkQXBVS1lCSzMzRi1TVDY1T2RCXzhCNzlfSFVzUnZGdzh0ZUNSYkFlXzhhbG51ZGlKNmZ0QXlHWkY0dmFXemgzb1ZLelN5clBhU3JqMFM3eW9yTA?oc=5",
+  "date": "2026-12-23",
+  "source": "Offshore Magazine",
+  "id": "26ad5f91bea6",
+  "cat": "Contract",
+  "cos": [
+   "Petrobras"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeXAzUWp3TUhzcC1DR3hlQzlZd2pEZHRvZlF6VkNKWnhsUTZlZkxKUkhsak5GNjZZc19ZUmhiWEtXc2VudVN1b09wQ1k5WDlLZTczc09PWkxxXzdqNk4tOGZKZWhnRTRVb3p2T2NiTlN6MkcxdW05RmFmdjJ4YjUyaFhkQXBVS1lCSzMzRi1TVDY1T2RCXzhCNzlfSFVzUnZGdzh0ZUNSYkFlXzhhbG51ZGlKNmZ0QXlHWkY0dmFXemgzb1ZLelN5clBhU3JqMFM3eW9yTA?oc=5",
+    "source": "Offshore Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "New FPSO deal lands on Yinson Production’s table for Petrobras’ oil field revitalization project - Offshore Energy",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEptTkR5TXdMdU1DTndObHcyS2xFVkJkcmJDbndVaGxTZl9TR1pmWllCRzZjcUpuR0NtOGRISkhxVEZ4SVBPVEtUQXlNb3VOellWdDlaS01veUh6RGJvaDN1YlpYUmxLdEdEdVkydkNqU1gyaTV3TXFJcXFwb1I5MW5DUEJITklMaXhiNWdSTS1CZnlhT2wwT0VNenI3aGFzWDhrTEJjSGZJR1o2bzlWRnZMdUNoWkdtN25aWWdpTklvZXIySzEyWlR4UUtzejlLVlpF?oc=5",
+  "date": "2026-12-23",
+  "source": "Offshore Energy",
+  "id": "ada68da43332",
+  "cat": "Market / Outlook",
+  "cos": [
+   "Petrobras"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEptTkR5TXdMdU1DTndObHcyS2xFVkJkcmJDbndVaGxTZl9TR1pmWllCRzZjcUpuR0NtOGRISkhxVEZ4SVBPVEtUQXlNb3VOellWdDlaS01veUh6RGJvaDN1YlpYUmxLdEdEdVkydkNqU1gyaTV3TXFJcXFwb1I5MW5DUEJITklMaXhiNWdSTS1CZnlhT2wwT0VNenI3aGFzWDhrTEJjSGZJR1o2bzlWRnZMdUNoWkdtN25aWWdpTklvZXIySzEyWlR4UUtzejlLVlpF?oc=5",
+    "source": "Offshore Energy"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Partners take FID on 1.5-million tpy UTM FLNG offshore Nigeria - Oil & Gas Journal",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOazlVb0lJb1NuY3c3eFNZQVhzOHNiVDBsVEduOTc3djhPMWJhal9jbG1NcXk5UWVyQUQ3MThfRVBvNEU3bThKZjdLd01oMnEzcHVERnBCa3hjRlhGMFgxS0R1YmVFSDY4dEVWSGNmWGdMMm1neF9qU0QyUEw1TVN4REtQaGsyZ05BVzlMNENMcjdmY1RTZTVXa28yV0ZMWjJCMV82d3M3R092Yi1vdWdWcTlTZWVrTW5fVmQ4V0tYaE5NQQ?oc=5",
+  "date": "2026-12-23",
+  "source": "Oil & Gas Journal",
+  "id": "846e0b91d713",
+  "cat": "FID / Project",
+  "cos": [],
+  "region": "West Africa",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOazlVb0lJb1NuY3c3eFNZQVhzOHNiVDBsVEduOTc3djhPMWJhal9jbG1NcXk5UWVyQUQ3MThfRVBvNEU3bThKZjdLd01oMnEzcHVERnBCa3hjRlhGMFgxS0R1YmVFSDY4dEVWSGNmWGdMMm1neF9qU0QyUEw1TVN4REtQaGsyZ05BVzlMNENMcjdmY1RTZTVXa28yV0ZMWjJCMV82d3M3R092Yi1vdWdWcTlTZWVrTW5fVmQ4V0tYaE5NQQ?oc=5",
+    "source": "Oil & Gas Journal"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Subsea7 Strikes $260M Deal to Sell Seven Borealis Pipelayer to Allseas - Marine Link",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHZMbTZKUFE4LXhQcVBiaE9PakJvUXlxM1JuQmY2dm5SN2ZoMm5VdFhzMzBoblVwYVJqQkZSd3h2RG1NYWxVT3dnVWtmOEN1NGV0cVJ1MG42ZUU2djVkUmttbjVYNWRiVGNEUENEUTcwc0VvSTItYlp0XzlqcVl1N09MSGlHRVE?oc=5",
+  "date": "2026-12-23",
+  "source": "Marine Link",
+  "id": "1097204850d9",
+  "cat": "Market / Outlook",
+  "cos": [
+   "Subsea7",
+   "Allseas"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHZMbTZKUFE4LXhQcVBiaE9PakJvUXlxM1JuQmY2dm5SN2ZoMm5VdFhzMzBoblVwYVJqQkZSd3h2RG1NYWxVT3dnVWtmOEN1NGV0cVJ1MG42ZUU2djVkUmttbjVYNWRiVGNEUENEUTcwc0VvSTItYlp0XzlqcVl1N09MSGlHRVE?oc=5",
+    "source": "Marine Link"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Nissui to reorganize marine units to target offshore wind, subsea cable contracts - Undercurrent News",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMHVaMms1NFBnQVNKM1hORV9rSEl1Q2MzazVSZmpURnJWSERicTNMazM5SkYxdGI1NUpQbVlmcnRrWGpad3BPbjQ2U2J1cmNmeXlEblE5MUlxQVIxbWJBMHBUeXF0N2hISVE2X3dPc3dETWJ4RFJSdEZIRWFEb3dkQTN3SnR2NU5mZjJrRTIydXNkd0JsNk5mNS0yUzhKR0Vvay1sX1FfZzgxWHFzblAtVmxJVnRPSlBoSmVtelVPc0loWkU?oc=5",
+  "date": "2026-12-23",
+  "source": "Undercurrent News",
+  "id": "2224d3d07cdc",
+  "cat": "Contract",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMHVaMms1NFBnQVNKM1hORV9rSEl1Q2MzazVSZmpURnJWSERicTNMazM5SkYxdGI1NUpQbVlmcnRrWGpad3BPbjQ2U2J1cmNmeXlEblE5MUlxQVIxbWJBMHBUeXF0N2hISVE2X3dPc3dETWJ4RFJSdEZIRWFEb3dkQTN3SnR2NU5mZjJrRTIydXNkd0JsNk5mNS0yUzhKR0Vvay1sX1FfZzgxWHFzblAtVmxJVnRPSlBoSmVtelVPc0loWkU?oc=5",
+    "source": "Undercurrent News"
    }
   ],
   "n_sources": 1
@@ -1426,6 +1522,27 @@
    {
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNndrcGFrRHE5aVRiVFUtRFJJVFdEWklyX0FDNEwtX2xvT0hTeXc0N0N1bGJZeGlUM1VEY0Nsak96ZHU4dGR4ZkhvNnZuRUZtRmJ0RDZzcUY4Q3dUenBWa29QUXdvaElxZlZlR2xzNGxMaURpWVhERHBFdElpa0ZScXJIRzAycE1DTVV6YWdMNXhybkFmSWQ3bmFhWmR5cUo5d3hkaHR3?oc=5",
     "source": "World Oil"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSThyTHJlbFRXY2I1LXBFTWlsV29BNGpVbHI3M08wTGdhajNnSWhLTTV2Mm9zYVhLWlJ3bEd3dEp6Mk5XbWpVUVZPWGs0ZXNIaUNzV3Y5ODkwclVCaUpmYTFXb0NoYnJNLWoxTGFxRnlfNHhtbndWMzJnRm5yX2taRTRUVVJ3bnl1UGcwZ2NFRkZOd2_SAaABQVVfeXFMTVFpdEdvaDVaRUFPb0VsTllwMzJEa3JSS3lTdTJnWW9DVlJDRHZPYVgyaDNwaXhWQ3pGbHVvMW5uVlNvV0pJMEdOTVRETFBNVGF5eERiWUlmaTVwUVpmMGZkamlHelpSRnhvMzJRUDE3TDdHNk1xS3k3RVRXUlNlZkE4TWdMM1E5XzlVZTBJUmlkN1NJX1g2Y2x4SDkwTmczcA?oc=5",
+    "source": "Baird Maritime"
+   }
+  ],
+  "n_sources": 2
+ },
+ {
+  "title": "BW Offshore buys out Macquarie in Barossa FPSO deal - Splash247",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5b09nc01acEVnVW14ZUlOb1RTMU1xc2hTZGJnOG1kVUt5S29yeE5tclhiMlQ0NmV5QnVfem9DUDVUZ2ZJMlEzSUdtOWMxWVJjYzE0MThTMjAzeE9JNTJfY2VCeVV4dTVtcTM2RzZrbXkwMUNrZmFnWkNtNFNfQU0?oc=5",
+  "date": "2026-12-22",
+  "source": "Splash247",
+  "id": "73ddd4691394",
+  "cat": "M&A",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5b09nc01acEVnVW14ZUlOb1RTMU1xc2hTZGJnOG1kVUt5S29yeE5tclhiMlQ0NmV5QnVfem9DUDVUZ2ZJMlEzSUdtOWMxWVJjYzE0MThTMjAzeE9JNTJfY2VCeVV4dTVtcTM2RzZrbXkwMUNrZmFnWkNtNFNfQU0?oc=5",
+    "source": "Splash247"
    }
   ],
   "n_sources": 1
@@ -2200,6 +2317,23 @@
    {
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlk0RjFBUjFVRTctUUF6TnltM0JaT0VjRklOTjRYRDVFRG9DMWE1REtRVUM1YmU4Mm1tdXhvM19janlta0cyeF9QeFhXLXRjTEFsTkRYaFdNNXVqZEYwbmhtSHF0TXpVYW1yY2FyS1FQQlJrSEFFYkxKcnZNSENRaEtia2N5d0poRUVmampld1Q5Rld6Q0JNVXUwUUtpTFJZQXhNbHZMRzlGQVRYYlo4WW8wRl9kRDlwZGg2eg?oc=5",
     "source": "United News of Bangladesh"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "TIMOR GAP assuming operatorship of Chuditch gasfield PSC offshore Timor-Leste - Offshore Magazine",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa1VOSXl1QTNyLWNubXBpU3RYR0MzRG5tTzJyQmhXMm00cVBjeS1xQlRONmdHSHRpelh6Z0ZhNUVIYU9SVmtnOTk2dDRZdzFNTlhPZjhGdURQQnYtck56ZXVDeUJyNGF6QWsxYVlwcm5hcHBEbEY4WUlZc1FXc0k1RDFIMHMxQ2pFaVA3NVNGUDJwT3JSQjQzTXVXSVRlVnJWdGdFUXMyejZBQ0pkdEVYRXoyZnR0RHZnUlpvelFZRWEzQXExTUZxd2hlb2h4MVVTNkZtUTRhdE5VQQ?oc=5",
+  "date": "2026-12-19",
+  "source": "Offshore Magazine",
+  "id": "6c207c9c5d83",
+  "cat": "Vessel / Fleet",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa1VOSXl1QTNyLWNubXBpU3RYR0MzRG5tTzJyQmhXMm00cVBjeS1xQlRONmdHSHRpelh6Z0ZhNUVIYU9SVmtnOTk2dDRZdzFNTlhPZjhGdURQQnYtck56ZXVDeUJyNGF6QWsxYVlwcm5hcHBEbEY4WUlZc1FXc0k1RDFIMHMxQ2pFaVA3NVNGUDJwT3JSQjQzTXVXSVRlVnJWdGdFUXMyejZBQ0pkdEVYRXoyZnR0RHZnUlpvelFZRWEzQXExTUZxd2hlb2h4MVVTNkZtUTRhdE5VQQ?oc=5",
+    "source": "Offshore Magazine"
    }
   ],
   "n_sources": 1
