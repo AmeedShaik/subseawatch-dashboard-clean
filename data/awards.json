@@ -501,32 +501,6 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.65,
-    "scope_type": "EPCI",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network",
     "region": "Global",
     "scope": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network - Inspenet",
@@ -596,6 +570,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1J0Zk9TRnNhdDEzTDdhbVVXbGVNR0J4RWZ2d0RCWWlFSmFJVWc3TVFnek10b3k5ZFFTSjduZkF0UWM3VTBpbUZKTW5NMV8zeTg4NVRYLVpXZ0hXYnM2VTN4X2p1N0RybUNSQ01VRkdmLUtXSnU0b0J3RlkzOElZWHBqcUtEeHJUcXJxZkY0dw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
@@ -1050,6 +1050,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPazhqN3lVSXpQWXp4QkdmTVFKb3pTWVlyYkh6YzBBWk1POE1aVVkwaGFGSkkxQUJIbWJpeTFLOTFaME9aUE5GV213V2lhY3hrdWV6eFZYVlRXbjR3bWo0dHpyY0p0MVJ2cE1GalFsZmwwVzR2MGVYVFVIVk03WjBPeUFtMjVlVHdLX1ZzSzQxOUNNZFVZNmRCSUxVLUo2cUpWY2dqRg?oc=5",
+        "source": "TechnipFMC (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-10-29",
+    "co": "FTI",
+    "operator": "—",
+    "project": "TechnipFMC (FTI) Q3 2026 Earnings Call Transcript",
+    "region": "Global",
+    "scope": "TechnipFMC (FTI) Q3 2026 Earnings Call Transcript - The Motley Fool",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "financial",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWRQdjlFZFVzVnZISVl6Z2VFX2hfMWVTTkxQd04za3NUTGhkTU5EYVhUS0V6MEJYQ1dkVFNPV056Q0hiN3ZvVVZwY01hYl9jZG1nUlNOWVZReXRad25ZU0NiUnBDVGJmcnR1Y08wTk1vd0Y1ZFZaUndybzIxX2VsVkltblU5R2FTYXM5SWFac2J0LXJ0c0pQUm1FZTc5d01OUUJ2NkYyYW5BZw?oc=5",
+    "source": "TechnipFMC (Google News RSS)",
+    "kind": "financial",
+    "confidence": 0.8,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWRQdjlFZFVzVnZISVl6Z2VFX2hfMWVTTkxQd04za3NUTGhkTU5EYVhUS0V6MEJYQ1dkVFNPV056Q0hiN3ZvVVZwY01hYl9jZG1nUlNOWVZReXRad25ZU0NiUnBDVGJmcnR1Y08wTk1vd0Y1ZFZaUndybzIxX2VsVkltblU5R2FTYXM5SWFac2J0LXJ0c0pQUm1FZTc5d01OUUJ2NkYyYW5BZw?oc=5",
         "source": "TechnipFMC (Google News RSS)"
       }
     ],
@@ -4808,6 +4834,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3BxYnBMTV9jS18ycFpfeF9haU5YaVdvcUxhUG40VXhsTllKcWFibjdobmRjREVBaW1VbE1VdVdOUDVKWEJZZ3dlc0FaTmlnOWVqY3ZDZzIxYW9TYUc3aTFGZXlGVktucUI3cS1iN2JIbFpsaDRQdDZSYW5ZOW5fakczOVNaOXNCcWRmUzlIQVBVb3cwaFB0UnBIWWVxc2xGRnlieGEyakl2MjNrcV96MUdMTU1mVXc4Z0xhNVM2WQ?oc=5",
+        "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2025-09-24",
+    "co": "S7",
+    "operator": "—",
+    "project": "Companies ask Brazilian watchdog to block Saipem-Subsea7 merger",
+    "region": "Brazil",
+    "scope": "Companies ask Brazilian watchdog to block Saipem-Subsea7 merger - Upstream Online",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFdDZktCREtfY3pjX29ESjlwVUl3alZkaFRjaXl6S0M3R0ZSVEpIcTNmcU9ybzdWaXRNNVdUYi1jeDQySl9iZjFvOTAwVUFBQjJoczROVkZ0VDctTm9Xakx0R1BrZ3YtMDB5b3hpakVKWWlKMFF6b2Z2X1hBaW1mbkVOaXNGemRBMmpPaE9FT2FYWUxxYzQ2MU4zYVhjRjk2cDdXTjN6aXQzVDVVdjJKb1QyM0w?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "merger",
+    "confidence": 0.75,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2025-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFdDZktCREtfY3pjX29ESjlwVUl3alZkaFRjaXl6S0M3R0ZSVEpIcTNmcU9ybzdWaXRNNVdUYi1jeDQySl9iZjFvOTAwVUFBQjJoczROVkZ0VDctTm9Xakx0R1BrZ3YtMDB5b3hpakVKWWlKMFF6b2Z2X1hBaW1mbkVOaXNGemRBMmpPaE9FT2FYWUxxYzQ2MU4zYVhjRjk2cDdXTjN6aXQzVDVVdjJKb1QyM0w?oc=5",
         "source": "Subsea7 (Google News RSS)"
       }
     ],
