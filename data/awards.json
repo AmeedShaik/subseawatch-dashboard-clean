@@ -501,32 +501,6 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.65,
-    "scope_type": "EPCI",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network",
     "region": "Global",
     "scope": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network - Inspenet",
@@ -605,6 +579,32 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
     "project": "McDermott and Baker Hughes win subsea role at Australian gas megaproject",
     "region": "Asia Pacific",
     "scope": "McDermott and Baker Hughes win subsea role at Australian gas megaproject - Upstream Online",
@@ -633,29 +633,25 @@
     "operator": "—",
     "project": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname",
     "region": "Guyana / Suriname",
-    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Nasdaq",
+    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
     "source": "Saipem (Google News RSS)",
     "kind": "award",
-    "confidence": 0.8,
+    "confidence": 0.75,
     "scope_type": "Services",
     "value_usd_m": null,
     "quarter": "2026-Q4",
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
-        "source": "Saipem (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOakxMN0VWV3AzTnNkQ29wU0hIWm9vNFV3dDdlUFJISGdFbTdSR0NZc2VmZXBCaG52Ujh0bkU4Wm42UVF5MTVoV1A4dnk3clYtdEktYnAwdUxoNjhEdWNWOUZ2WEVFejVpNWlXYnBDbEJfNEpKdWNkelRNd1VoS2sxczNQSHg0REtQaGk1Z3lLTlEtZDVteUZ2M29CQlFJaHF3MUx5Q0tiX004NXREeGJ0WXNaX29KaHgwTEJ6VmdWX2NIQXdWeGE4V2NR?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
         "source": "Saipem (Google News RSS)"
       }
     ],
-    "n_sources": 2
+    "n_sources": 1
   },
   {
     "date": "2026-11-18",
@@ -840,30 +836,30 @@
     "n_sources": 1
   },
   {
-    "date": "2026-11-06",
+    "date": "2026-11-07",
     "co": "SLB",
     "operator": "bp",
-    "project": "SLB OneSubsea awarded Aker BP contract for Lyra subsea systems and umbilicals",
-    "region": "North Sea",
-    "scope": "SLB OneSubsea awarded Aker BP contract for Lyra subsea systems and umbilicals - World Oil",
+    "project": "Aker BP awards OneSubsea Lyra field subsea systems contract",
+    "region": "Middle East",
+    "scope": "Aker BP awards OneSubsea Lyra field subsea systems contract - Oil & Gas Middle East",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEFmLUZoUFNCTnU1Wm9PR0gzcWg4VkRwRXQ4R2JKU0ItZ1h5R0QwOTI2c2dCQV9hUDRITVJVdGM1S2s4OFN0Yl9RUjlBa2V3N0lPLW9xU2JucEEtUzBZS19rbjdiV1RsM1V5WTM1QXJFSm1sb0hhSFM0b3k1d3Y1VHh2UlFmRVVTSmdYcTVkcUlTNE9DVlE0ODdncUFLR3BJLTJyM3hqby1wYWp4STlXUGFIdzNSLWkwcmc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVnZUZXRhb25GSXRUTDVIbkdoSDZfOFJFQUJsT2hIbk1qcHVGS1ZON0ZLZkJsSjB5ZHdibHBpaUt4T1g0WHhWLUFhd1dXMjhJUm12RVlQbzFyWUZmX3pKbnZGQXdyU1k5MFBwZVFSYnN5RWN5SHdjOE93?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "award",
     "confidence": 0.99,
-    "scope_type": "Umbilicals",
+    "scope_type": "SPS",
     "value_usd_m": null,
     "quarter": "2026-Q4",
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEFmLUZoUFNCTnU1Wm9PR0gzcWg4VkRwRXQ4R2JKU0ItZ1h5R0QwOTI2c2dCQV9hUDRITVJVdGM1S2s4OFN0Yl9RUjlBa2V3N0lPLW9xU2JucEEtUzBZS19rbjdiV1RsM1V5WTM1QXJFSm1sb0hhSFM0b3k1d3Y1VHh2UlFmRVVTSmdYcTVkcUlTNE9DVlE0ODdncUFLR3BJLTJyM3hqby1wYWp4STlXUGFIdzNSLWkwcmc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVnZUZXRhb25GSXRUTDVIbkdoSDZfOFJFQUJsT2hIbk1qcHVGS1ZON0ZLZkJsSjB5ZHdibHBpaUt4T1g0WHhWLUFhd1dXMjhJUm12RVlQbzFyWUZmX3pKbnZGQXdyU1k5MFBwZVFSYnN5RWN5SHdjOE93?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       },
       {
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVnZUZXRhb25GSXRUTDVIbkdoSDZfOFJFQUJsT2hIbk1qcHVGS1ZON0ZLZkJsSjB5ZHdibHBpaUt4T1g0WHhWLUFhd1dXMjhJUm12RVlQbzFyWUZmX3pKbnZGQXdyU1k5MFBwZVFSYnN5RWN5SHdjOE93?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEFmLUZoUFNCTnU1Wm9PR0gzcWg4VkRwRXQ4R2JKU0ItZ1h5R0QwOTI2c2dCQV9hUDRITVJVdGM1S2s4OFN0Yl9RUjlBa2V3N0lPLW9xU2JucEEtUzBZS19rbjdiV1RsM1V5WTM1QXJFSm1sb0hhSFM0b3k1d3Y1VHh2UlFmRVVTSmdYcTVkcUlTNE9DVlE0ODdncUFLR3BJLTJyM3hqby1wYWp4STlXUGFIdzNSLWkwcmc?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
       },
       {
@@ -4748,7 +4744,7 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZU1DZlVWc3EwRm42X0hfRTlaMTJHUDVrMUVxRWVqSlRnSDV3TUh1RHFLdnJrMWNMcHdJYkNMQXdlWVVSRXNNdUVrUWQwNGR1NGNEZTBROTBHQlFnWGVheDZoaEZNRVNmcmxvcGRNSmJyWS1KTFJhOFJTRkZKNUJnQkJhQ3BST2FXcUNWTUF5SmlrTXJ2MF80VGEtTkVIUEVQNmc?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)",
     "kind": "award",
-    "confidence": 0.9,
+    "confidence": 0.95,
     "scope_type": "Other",
     "value_usd_m": null,
     "quarter": "2025-Q3",
@@ -4973,9 +4969,13 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0VQUzZ2U281VE1KWVk3MjBNV1ZtaXA1UGJEdVZTcWZiT3ZmWHg0MElPVjZMNXMyOXVaaU9YM0EtRmVkd19YS19NTVMyUmJBYUJtakNvYnk5Z0g2R2ZiT3lWUUhNQ2NXZi1FdXBPYTgxdXJ3SmFhc1VZQXpPTkRwcGUzbVl0aEhkVE44WXZoeWZZVmh1QlA4d1pHSTkzcDV5TDB3NDJsMExDSnBoMGVIVnRiVFBtelBXaWxvRzlKcjc?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSS1FMzhFeFpGRzlGRk15TXJPbkFzQV9kTS1qNE9keXl1d1N4am8xMHVJdklrRXFsc1hDbEhyd1FQUV9uU0psSXV0VDZSYTJKaVNNTUY2LWpOQ1JScl9POC16dTY0R0tFY01JMnZSYkF4RHZZTXpESXFTR0xBZlItT2J6WlZfSENtUU10WnNrN2htcVpYZGFieFhSUVQtdldQc2pVNW9ab0tyMG9PZnA1UzQ3SQ?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
-    "n_sources": 2
+    "n_sources": 3
   },
   {
     "date": "2025-09-23",
