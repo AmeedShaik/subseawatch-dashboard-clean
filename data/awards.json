@@ -501,32 +501,6 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.65,
-    "scope_type": "EPCI",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network",
     "region": "Global",
     "scope": "McDermott and Baker Hughes will expand the Ichthys LNG subsea network - Inspenet",
@@ -605,6 +579,32 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
     "project": "McDermott and Baker Hughes win subsea role at Australian gas megaproject",
     "region": "Asia Pacific",
     "scope": "McDermott and Baker Hughes win subsea role at Australian gas megaproject - Upstream Online",
@@ -633,11 +633,11 @@
     "operator": "—",
     "project": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname",
     "region": "Guyana / Suriname",
-    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Nasdaq",
+    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
     "source": "Saipem (Google News RSS)",
     "kind": "award",
     "confidence": 0.75,
@@ -647,7 +647,7 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
         "source": "Saipem (Google News RSS)"
       }
     ],
@@ -1418,6 +1418,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOUJxN0xhZ2dWSEctWlJETDdGcEpuUEFTc2FtTjNLallWMTNOdV9hNTFxT2dVQ21Wa2ZQRHgzWF9NcFZvRURzS3FCdEthMWpmWmlZNUFVQkRsbkt0QjdKUmFYbG9iaXQ2TFNuNjYzYTZXNmotNXRuTnNScklpaWM5RHNsbkFud0VVbVdsVy1GQW9Hb004QjAwcUtaTUZyNGtqMlBjazM4WnRERUx5OWl2Vw?oc=5",
+        "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-10-07",
+    "co": "S7",
+    "operator": "—",
+    "project": "High-level meetings in Saipem-Subsea7 review in Brazil suggest settlement talks",
+    "region": "Brazil",
+    "scope": "High-level meetings in Saipem-Subsea7 review in Brazil suggest settlement talks - MLex",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3plU1FpRFdQUHIwYVNTRXdiSE5heHhKLWpzTXdTaTVsd01Oak1jU2pvT1ZLeXlPM1ZYcU43NUtuNTl2R0ZWTkc1ZFlmeV94b1lQTlk2WXB5SFNiTXRrcldMZWVfTTlxNmVOVFpwWTBBdnNfYmx6RENmU1RRZXBZTHpjMkFpTEloYWJZLXpBVEN0alZWZHFKX1RCYnc0WjdqSFVCYTdId0hybm53SXlPWUJxdjg4TzJRTm1rZDZMWdIBWkFVX3lxTE9kMzRkZTdzYURJd0t1TkRSNTl6Z09KajZ5X2RkbHdCYkJ5SVFFQ3M5Z1hVNUItSmZoZHlLQnQ1MGFXRWlzRS1UV1B1aFRjVEMxenpSLUNnZDZkZw?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3plU1FpRFdQUHIwYVNTRXdiSE5heHhKLWpzTXdTaTVsd01Oak1jU2pvT1ZLeXlPM1ZYcU43NUtuNTl2R0ZWTkc1ZFlmeV94b1lQTlk2WXB5SFNiTXRrcldMZWVfTTlxNmVOVFpwWTBBdnNfYmx6RENmU1RRZXBZTHpjMkFpTEloYWJZLXpBVEN0alZWZHFKX1RCYnc0WjdqSFVCYTdId0hybm53SXlPWUJxdjg4TzJRTm1rZDZMWdIBWkFVX3lxTE9kMzRkZTdzYURJd0t1TkRSNTl6Z09KajZ5X2RkbHdCYkJ5SVFFQ3M5Z1hVNUItSmZoZHlLQnQ1MGFXRWlzRS1UV1B1aFRjVEMxenpSLUNnZDZkZw?oc=5",
         "source": "Subsea7 (Google News RSS)"
       }
     ],
