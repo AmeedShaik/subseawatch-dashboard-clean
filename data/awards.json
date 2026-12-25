@@ -334,32 +334,6 @@
     "n_sources": 1
   },
   {
-    "date": "2026-11-24",
-    "co": "S7",
-    "operator": "—",
-    "project": "Subsea7–Saipem Merger Completion Pushed Back to Early 2027",
-    "region": "Global",
-    "scope": "Subsea7–Saipem Merger Completion Pushed Back to Early 2027 - iMarine",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "merger",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04ZWd1QVBvNnhEd25jZFlrZmh1aF9CZ0R4QUZLcE9OSmRVQ3g1Q3Atb2FiY0FONHE1MENjMS1OajAySzU3UWJ0ZnNLVkUyejg?oc=5",
-    "source": "Subsea7 (Google News RSS)",
-    "kind": "merger",
-    "confidence": 0.75,
-    "scope_type": "Other",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04ZWd1QVBvNnhEd25jZFlrZmh1aF9CZ0R4QUZLcE9OSmRVQ3g1Q3Atb2FiY0FONHE1MENjMS1OajAySzU3UWJ0ZnNLVkUyejg?oc=5",
-        "source": "Subsea7 (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
     "date": "2026-11-23",
     "co": "FTI",
     "operator": "—",
@@ -469,6 +443,32 @@
   },
   {
     "date": "2026-11-19",
+    "co": "S7",
+    "operator": "—",
+    "project": "Subsea7–Saipem Merger Completion Pushed Back to Early 2027",
+    "region": "Global",
+    "scope": "Subsea7–Saipem Merger Completion Pushed Back to Early 2027 - iMarine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04ZWd1QVBvNnhEd25jZFlrZmh1aF9CZ0R4QUZLcE9OSmRVQ3g1Q3Atb2FiY0FONHE1MENjMS1OajAySzU3UWJ0ZnNLVkUyejg?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "merger",
+    "confidence": 0.75,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04ZWd1QVBvNnhEd25jZFlrZmh1aF9CZ0R4QUZLcE9OSmRVQ3g1Q3Atb2FiY0FONHE1MENjMS1OajAySzU3UWJ0ZnNLVkUyejg?oc=5",
+        "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
     "project": "McDermott-Baker Hughes consortium picks up work on Australian LNG project",
@@ -496,6 +496,32 @@
       }
     ],
     "n_sources": 2
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
+    "region": "Asia Pacific",
+    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance Australia",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmZuVE9UQnJMd2FoVFpSa0FiNmdJTXowc1BwTmpGNEM5ZUtrbjZLQWVNYUtyOGRraWRvWTBjM0hoN3FDSDVOTlV1aXoyMU5nOFMxVmY1WlBvem5sckg2YVNwYUJiUDMtUG51RjdVUDlIUEVudXpwMjUxLWpDSlNYQlBZaUwxdU9ZZGRwNw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.65,
+    "scope_type": "EPCI",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmZuVE9UQnJMd2FoVFpSa0FiNmdJTXowc1BwTmpGNEM5ZUtrbjZLQWVNYUtyOGRraWRvWTBjM0hoN3FDSDVOTlV1aXoyMU5nOFMxVmY1WlBvem5sckg2YVNwYUJiUDMtUG51RjdVUDlIUEVudXpwMjUxLWpDSlNYQlBZaUwxdU9ZZGRwNw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
   },
   {
     "date": "2026-11-19",
@@ -579,32 +605,6 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
-    "region": "Global",
-    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "corporate",
-    "confidence": 0.5,
-    "scope_type": "Other",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": true,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-19",
-    "co": "BH",
-    "operator": "—",
     "project": "McDermott and Baker Hughes win subsea role at Australian gas megaproject",
     "region": "Asia Pacific",
     "scope": "McDermott and Baker Hughes win subsea role at Australian gas megaproject - Upstream Online",
@@ -633,11 +633,11 @@
     "operator": "—",
     "project": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname",
     "region": "Guyana / Suriname",
-    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Yahoo Finance",
+    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Nasdaq",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
     "source": "Saipem (Google News RSS)",
     "kind": "award",
     "confidence": 0.75,
@@ -647,7 +647,7 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
         "source": "Saipem (Google News RSS)"
       }
     ],
@@ -1372,6 +1372,32 @@
     "n_sources": 1
   },
   {
+    "date": "2026-10-14",
+    "co": "S7",
+    "operator": "Petrobras",
+    "project": "Saipem, Subsea7 cite Petrobras’ power in Brazilian merger defense",
+    "region": "Brazil",
+    "scope": "Saipem, Subsea7 cite Petrobras’ power in Brazilian merger defense - MLex",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREVZWEcxLXR0NnRMNjVmOGhiTzUtb2Exa19BcGR2SFJwUE1uOU5wZlJyY3hIcDZBdTJWdDR2c3dTeExhOTVueUo4ZWhPZ0NwYkZSbTJsaVJaRTYySFR2SnpoQ2dxa0JUZ1F1VmhzYWhsNDZuZUlDQXNaSTFtWEtVejdDMzlKejFwb2lYNVNmOUYxdEowV1Fnb1VvMjNXbzRjLXZaTFM4WnVTQdIBWkFVX3lxTFBIZ3BrdmVjXzk1VzlxSDZPQmJ6azR2TGYtdTZHeS1Eem1uMkNBMzV1dk1YZTZWSkVMOVk0STd1eGY4Xy1fLWRkTVRJWE9OSWZ5QXp2NnpUdGF3Zw?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "merger",
+    "confidence": 0.75,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREVZWEcxLXR0NnRMNjVmOGhiTzUtb2Exa19BcGR2SFJwUE1uOU5wZlJyY3hIcDZBdTJWdDR2c3dTeExhOTVueUo4ZWhPZ0NwYkZSbTJsaVJaRTYySFR2SnpoQ2dxa0JUZ1F1VmhzYWhsNDZuZUlDQXNaSTFtWEtVejdDMzlKejFwb2lYNVNmOUYxdEowV1Fnb1VvMjNXbzRjLXZaTFM4WnVTQdIBWkFVX3lxTFBIZ3BrdmVjXzk1VzlxSDZPQmJ6azR2TGYtdTZHeS1Eem1uMkNBMzV1dk1YZTZWSkVMOVk0STd1eGY4Xy1fLWRkTVRJWE9OSWZ5QXp2NnpUdGF3Zw?oc=5",
+        "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2026-10-08",
     "co": "FTI",
     "operator": "Petrobras",
@@ -1999,6 +2025,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZFJzOEQydE9SWk1LRlItWnV3ZU1xRGdMZm9taHgyTEZja0xnOVBzNlkzRk80aGFzNkRiaFN2YTFLME5RUlM0Mi1teGM1S0FIdzJKOWpyME94SzdONXBtQjQxbEh4QUFSbzFxN1MxTWdMczJGR3MtZzJmejlpWHVyZHp4QXdzRG5XcUtWV3llQjNncHhZZ19qVlJ4dGE4WmpuNnc?oc=5",
         "source": "TechnipFMC (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-08-31",
+    "co": "S7",
+    "operator": "—",
+    "project": "Saipem-Subsea7 merger investigation suspended in EU",
+    "region": "Global",
+    "scope": "Saipem-Subsea7 merger investigation suspended in EU - MLex",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVZxRUVXSmd5MmVqUE9tbHYxN0kwSk8wLWFxRmkxTnFoZjR6WnhqMHVNODFvVXhraV9OcUNxYlQ0TzRpS2FLV1hNNWJzLXZIQUwxRWFJTTVremRpSUYzSVhnRnRrbzJuTE9mald3azlpNHhVdlE3Rl9BUmgxYjc3T3huWS1uTnVrUzJFdzZDdTRVMmNZWFVfRHh30gFaQVVfeXFMT0FRT3Z1M3VrZVV5QUJoSmlFVS1fUGk2N01CU1k1bXN3M0p2R0JEMU5UaWxzNW9TcTZGSmFOZFctS0w1bnNEc2FkVmgwd1QybE4yVTdhNUlJSlBB?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "merger",
+    "confidence": 0.75,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVZxRUVXSmd5MmVqUE9tbHYxN0kwSk8wLWFxRmkxTnFoZjR6WnhqMHVNODFvVXhraV9OcUNxYlQ0TzRpS2FLV1hNNWJzLXZIQUwxRWFJTTVremRpSUYzSVhnRnRrbzJuTE9mald3azlpNHhVdlE3Rl9BUmgxYjc3T3huWS1uTnVrUzJFdzZDdTRVMmNZWFVfRHh30gFaQVVfeXFMT0FRT3Z1M3VrZVV5QUJoSmlFVS1fUGk2N01CU1k1bXN3M0p2R0JEMU5UaWxzNW9TcTZGSmFOZFctS0w1bnNEc2FkVmgwd1QybE4yVTdhNUlJSlBB?oc=5",
+        "source": "Subsea7 (Google News RSS)"
       }
     ],
     "n_sources": 1
@@ -4623,6 +4675,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UOEFwOGMyZlI0NlBGOVYzU2NwY3hBTUhMdlNmbVlNSVJySFpJa3RENzhDeWtENHlJSG1teTFLVzctazFDOVhROUVxZUVBZXI2RzJxdy1kT3pDZTJiQi1abnJ5ZjJxbkxUcWRqNU16cmVGaUJTM1E?oc=5",
         "source": "SLB Newsroom (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2025-11-11",
+    "co": "SAI",
+    "operator": "—",
+    "project": "Saipem gives out €8.5M contract to compatriot NextGeo for work offshore Libya",
+    "region": "Global",
+    "scope": "Saipem gives out €8.5M contract to compatriot NextGeo for work offshore Libya - Offshore Energy",
+    "value": "<$50M",
+    "band": "value",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN1pwRHhqZTZjV1FXa0N3dGpndzVLTTBvRlBnZnd2U0hDekNOalBBMThvZ0ZvS0pzNVMwaGNLVkpJSU1wdjMzSzdrd1V1MHVzVlNzZGlUUWU3VXVzVTFRaEd0emljd3NWaGdqaGlxUFpuamJKMVU0NHBDNzl0RXBaMzZMSFBSVWRKbzktdVd5dmNCTGZMbHRCNTRqcHhFaXg3TTdQVzFFZTR1TDd1RTRacEI1OG9GT25ZSU8wbA?oc=5",
+    "source": "Saipem (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.85,
+    "scope_type": "Other",
+    "value_usd_m": 25,
+    "quarter": "2025-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN1pwRHhqZTZjV1FXa0N3dGpndzVLTTBvRlBnZnd2U0hDekNOalBBMThvZ0ZvS0pzNVMwaGNLVkpJSU1wdjMzSzdrd1V1MHVzVlNzZGlUUWU3VXVzVTFRaEd0emljd3NWaGdqaGlxUFpuamJKMVU0NHBDNzl0RXBaMzZMSFBSVWRKbzktdVd5dmNCTGZMbHRCNTRqcHhFaXg3TTdQVzFFZTR1TDd1RTRacEI1OG9GT25ZSU8wbA?oc=5",
+        "source": "Saipem (Google News RSS)"
       }
     ],
     "n_sources": 1
