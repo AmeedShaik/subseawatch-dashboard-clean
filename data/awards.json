@@ -30,7 +30,7 @@
     "co": "SLB",
     "operator": "ExxonMobil",
     "project": "ExxonMobil turns once more to SLB OneSubsea for Longtail umbilicals",
-    "region": "Global",
+    "region": "Guyana / Suriname",
     "scope": "ExxonMobil turns once more to SLB OneSubsea for Longtail umbilicals - Offshore Magazine",
     "value": "Undisclosed",
     "band": "n/a",
@@ -412,6 +412,32 @@
     "n_sources": 1
   },
   {
+    "date": "2026-11-21",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2026-11-20",
     "co": "FTI",
     "operator": "ExxonMobil",
@@ -527,13 +553,13 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Asia Pacific",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance Australia",
+    "project": "INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development",
+    "region": "Global",
+    "scope": "INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development - DredgeWire",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmZuVE9UQnJMd2FoVFpSa0FiNmdJTXowc1BwTmpGNEM5ZUtrbjZLQWVNYUtyOGRraWRvWTBjM0hoN3FDSDVOTlV1aXoyMU5nOFMxVmY1WlBvem5sckg2YVNwYUJiUDMtUG51RjdVUDlIUEVudXpwMjUxLWpDSlNYQlBZaUwxdU9ZZGRwNw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYllqbzN5eERnS3ZJRllfTUMyYmxFNm1qM1l1bTYwNExKUjlHTmI3TEZGc0VwUkRfb29lb2xzX0RGREcxWEh3TFliZG1XOTF5by1Ic3lHN04zYUZiRkNZc2RUVmp4ek01d3psbFVhbjhUN2NwenZrQVg5S0pQLTZlTUM2aEV3NFppNVI5YVAxY2VISlpoOWhUWWFGY1g0UVp2RkdOU2FBS181R1k?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)",
     "kind": "award",
     "confidence": 0.65,
@@ -543,7 +569,7 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmZuVE9UQnJMd2FoVFpSa0FiNmdJTXowc1BwTmpGNEM5ZUtrbjZLQWVNYUtyOGRraWRvWTBjM0hoN3FDSDVOTlV1aXoyMU5nOFMxVmY1WlBvem5sckg2YVNwYUJiUDMtUG51RjdVUDlIUEVudXpwMjUxLWpDSlNYQlBZaUwxdU9ZZGRwNw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYllqbzN5eERnS3ZJRllfTUMyYmxFNm1qM1l1bTYwNExKUjlHTmI3TEZGc0VwUkRfb29lb2xzX0RGREcxWEh3TFliZG1XOTF5by1Ic3lHN04zYUZiRkNZc2RUVmp4ek01d3psbFVhbjhUN2NwenZrQVg5S0pQLTZlTUM2aEV3NFppNVI5YVAxY2VISlpoOWhUWWFGY1g0UVp2RkdOU2FBS181R1k?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
@@ -1523,6 +1549,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY3plU1FpRFdQUHIwYVNTRXdiSE5heHhKLWpzTXdTaTVsd01Oak1jU2pvT1ZLeXlPM1ZYcU43NUtuNTl2R0ZWTkc1ZFlmeV94b1lQTlk2WXB5SFNiTXRrcldMZWVfTTlxNmVOVFpwWTBBdnNfYmx6RENmU1RRZXBZTHpjMkFpTEloYWJZLXpBVEN0alZWZHFKX1RCYnc0WjdqSFVCYTdId0hybm53SXlPWUJxdjg4TzJRTm1rZDZMWdIBWkFVX3lxTE9kMzRkZTdzYURJd0t1TkRSNTl6Z09KajZ5X2RkbHdCYkJ5SVFFQ3M5Z1hVNUItSmZoZHlLQnQ1MGFXRWlzRS1UV1B1aFRjVEMxenpSLUNnZDZkZw?oc=5",
         "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-09-30",
+    "co": "SLB",
+    "operator": "—",
+    "project": "SLB OneSubsea Secures Rovuma Basin Subsea Production Systems Deal",
+    "region": "Global",
+    "scope": "SLB OneSubsea Secures Rovuma Basin Subsea Production Systems Deal - Yahoo Finance",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTjBfMU9zNFNmei1LQzdVckhyMTFuZ3VNQ1llZmZldkE2SV9tdTVUWGkza28tLWt5RGZnbVRnMlZHeWR1TGY3TW9ka1VMUXhRZ1Bka2pXdUs2Q2J5TGh0WE91T2ZxNHdIUlhHVWFrdW5oanE4a0d4WUt6RGFHbjJMY2lXVVlvaG1ncjEzVklVaXd4cGdwUGc?oc=5",
+    "source": "SLB Newsroom (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.75,
+    "scope_type": "SPS",
+    "value_usd_m": null,
+    "quarter": "2026-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTjBfMU9zNFNmei1LQzdVckhyMTFuZ3VNQ1llZmZldkE2SV9tdTVUWGkza28tLWt5RGZnbVRnMlZHeWR1TGY3TW9ka1VMUXhRZ1Bka2pXdUs2Q2J5TGh0WE91T2ZxNHdIUlhHVWFrdW5oanE4a0d4WUt6RGFHbjJMY2lXVVlvaG1ncjEzVklVaXd4cGdwUGc?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
     "n_sources": 1
@@ -4886,6 +4938,32 @@
   {
     "date": "2025-10-22",
     "co": "SAI",
+    "operator": "ENI",
+    "project": "Eni finds more work for Saipem rigs offshore Africa, Indonesia",
+    "region": "Asia Pacific",
+    "scope": "Eni finds more work for Saipem rigs offshore Africa, Indonesia - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUxvbjNYWmFoX0JfVVctUE1Ic0ZwajdLZTdYYlFBdG9NNjZVUnphRkhDSVpxNHUzNVd5aVlEbGZWMUdSd1l1Tlp3eHBUVWNNb3U4Y3VleXRCQlRhLU1YbWdaR1g0dUpYa3pkM0ZCQ3NiY0ZDTzk3b09iQWdiWkppN3lBVnNxaXp6Ni1hN0hqcUM2V3RmZktXMk9ZOWhMMWFSOFlwY0dxNlNkMVNTSWpSZmJlTFpOaFU?oc=5",
+    "source": "Saipem (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.8,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2025-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUxvbjNYWmFoX0JfVVctUE1Ic0ZwajdLZTdYYlFBdG9NNjZVUnphRkhDSVpxNHUzNVd5aVlEbGZWMUdSd1l1Tlp3eHBUVWNNb3U4Y3VleXRCQlRhLU1YbWdaR1g0dUpYa3pkM0ZCQ3NiY0ZDTzk3b09iQWdiWkppN3lBVnNxaXp6Ni1hN0hqcUM2V3RmZktXMk9ZOWhMMWFSOFlwY0dxNlNkMVNTSWpSZmJlTFpOaFU?oc=5",
+        "source": "Saipem (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2025-10-22",
+    "co": "SAI",
     "operator": "—",
     "project": "Saipem signs new contracts and extensions worth $135 million",
     "region": "Global",
@@ -4957,6 +5035,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQkhqMjVma01EZDF6QWs1a25xNWJpN0c4WG5kTjZNMTVjQmZxNzZ6WVRjNlVmMW1UYWJkakxNSFdzdFA5YXpzTkpDNjdOS08wcV8tZmw2X1BlTFZDZGgyWlhyVjFyallEaGRQUkk2YkxybDQ2cmVFR2NVZVphRU5PT1lVdU5mSWlSdG9xa3dpbWptdUdFLWlMWExvYw?oc=5",
         "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2025-09-30",
+    "co": "FTI",
+    "operator": "—",
+    "project": "TechnipFMC Bags Contract for Newest Stabroek Project",
+    "region": "Guyana / Suriname",
+    "scope": "TechnipFMC Bags Contract for Newest Stabroek Project - Rigzone",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOME9YMUNlaTVJajZQdzliQm5oRllteHh4RV83NjBsRjdrOGNlUVp6SE91c0xaS2FmamRiT2VNeWdtR2dNSG9BV2ZTbDhJMTU4aDliYS1xeFJOSEN3cm1wc1duWWtKMVR6ZE5GdHFsc1laTk9KdS1fbnlRZzFvLVR5SFRzZndKUnhMZFJrZ0JFX2prMlc3aEFHTHRPSk5mQzhuSHpRZ05TSVFDZG13ZlE?oc=5",
+    "source": "TechnipFMC (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.65,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2025-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOME9YMUNlaTVJajZQdzliQm5oRllteHh4RV83NjBsRjdrOGNlUVp6SE91c0xaS2FmamRiT2VNeWdtR2dNSG9BV2ZTbDhJMTU4aDliYS1xeFJOSEN3cm1wc1duWWtKMVR6ZE5GdHFsc1laTk9KdS1fbnlRZzFvLVR5SFRzZndKUnhMZFJrZ0JFX2prMlc3aEFHTHRPSk5mQzhuSHpRZ05TSVFDZG13ZlE?oc=5",
+        "source": "TechnipFMC (Google News RSS)"
       }
     ],
     "n_sources": 1
