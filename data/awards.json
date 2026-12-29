@@ -520,30 +520,56 @@
     "n_sources": 1
   },
   {
-    "date": "2026-11-20",
-    "co": "FTI",
-    "operator": "ExxonMobil",
-    "project": "TechnipFMC wins subsea contracts for ExxonMobil Guyana’s Longtail project",
-    "region": "Guyana / Suriname",
-    "scope": "TechnipFMC wins subsea contracts for ExxonMobil Guyana’s Longtail project - Offshore Magazine",
+    "date": "2026-11-21",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSUoxeWhtLXhZT05UWDlsbmlYSGpWZk5Pb0VPVjZITjEwbU1BQXhTdE9Wdk4xc0VrQW9oZWJYSVlLLW10VVpLY0ZWaFgxV0c5d1g0aWdRMkgyUVJXNlUxSHJXOHh3bDR1ZDd5MHZlRkFnSFBNUFB0VzZ1ZWw3VmVNbVhFUmNpbW81cTREOWhBeVVCR2tPTElEaHN0YU1pRzRVcWdBRXN3Wk9uVThFZlFuNFhCRWM5em5Jd1hnaG5qcw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-20",
+    "co": "FTI",
+    "operator": "ExxonMobil",
+    "project": "ExxonMobil hands TechnipFMC fresh Guyana subsea work",
+    "region": "Guyana / Suriname",
+    "scope": "ExxonMobil hands TechnipFMC fresh Guyana subsea work - Splash247",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOENZcUlCNUpNLUxnWXdnQ2llUjVvVVU5OUZ1cllWNm9ESUt4ZmYtMkc0d1F2WHNldDNXSUR5OEdidU83Mm5hQ1ZsenRYY3F2YlNfZTZRUlpMLUNTQngxdzNvU0g4aXZLNTlPM0thTEdiMDdlcFNiN0Z0N0xTdTAtXw?oc=5",
     "source": "TechnipFMC (Google News RSS)",
     "kind": "award",
-    "confidence": 0.95,
+    "confidence": 0.9,
     "scope_type": "Other",
     "value_usd_m": null,
     "quarter": "2026-Q4",
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSUoxeWhtLXhZT05UWDlsbmlYSGpWZk5Pb0VPVjZITjEwbU1BQXhTdE9Wdk4xc0VrQW9oZWJYSVlLLW10VVpLY0ZWaFgxV0c5d1g0aWdRMkgyUVJXNlUxSHJXOHh3bDR1ZDd5MHZlRkFnSFBNUFB0VzZ1ZWw3VmVNbVhFUmNpbW81cTREOWhBeVVCR2tPTElEaHN0YU1pRzRVcWdBRXN3Wk9uVThFZlFuNFhCRWM5em5Jd1hnaG5qcw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOENZcUlCNUpNLUxnWXdnQ2llUjVvVVU5OUZ1cllWNm9ESUt4ZmYtMkc0d1F2WHNldDNXSUR5OEdidU83Mm5hQ1ZsenRYY3F2YlNfZTZRUlpMLUNTQngxdzNvU0g4aXZLNTlPM0thTEdiMDdlcFNiN0Z0N0xTdTAtXw?oc=5",
         "source": "TechnipFMC (Google News RSS)"
       },
       {
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOENZcUlCNUpNLUxnWXdnQ2llUjVvVVU5OUZ1cllWNm9ESUt4ZmYtMkc0d1F2WHNldDNXSUR5OEdidU83Mm5hQ1ZsenRYY3F2YlNfZTZRUlpMLUNTQngxdzNvU0g4aXZLNTlPM0thTEdiMDdlcFNiN0Z0N0xTdTAtXw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSUoxeWhtLXhZT05UWDlsbmlYSGpWZk5Pb0VPVjZITjEwbU1BQXhTdE9Wdk4xc0VrQW9oZWJYSVlLLW10VVpLY0ZWaFgxV0c5d1g0aWdRMkgyUVJXNlUxSHJXOHh3bDR1ZDd5MHZlRkFnSFBNUFB0VzZ1ZWw3VmVNbVhFUmNpbW81cTREOWhBeVVCR2tPTElEaHN0YU1pRzRVcWdBRXN3Wk9uVThFZlFuNFhCRWM5em5Jd1hnaG5qcw?oc=5",
         "source": "TechnipFMC (Google News RSS)"
       }
     ],
@@ -635,13 +661,13 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
+    "project": "INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development",
     "region": "Global",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance UK",
+    "scope": "INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development - DredgeWire",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYllqbzN5eERnS3ZJRllfTUMyYmxFNm1qM1l1bTYwNExKUjlHTmI3TEZGc0VwUkRfb29lb2xzX0RGREcxWEh3TFliZG1XOTF5by1Ic3lHN04zYUZiRkNZc2RUVmp4ek01d3psbFVhbjhUN2NwenZrQVg5S0pQLTZlTUM2aEV3NFppNVI5YVAxY2VISlpoOWhUWWFGY1g0UVp2RkdOU2FBS181R1k?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)",
     "kind": "award",
     "confidence": 0.65,
@@ -651,7 +677,7 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVFvTnZERVBxSFA2VjVRcWlJZ1BiZm9FcXozTXA2WGJ1emd4eVdZNVRQcHVmV2VMbW8xYmlQVlQ3NlllN21qTGdSVC11eTVwd0dpMEhZNXdLSUpJZlQwNnRZVk84N3lNMTJBZUNzODZaa1lRZVRIajJVTkc4TndNQ1RyTXFxUW8zYVliTA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYllqbzN5eERnS3ZJRllfTUMyYmxFNm1qM1l1bTYwNExKUjlHTmI3TEZGc0VwUkRfb29lb2xzX0RGREcxWEh3TFliZG1XOTF5by1Ic3lHN04zYUZiRkNZc2RUVmp4ek01d3psbFVhbjhUN2NwenZrQVg5S0pQLTZlTUM2aEV3NFppNVI5YVAxY2VISlpoOWhUWWFGY1g0UVp2RkdOU2FBS181R1k?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
@@ -1051,6 +1077,32 @@
       {
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZkNlckt6ZU5Ydklwd2d4bXEwS05KTFZGX2RkUEMwUnZHR1VQcldmUHNZYlQtMXdLS01yQlJSZThjWGMzVXZiVlpYWWNBMjRzVUlOZXQxZXR4UFdyTm01VVpYTHVCc2o0VE5GVGRpVEQ2VW0yOXVCM01pQ0lVd2xtRG9ER01nSmhsU21RbVhGQlJXLTZQbFUxVHQyMm9Scl9JNEx2QTE3XzgydEZYdnJGTnlZNU04QQ?oc=5",
         "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-05",
+    "co": "SLB",
+    "operator": "—",
+    "project": "SLB OneSubsea Awarded Contract for Lyra Field Development Offshore Norway",
+    "region": "North Sea",
+    "scope": "SLB OneSubsea Awarded Contract for Lyra Field Development Offshore Norway - Business Wire",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmQyZXhYQ0llT2pZTkJVS21KSVJWTU1NbzM5czg3ajV4WkpEVHhlbFN2dXFrcEpKc1o1TUtodThpQjVpOTdYNUtaSW1lOGw5NTJ4cWllcjgwN19mbFR3c2xnZ3N2c3dLY3ZIRENnRVl1Nm9DalpqVTI4c1R5ZTFWMTZnMmRnWlBRZ2o0LTZkOGRFSmdManpVR0lNREIwZXlId3N1MW5jc2xNSWI0WldlYnFmdk0yd0taMXQ1bW8yRjl6RVN2UFFyaUFB?oc=5",
+    "source": "SLB Newsroom (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.75,
+    "scope_type": "SPS",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmQyZXhYQ0llT2pZTkJVS21KSVJWTU1NbzM5czg3ajV4WkpEVHhlbFN2dXFrcEpKc1o1TUtodThpQjVpOTdYNUtaSW1lOGw5NTJ4cWllcjgwN19mbFR3c2xnZ3N2c3dLY3ZIRENnRVl1Nm9DalpqVTI4c1R5ZTFWMTZnMmRnWlBRZ2o0LTZkOGRFSmdManpVR0lNREIwZXlId3N1MW5jc2xNSWI0WldlYnFmdk0yd0taMXQ1bW8yRjl6RVN2UFFyaUFB?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
     "n_sources": 1
@@ -5123,6 +5175,36 @@
   },
   {
     "date": "2025-09-30",
+    "co": "BH",
+    "operator": "Petrobras",
+    "project": "Baker Hughes wins Petrobras contract for up to 50 subsea trees in Brazil",
+    "region": "Brazil",
+    "scope": "Baker Hughes wins Petrobras contract for up to 50 subsea trees in Brazil - Splash247",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSG9BdG5pNEx1WFM0ejhJaDVXaTNEUGlRR19XRHBGakdaNlloTFBJNXlkWC0zeGxXWkhNdGFTbmxsV0RfaXRLNFN1QTFOZ2R0X3NqZnpwS2ZLWFlkSW9nVnhmMlpfV0Q0aXRaV05qSG43ZkpJYldGNlI0dmpFa3hCUXVoTm96QzZCejdEenV0Y05zZnZ0OFVaeEczNA?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.9,
+    "scope_type": "SPS",
+    "value_usd_m": null,
+    "quarter": "2025-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSG9BdG5pNEx1WFM0ejhJaDVXaTNEUGlRR19XRHBGakdaNlloTFBJNXlkWC0zeGxXWkhNdGFTbmxsV0RfaXRLNFN1QTFOZ2R0X3NqZnpwS2ZLWFlkSW9nVnhmMlpfV0Q0aXRaV05qSG43ZkpJYldGNlI0dmpFa3hCUXVoTm96QzZCejdEenV0Y05zZnZ0OFVaeEczNA?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZU1DZlVWc3EwRm42X0hfRTlaMTJHUDVrMUVxRWVqSlRnSDV3TUh1RHFLdnJrMWNMcHdJYkNMQXdlWVVSRXNNdUVrUWQwNGR1NGNEZTBROTBHQlFnWGVheDZoaEZNRVNmcmxvcGRNSmJyWS1KTFJhOFJTRkZKNUJnQkJhQ3BST2FXcUNWTUF5SmlrTXJ2MF80VGEtTkVIUEVQNmc?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 2
+  },
+  {
+    "date": "2025-09-30",
     "co": "FTI",
     "operator": "—",
     "project": "TechnipFMC Bags Contract for Newest Stabroek Project",
@@ -5146,36 +5228,6 @@
       }
     ],
     "n_sources": 1
-  },
-  {
-    "date": "2025-09-29",
-    "co": "BH",
-    "operator": "Petrobras",
-    "project": "Baker Hughes lands five-year job with Petrobras in Brazil",
-    "region": "Brazil",
-    "scope": "Baker Hughes lands five-year job with Petrobras in Brazil - Offshore Energy",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZU1DZlVWc3EwRm42X0hfRTlaMTJHUDVrMUVxRWVqSlRnSDV3TUh1RHFLdnJrMWNMcHdJYkNMQXdlWVVSRXNNdUVrUWQwNGR1NGNEZTBROTBHQlFnWGVheDZoaEZNRVNmcmxvcGRNSmJyWS1KTFJhOFJTRkZKNUJnQkJhQ3BST2FXcUNWTUF5SmlrTXJ2MF80VGEtTkVIUEVQNmc?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.95,
-    "scope_type": "Other",
-    "value_usd_m": null,
-    "quarter": "2025-Q3",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZU1DZlVWc3EwRm42X0hfRTlaMTJHUDVrMUVxRWVqSlRnSDV3TUh1RHFLdnJrMWNMcHdJYkNMQXdlWVVSRXNNdUVrUWQwNGR1NGNEZTBROTBHQlFnWGVheDZoaEZNRVNmcmxvcGRNSmJyWS1KTFJhOFJTRkZKNUJnQkJhQ3BST2FXcUNWTUF5SmlrTXJ2MF80VGEtTkVIUEVQNmc?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      },
-      {
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSG9BdG5pNEx1WFM0ejhJaDVXaTNEUGlRR19XRHBGakdaNlloTFBJNXlkWC0zeGxXWkhNdGFTbmxsV0RfaXRLNFN1QTFOZ2R0X3NqZnpwS2ZLWFlkSW9nVnhmMlpfV0Q0aXRaV05qSG43ZkpJYldGNlI0dmpFa3hCUXVoTm96QzZCejdEenV0Y05zZnZ0OFVaeEczNA?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
-      }
-    ],
-    "n_sources": 2
   },
   {
     "date": "2025-09-29",

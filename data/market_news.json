@@ -165,9 +165,13 @@
    {
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUEMzb1JuclZ6RzctYVZuOTFzLTVwYVNueXQxZjVaZU5tbWhId0VsdU1PSFZBcVF5YjNXbHkxX1V4TXFOd0NUZS1HS0NMR3I5YzdjMUVtdWZfOG5HNFZqR3h3RFFFS09PaWtZaDd4dkFka2VNUkRGSDVOamxWNWFOdll1c0lmXzRVQXBLNDBBMUVhNjMwNmRfUnFOM2wxV1g4WVJMem5GSS1tOTJmdHhVSUsxSzkyM1RPd0JOX0w1RHpXNGs1MnAzT3A4bjNGd1k?oc=5",
     "source": "TradingView"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ3JKOVNJLVdKbnJ5dXBIQzA3SGhueHZHMlBENkVrckVvWWhUOGlHbWxEN04tcUZRdzNieC1jUDkyc1d2NmpBZUhhTHVlTzFBOUt1MDZQdERBUnQ2S3k0Q09wT3BQY0F3dVBvcDhXdkw4eHV0Q0I4aXNsZmdFekkza1lPU2g0R2d6RldkWEdVRUtLWjR4dXllMmpBaTNsT2hCTkt6RE9jMEpneXV0MUNOcjlVNVEzX1ZueDVXbXdiRjUxNzRXVktV?oc=5",
+    "source": "Aker Solutions"
    }
   ],
-  "n_sources": 4
+  "n_sources": 5
  },
  {
   "title": "Poland Pushes Ahead With Offshore Wind Energy: Wind Farms Totalling More Than 4,000 MW Under Way - Renewable Energy Industry",
@@ -318,6 +322,57 @@
    {
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSEVVd1o5c3J4SlVLdTM4Wl9kLVQ1S3RvZkRmY0t6V0QyXzJudmxRX3RHU1lDM2tVWWs0VG5RZzRQb1ZEWGdlOERxUXNKTEpjZV91dnR0T2NmNEwxOE5Cb3dQdTlOVWo0WVJ3cWVhTFJSem5YSUtiejRKSE0tank1dkJHT29HcWpBTW04dEhRelhwWF9vdm50dEpDT1ZtRS1wb2VLQ0M1bDZtMzIxZ3RIQ0RNRUZabldVU3M4bGEwZlhFdw?oc=5",
     "source": "Ocean News & Technology"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Offshore Asia activity advances with Vietnam oil discovery, Oman production and Indonesia asset sale - Offshore Magazine",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQTV6M3ZrUzBzNEdlVFo2NElQUDRkMUFGbDNacVAzbVlMRmxjbE50S2I3MmVscWdVTGo4Y29QcVV2YnVzQWZFNmo2RHBPajZWdElFbGtuTjBZMURYc19KWGg3X0RXQXZEZG1GN1hYMXpRNlhELTJDQWs2R2pKLUV1UUxUSGpkRkM0MzBvakdUOUFJdHluUzBvYWZxZGp0V2ZYLUhjd09DS2dUZ2lpWkQ2S1EtOGNLRTNCSmM1V0RVenNrRU5jbmd1d08xNGFNaHVWSFlNbEZwVDFKZmpncU43aVU2ejRzczRENTBnX3FscGRzSTY5b1Jr?oc=5",
+  "date": "2026-12-29",
+  "source": "Offshore Magazine",
+  "id": "1f8513f540c3",
+  "cat": "Discovery / E&P",
+  "cos": [],
+  "region": "Middle East and Asia Pacific",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQTV6M3ZrUzBzNEdlVFo2NElQUDRkMUFGbDNacVAzbVlMRmxjbE50S2I3MmVscWdVTGo4Y29QcVV2YnVzQWZFNmo2RHBPajZWdElFbGtuTjBZMURYc19KWGg3X0RXQXZEZG1GN1hYMXpRNlhELTJDQWs2R2pKLUV1UUxUSGpkRkM0MzBvakdUOUFJdHluUzBvYWZxZGp0V2ZYLUhjd09DS2dUZ2lpWkQ2S1EtOGNLRTNCSmM1V0RVenNrRU5jbmd1d08xNGFNaHVWSFlNbEZwVDFKZmpncU43aVU2ejRzczRENTBnX3FscGRzSTY5b1Jr?oc=5",
+    "source": "Offshore Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Todd M. Hornbeck - Founder, President and CEO, Hornbeck Offshore - yespress.io",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBGY01DRFJ0YzB2cHlHa1l6eE1vWFhKUEtKbGluQWJJR1J1U1RvWXpIb1dXUUpQZ2Z0WXlOYlN6czk1WXFiUkZmVA?oc=5",
+  "date": "2026-12-29",
+  "source": "yespress.io",
+  "id": "cd0e7b88eee0",
+  "cat": "Market / Outlook",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBGY01DRFJ0YzB2cHlHa1l6eE1vWFhKUEtKbGluQWJJR1J1U1RvWXpIb1dXUUpQZ2Z0WXlOYlN6czk1WXFiUkZmVA?oc=5",
+    "source": "yespress.io"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Solstad Offshore signs $250m financing deal for vessel purchase and debt refinancing - Baird Maritime",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRE1TSWRDZW5YWkFDaDF1d1NJVmJFbkVQS2NFVWdid01JbWhVdExGVUN0WDE5ZHpDQThnOHRtSEdJaDFNbG5mbGQ0ZXlWQWJqeDR1d3lBWV9EeGxaZG9UaHltUzJ3SDFPSUlYcUJ6b1RJc1E2NTNjMUJhLXJSQi1Sc2JCMjk3N0U1Tmhna0ZSTUZoLVJhOFpSeW5EMUFKak9HMkxrN1hNQm10SmJWX0V2V09zeXV2VmpIc0VLWVZKVml0LVUtdUHSAdMBQVVfeXFMUFFCMTBHRWo5UU83azFFamtyaU94NndpYzVSeEY2WVZMdVdkRERWNjk1cURieWl6ZkE3TWFNX0duRkFEZ1RjZ2VzRml3VThCNk5qYTM0RGhCRkFvTzZ2aW9WRmg4VkY3RmtWVFdHMFVFS0pEOEhucFJHZjA3QlFlZ20tUTJnTnBEVnllcHB5cW1sNi14SGZKLXY4LTc2SVZEbDJGUUNwaUhCNnRZbGpkeUwyekdnRnlKVDFWYzVmNGwxRDBfN2JKMmsxQVhXd2tLY3JSRQ?oc=5",
+  "date": "2026-12-29",
+  "source": "Baird Maritime",
+  "id": "c61007f3430a",
+  "cat": "Vessel / Fleet",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRE1TSWRDZW5YWkFDaDF1d1NJVmJFbkVQS2NFVWdid01JbWhVdExGVUN0WDE5ZHpDQThnOHRtSEdJaDFNbG5mbGQ0ZXlWQWJqeDR1d3lBWV9EeGxaZG9UaHltUzJ3SDFPSUlYcUJ6b1RJc1E2NTNjMUJhLXJSQi1Sc2JCMjk3N0U1Tmhna0ZSTUZoLVJhOFpSeW5EMUFKak9HMkxrN1hNQm10SmJWX0V2V09zeXV2VmpIc0VLWVZKVml0LVUtdUHSAdMBQVVfeXFMUFFCMTBHRWo5UU83azFFamtyaU94NndpYzVSeEY2WVZMdVdkRERWNjk1cURieWl6ZkE3TWFNX0duRkFEZ1RjZ2VzRml3VThCNk5qYTM0RGhCRkFvTzZ2aW9WRmg4VkY3RmtWVFdHMFVFS0pEOEhucFJHZjA3QlFlZ20tUTJnTnBEVnllcHB5cW1sNi14SGZKLXY4LTc2SVZEbDJGUUNwaUhCNnRZbGpkeUwyekdnRnlKVDFWYzVmNGwxRDBfN2JKMmsxQVhXd2tLY3JSRQ?oc=5",
+    "source": "Baird Maritime"
    }
   ],
   "n_sources": 1
@@ -932,6 +987,26 @@
   "n_sources": 1
  },
  {
+  "title": "Linnorm gas tie-back: Equinor awards Aker Solutions FEED work for Åsgard B platform - Oil & Gas Middle East",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hTUNCb2Noby1NcVhaTkxyYkd6alJ2UmRpd0V6a0YxeUtiU2YyS3FucTBoYURGb3lpQlFxQ2hXaVdjZ0loSVJtUFpOMHdBMHl3LUE3N0RLWk9FMjNEMTJrTnNOalAyWmRLVEpjYS1Ic0sxdWFnMWc?oc=5",
+  "date": "2026-12-28",
+  "source": "Oil & Gas Middle East",
+  "id": "47ec3e83e1b3",
+  "cat": "Contract",
+  "cos": [
+   "Aker Solutions",
+   "Equinor"
+  ],
+  "region": "Middle East and Asia Pacific",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hTUNCb2Noby1NcVhaTkxyYkd6alJ2UmRpd0V6a0YxeUtiU2YyS3FucTBoYURGb3lpQlFxQ2hXaVdjZ0loSVJtUFpOMHdBMHl3LUE3N0RLWk9FMjNEMTJrTnNOalAyWmRLVEpjYS1Ic0sxdWFnMWc?oc=5",
+    "source": "Oil & Gas Middle East"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
   "title": "Chinese Research Vessels' Activity Over Subsea Cables in Luzon Strait Up Sixfold in Two Years, Experts Warn of Taiwan Strait War Preparations - VOCO News",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90MTRteHd4NnA2R2liUkZUMUotSU5Fa1J4RHNrRWIzVWxuZ09qVkdhVS0tTF9vNDNjNlN6Tk5GelA3eV9Yc3o5X3BYTXVvZDQwUGh0VnF1bjRJU3NTelhWUTY4aElpOEJYdHA4ZzVFT1NzSHY3XzVGaG84WQ?oc=5",
   "date": "2026-12-27",
@@ -1180,6 +1255,42 @@
    {
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRUhIUlhEMThWR2VSR3pJMXAyV3NkVmJwSjZPNWJsUmo2OHVWQnNfMGhYSGM0cE1fTkRFdkMxYkJvUUttLThSdGV5TThySzJFdkRrVTJfeG1hSEpjSlJuMF9oRTM4S0cwd2lBZm9IbTF1WlplQ28xYjgwcFhsYURfLTFqMjdURmIwTkdhZUszWFFGX1loQm5SU3g0czZybDJTbS1qanc3VmI?oc=5",
     "source": "Offshore Engineer Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Venture Global lines up two-decade-long LNG deal with Marubeni - Offshore Energy",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTkta084U2JleVJpc1V5ODRDOUJKaTBBQXVGOUJIS1I2eEdZQkZudF9seXBiMldyTlFQQjBqNHBaeFZ2SmhuenRUSkpWTm1TUzYwYXRtQ0txNzFqcWlCZlFzZ0lzZ0lnR0hzME4tVmFCSkNxT254NFFlWjBHcnVMZ3J5bHdGSG5Nb2tYWExtczYzQ3NPekVGcFpfRGowNWU5VlZGNWNNYUg?oc=5",
+  "date": "2026-12-25",
+  "source": "Offshore Energy",
+  "id": "a7a7159727ac",
+  "cat": "Market / Outlook",
+  "cos": [
+   "Eni"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbTkta084U2JleVJpc1V5ODRDOUJKaTBBQXVGOUJIS1I2eEdZQkZudF9seXBiMldyTlFQQjBqNHBaeFZ2SmhuenRUSkpWTm1TUzYwYXRtQ0txNzFqcWlCZlFzZ0lzZ0lnR0hzME4tVmFCSkNxT254NFFlWjBHcnVMZ3J5bHdGSG5Nb2tYWExtczYzQ3NPekVGcFpfRGowNWU5VlZGNWNNYUg?oc=5",
+    "source": "Offshore Energy"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Vizag AI Hub to Use Air Cooling, Subsea Gateway - Urban Acres",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02bDJHSTQxY3pLZ3NNcF85VDFXZ1U5b3Y5cDBuZzNlcXNNMFhBWWlNOVE4Um52MEszVGhWT2VaZmtBcnppUThWUHZkaTI0UlN1ZmJOaUVWOE9rMHV5Y2YySFFkdnFXOUlaNGE4U2xWTkZaaTdTeFJ5Tm1R?oc=5",
+  "date": "2026-12-25",
+  "source": "Urban Acres",
+  "id": "8eb1e82a0394",
+  "cat": "Technology",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02bDJHSTQxY3pLZ3NNcF85VDFXZ1U5b3Y5cDBuZzNlcXNNMFhBWWlNOVE4Um52MEszVGhWT2VaZmtBcnppUThWUHZkaTI0UlN1ZmJOaUVWOE9rMHV5Y2YySFFkdnFXOUlaNGE4U2xWTkZaaTdTeFJ5Tm1R?oc=5",
+    "source": "Urban Acres"
    }
   ],
   "n_sources": 1
@@ -7399,114 +7510,6 @@
    {
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSlBlbGNhVW5QQmtBY2g2QjVzbDhFMjkxcVdWYzlZRWI5SUdMVXNqZ2VoVnRpRkxzVmlIdV9uRHlFOUNPSS1EaVZnZHdPVUNqWl83aHhfQnkxQWpDN0RTa2VoUDBTR1JMeXR3d2FfZkpFSjk1QzdGNExobWNGNklYNFpzWURBSlo2alZoUDl0RVd2MDdOUWZZdzZQd3ZTd3ZNWDBNejB4NE1iSVlVY0V0TzFHUGV6TnM?oc=5",
     "source": "Offshore Engineer Magazine"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Petrobras revives offshore platform duo in $400m life extension - Splash247",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUh2aWJ6TzNmVnllT0VKbzBaMlVsc3FoX2FEU3ZtbmZKRGJ6Qlc2TFZXMEdzX0UzVXpmSlV0N0VmdHI3d0sxT3g5QTYyVDVnMVBZR2Fjb3dCbU1QUG1aZEhlV1J1dkJLendNRDktOGQyVWYwX0hHb2JRdTFmSmszbVFHVW1RLUdMTERyVXp3?oc=5",
-  "date": "2026-12-15",
-  "source": "Splash247",
-  "id": "5826dea25769",
-  "cat": "Market / Outlook",
-  "cos": [
-   "Petrobras"
-  ],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSUh2aWJ6TzNmVnllT0VKbzBaMlVsc3FoX2FEU3ZtbmZKRGJ6Qlc2TFZXMEdzX0UzVXpmSlV0N0VmdHI3d0sxT3g5QTYyVDVnMVBZR2Fjb3dCbU1QUG1aZEhlV1J1dkJLendNRDktOGQyVWYwX0hHb2JRdTFmSmszbVFHVW1RLUdMTERyVXp3?oc=5",
-    "source": "Splash247"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Taiwan's Round 3-3 Offshore Wind Auction Results: Ørsted's Dadu No. 1 Wins 840MW, Set to Grid-Connect in 2031 - BigGo Finance",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uWHNaX2ZzX2pxcVFiNVhyaF9yTG1hQ2o2QlBOOE9ZSHJXNVpUZHZfRG1tdFNMWnVkMXZQZHQ4RGRtSnU1N09CWWFOREdVUlhCbGhac2NJa3gtQ3J2Q253UnE4MFVWaXhSQlh0Y0l6TmV2eGNPYVE?oc=5",
-  "date": "2026-12-15",
-  "source": "BigGo Finance",
-  "id": "fa07cab0c0a0",
-  "cat": "Contract",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uWHNaX2ZzX2pxcVFiNVhyaF9yTG1hQ2o2QlBOOE9ZSHJXNVpUZHZfRG1tdFNMWnVkMXZQZHQ4RGRtSnU1N09CWWFOREdVUlhCbGhac2NJa3gtQ3J2Q253UnE4MFVWaXhSQlh0Y0l6TmV2eGNPYVE?oc=5",
-    "source": "BigGo Finance"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "IOCs, Regulators Others Speak On Deep Offshore Hub At Nigerian Content Forum - LEADERSHIP Newspapers",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVlVoVk8xWVVVMnE2cHZLbzFNREFWNzhpUGZzamU5UXJ0SHlkTllFeWlsVV9xZTdoWHJ4dzBjaDZjM2NtMjdJdFRSRHV1WVNxZWpuelUtSW9wbWZjYjNvdjNrTlA4MDVaU3kwT0hjbDM2WUZEY01nc1cxaEtuSW9LMXB3NUh6YmlxX1dsZktrbXZMSVcweDhzWlpTVjd2dWM?oc=5",
-  "date": "2026-12-15",
-  "source": "LEADERSHIP Newspapers",
-  "id": "39497de5b691",
-  "cat": "Vessel / Fleet",
-  "cos": [],
-  "region": "West Africa",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVlVoVk8xWVVVMnE2cHZLbzFNREFWNzhpUGZzamU5UXJ0SHlkTllFeWlsVV9xZTdoWHJ4dzBjaDZjM2NtMjdJdFRSRHV1WVNxZWpuelUtSW9wbWZjYjNvdjNrTlA4MDVaU3kwT0hjbDM2WUZEY01nc1cxaEtuSW9LMXB3NUh6YmlxX1dsZktrbXZMSVcweDhzWlpTVjd2dWM?oc=5",
-    "source": "LEADERSHIP Newspapers"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "FPSO contractors submit revised proposals for major Indonesia project - Upstream Online",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTRFMV9oXzB2cnVqeHBVNnRsS1MtajdEOWQxOTE2Nm5Zakl0WW81NkZ4ZTBnbFlfeXlUTU5jY0EwVi1WSUd6MzBPOXNFbXk3N3JxcjA4Y3dEZkkybDN1RmhKUnNEZmZIQUU1cnBNQnBVYTZkVk4xZEhDY2F0WXcwVlJhY0Yyc1Itd2l6Y1lLMEdNQXBPdm51ZkRUc1lxSkhyWFh3X0Vua3haR1p5QlIzZlZaU0ctR0x1RTNJS25vMkRJTkpCUXpDOEd3?oc=5",
-  "date": "2026-12-15",
-  "source": "Upstream Online",
-  "id": "219cf4281f3d",
-  "cat": "Contract",
-  "cos": [],
-  "region": "Middle East and Asia Pacific",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTRFMV9oXzB2cnVqeHBVNnRsS1MtajdEOWQxOTE2Nm5Zakl0WW81NkZ4ZTBnbFlfeXlUTU5jY0EwVi1WSUd6MzBPOXNFbXk3N3JxcjA4Y3dEZkkybDN1RmhKUnNEZmZIQUU1cnBNQnBVYTZkVk4xZEhDY2F0WXcwVlJhY0Yyc1Itd2l6Y1lLMEdNQXBPdm51ZkRUc1lxSkhyWFh3X0Vua3haR1p5QlIzZlZaU0ctR0x1RTNJS25vMkRJTkpCUXpDOEd3?oc=5",
-    "source": "Upstream Online"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "SLB to Supply 55 Kilometers of Umbilical Systems for Guyana Offshore Project - www.marketscreener.com",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPXzUzdUpiZ2NsSGdQNlp4RFlTZlVxdzdWR1d2REprNkMzb0N1cGhzZC1UUE85RE93SzJrYlV6ZHNtdHRXTTdHaHkyakpGOGtKbktzeFFpa2lSYlhScjVRSGJ0LUNvU09lZzRUTFRheHd4cEllaURHVWVjbC1UTk16ekZ3WUdkeE4tNEJlbVg2aE9vSmJncVFNcWpsU0c2SWI3SFNYVlhlR21RRk9rdTRfVVhGQmxEUV9seEhCM2h3OVB2cmk1U3Z0YQ?oc=5",
-  "date": "2026-12-15",
-  "source": "www.marketscreener.com",
-  "id": "a90b91596e03",
-  "cat": "Market / Outlook",
-  "cos": [
-   "SLB / OneSubsea"
-  ],
-  "region": "Brazil / Deepwater Americas",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPXzUzdUpiZ2NsSGdQNlp4RFlTZlVxdzdWR1d2REprNkMzb0N1cGhzZC1UUE85RE93SzJrYlV6ZHNtdHRXTTdHaHkyakpGOGtKbktzeFFpa2lSYlhScjVRSGJ0LUNvU09lZzRUTFRheHd4cEllaURHVWVjbC1UTk16ekZ3WUdkeE4tNEJlbVg2aE9vSmJncVFNcWpsU0c2SWI3SFNYVlhlR21RRk9rdTRfVVhGQmxEUV9seEhCM2h3OVB2cmk1U3Z0YQ?oc=5",
-    "source": "www.marketscreener.com"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "SLB Wins Sixth Straight Longtail Umbilical Award Offshore Guyana - GuruFocus",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR19Jbk9CZ09jeG9lTXQyLXE4YWpidHFlVmd1Snk4dXQxUTNIT3oxZmU3VTd0cTVvZHFrUWtLMHlQY1otVTJfakwzQlBvWXptS1djTnRmU3VXZnBtUTdVQU5DM1pEVDVGdUg3SHRzcDZtbTFydU5tV1l3N0hMSl9IZnN4anpUc2lhMGpyUnBCeER5cGpVb3Y1TUR0RUxOdFpEaWgwQmF3?oc=5",
-  "date": "2026-12-15",
-  "source": "GuruFocus",
-  "id": "e53fab28cdf5",
-  "cat": "Contract",
-  "cos": [
-   "SLB / OneSubsea"
-  ],
-  "region": "Brazil / Deepwater Americas",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR19Jbk9CZ09jeG9lTXQyLXE4YWpidHFlVmd1Snk4dXQxUTNIT3oxZmU3VTd0cTVvZHFrUWtLMHlQY1otVTJfakwzQlBvWXptS1djTnRmU3VXZnBtUTdVQU5DM1pEVDVGdUg3SHRzcDZtbTFydU5tV1l3N0hMSl9IZnN4anpUc2lhMGpyUnBCeER5cGpVb3Y1TUR0RUxOdFpEaWgwQmF3?oc=5",
-    "source": "GuruFocus"
    }
   ],
   "n_sources": 1
