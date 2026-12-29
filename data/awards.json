@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-28",
+    "co": "SLB",
+    "operator": "—",
+    "project": "Finder Awards SLB OneSubsea EPC Contract For KTJ Subsea Production System",
+    "region": "Global",
+    "scope": "Finder Awards SLB OneSubsea EPC Contract For KTJ Subsea Production System - Ocean News & Technology",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYXFvR0RUS01RbHQyNXdkazB2S053SXk0bzFjekxZWFowVFBLZGdKWHZfbG9uc1ZkOVEwTjdMRzJGSld6dGtMT0RVY0hlV2NqVDhxT3dIZEM1aUhOdGFia1ZieTQ0ZmRqUlprd2RrNlotN1psZlAtMWhmVGhySDY5cW5zLUwzVkJMZUJ1TUR5azZGOWdNcFczTGJCWkgxVGFkaEVGNi1MdTBUTlNUTGRXTE85OVRqWE9xc19B?oc=5",
+    "source": "SLB Newsroom (Google News RSS)",
+    "kind": "award",
+    "confidence": 0.75,
+    "scope_type": "SPS",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYXFvR0RUS01RbHQyNXdkazB2S053SXk0bzFjekxZWFowVFBLZGdKWHZfbG9uc1ZkOVEwTjdMRzJGSld6dGtMT0RVY0hlV2NqVDhxT3dIZEM1aUhOdGFia1ZieTQ0ZmRqUlprd2RrNlotN1psZlAtMWhmVGhySDY5cW5zLUwzVkJMZUJ1TUR5azZGOWdNcFczTGJCWkgxVGFkaEVGNi1MdTBUTlNUTGRXTE85OVRqWE9xc19B?oc=5",
+        "source": "SLB Newsroom (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2026-12-24",
     "co": "SLB",
     "operator": "—",
@@ -416,6 +442,32 @@
     "n_sources": 1
   },
   {
+    "date": "2026-11-21",
+    "co": "BH",
+    "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
     "date": "2026-11-20",
     "co": "FTI",
     "operator": "ExxonMobil",
@@ -531,13 +583,13 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
-    "project": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion",
-    "region": "Asia Pacific",
-    "scope": "INPEX Awards Baker Hughes-McDermott Contract for Ichthys LNG Expansion - Yahoo Finance Australia",
+    "project": "INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development",
+    "region": "Global",
+    "scope": "INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development - DredgeWire",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmZuVE9UQnJMd2FoVFpSa0FiNmdJTXowc1BwTmpGNEM5ZUtrbjZLQWVNYUtyOGRraWRvWTBjM0hoN3FDSDVOTlV1aXoyMU5nOFMxVmY1WlBvem5sckg2YVNwYUJiUDMtUG51RjdVUDlIUEVudXpwMjUxLWpDSlNYQlBZaUwxdU9ZZGRwNw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYllqbzN5eERnS3ZJRllfTUMyYmxFNm1qM1l1bTYwNExKUjlHTmI3TEZGc0VwUkRfb29lb2xzX0RGREcxWEh3TFliZG1XOTF5by1Ic3lHN04zYUZiRkNZc2RUVmp4ek01d3psbFVhbjhUN2NwenZrQVg5S0pQLTZlTUM2aEV3NFppNVI5YVAxY2VISlpoOWhUWWFGY1g0UVp2RkdOU2FBS181R1k?oc=5",
     "source": "Baker Hughes Subsea (Google News RSS)",
     "kind": "award",
     "confidence": 0.65,
@@ -547,7 +599,7 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmZuVE9UQnJMd2FoVFpSa0FiNmdJTXowc1BwTmpGNEM5ZUtrbjZLQWVNYUtyOGRraWRvWTBjM0hoN3FDSDVOTlV1aXoyMU5nOFMxVmY1WlBvem5sckg2YVNwYUJiUDMtUG51RjdVUDlIUEVudXpwMjUxLWpDSlNYQlBZaUwxdU9ZZGRwNw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYllqbzN5eERnS3ZJRllfTUMyYmxFNm1qM1l1bTYwNExKUjlHTmI3TEZGc0VwUkRfb29lb2xzX0RGREcxWEh3TFliZG1XOTF5by1Ic3lHN04zYUZiRkNZc2RUVmp4ek01d3psbFVhbjhUN2NwenZrQVg5S0pQLTZlTUM2aEV3NFppNVI5YVAxY2VISlpoOWhUWWFGY1g0UVp2RkdOU2FBS181R1k?oc=5",
         "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],

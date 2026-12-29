@@ -12,9 +12,13 @@
    {
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRk1ZT0xCV18yc0tKZTBGdUVLbmlpbjZ4cXdqbVBKR2I1TVZpSkhJNVMzTTk2WkZNbkY1ZHQteFFhNEJfY1JiRWVXbFpkSWVFUTk1U1RoMHF6T1paNDlZQnNJVWFGWldYQ2ZNb3VYenMyamthNFY1Tlc4R1dxMXZveXdOck1zSjNaYmVJVmJldklFUXlsZkhTYlJjQVRKdkxzYkdmSk1hMnNWNDlxUEZwV1FCOA?oc=5",
     "source": "The Maritime Executive"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb1hYZGFkOU5uOEl3Zk5Cb2N2b1dpWFhOeVdyYk42U3dSMVlLTzRiLUpicmpuTEN1UlAxT25od0RPVVVpODNHcjh1NUZxd21rdmtjVG5WMmFmWU9BNzJrcWtQcV9obVNsSTNWd1g4QnVOOUdOOFlXU3lDVTU1SFNpY1gyVlJIOWp0WTRDa2Z4bi1xZ0U5SDhFR2VMdmhUQXl4Y0wyVmFENG10VEttM1owWm9mMTRWM1BBOWJBZFJHNUkySC1OUGVz?oc=5",
+    "source": "Data Portuaria"
    }
   ],
-  "n_sources": 1
+  "n_sources": 2
  },
  {
   "title": "Seagems’ Jade MPSV Up for $30M Subsea Campaign Offshore Brazil - Offshore Engineer Magazine",
@@ -212,9 +216,13 @@
    {
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2haZ0tJYkZjOFRCYV92TGF2U2l2SlR0LXM4MVpHMGJkRVQ0U0I2bE9zbjh6ZEdXZEJnR014cmxVZkdwWjRNRWN1T3FaQVl3Q05ybl9xeFIzanlXVzhYbnh3VFd0dzNUNGtYZmpudmYtX2NlOG9RVGdOLVFJX3NlbnNkdFNZbXdJVm50QV9iR045bm5l?oc=5",
     "source": "grafa.com"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGt5MWtmVzMya1JHVjBVal9CeU5ycmpmNGNta2RSek5uQWkyd0d2eVRUSG9TNWNEWVpQTGhscExUbVpjSU9qenpFRE05Wm43Mnl5bW8wZXNIbmhxcW9HMTdHakttZ1FMNmFKZjRjeWN2dEkyRHI4RmRGN01lbFZOM2ExRk9TdE1MRHJ5RUpvU0dNZ19kdFZDa0tJMA?oc=5",
+    "source": "energynews.pro"
    }
   ],
-  "n_sources": 1
+  "n_sources": 2
  },
  {
   "title": "PETROJET Ships First Equipment Batch for Türkiye’s Sakarya Offshore Gas Field - Egypt Oil & Gas",
@@ -338,6 +346,185 @@
    }
   ],
   "n_sources": 2
+ },
+ {
+  "title": "Subsea7 Declares One-Year Option On CSV Normand Subsea Contract - Ocean News & Technology",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUGJXY0tnMEE0bEU5Z3pvQlM3cU04b0Ryc00yd2kybDUxdG9jVDVFdjRfSmZnM0ZIaFgzMEdIX3NyU0JGZElSSmQ5WG1xUXBvZXh3dzdzWHhlNTV0QllnalRsUm12NkpFSURJaDBCWF9kMlNkZkxzenpUaVh3OFRRTTRGTTJJNWNWZFZ6dUZSOUc3eW0xMmVpcGxoSXR5MzZUVjVpc0FvWTR3SnUtV0E?oc=5",
+  "date": "2026-12-28",
+  "source": "Ocean News & Technology",
+  "id": "e95365667f8c",
+  "cat": "Contract",
+  "cos": [
+   "Subsea7"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUGJXY0tnMEE0bEU5Z3pvQlM3cU04b0Ryc00yd2kybDUxdG9jVDVFdjRfSmZnM0ZIaFgzMEdIX3NyU0JGZElSSmQ5WG1xUXBvZXh3dzdzWHhlNTV0QllnalRsUm12NkpFSURJaDBCWF9kMlNkZkxzenpUaVh3OFRRTTRGTTJJNWNWZFZ6dUZSOUc3eW0xMmVpcGxoSXR5MzZUVjVpc0FvWTR3SnUtV0E?oc=5",
+    "source": "Ocean News & Technology"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Equinor awards FEED contract for subsea tie-back development - Oil & Gas Journal",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV3J6TXgzYkpUTjdiT19lWHpLUkpITTh3YmFLT2xBYi1nWUJVVWpZdGRlbFFtZlYteHdqbGZTZUxaX1o0TzFXOG54cUdjRGlsR2dIRkcxZnNRT0VSMTRYVVZlb05xWVBkWWlPcVNtNGdDMnFPRU9BRi1pcTc5MlV3MTJCcHN1Y1daSzVWUHFDNUR4WjlCSi1SbGk4cWxueXBKTDRIeDNjWUZ3NVp5cmFGQXV3aktYRFhMRFE?oc=5",
+  "date": "2026-12-28",
+  "source": "Oil & Gas Journal",
+  "id": "e1f0028ccc38",
+  "cat": "Contract",
+  "cos": [
+   "Equinor"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV3J6TXgzYkpUTjdiT19lWHpLUkpITTh3YmFLT2xBYi1nWUJVVWpZdGRlbFFtZlYteHdqbGZTZUxaX1o0TzFXOG54cUdjRGlsR2dIRkcxZnNRT0VSMTRYVVZlb05xWVBkWWlPcVNtNGdDMnFPRU9BRi1pcTc5MlV3MTJCcHN1Y1daSzVWUHFDNUR4WjlCSi1SbGk4cWxueXBKTDRIeDNjWUZ3NVp5cmFGQXV3aktYRFhMRFE?oc=5",
+    "source": "Oil & Gas Journal"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Hornbeck Offshore Signs Five-Year Shell Agreements - Nasdaq",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczhGc2N2eks3NjBTeTliZTg0Y3VmMk9xbGJhREhQSkV3SEQ4QnFaVnplRjB2UjlTQ2t4MjVkS21ZMGxHZXBjcm9aQU1PTnBFaHZ4V0Item1CUzJpTE9KX05Pbm94ZEdUWTMwTExhQVp4SnVHXy1XX0VhSVBHay01UTJ3RS1HeWVCQVE?oc=5",
+  "date": "2026-12-28",
+  "source": "Nasdaq",
+  "id": "f37c2f6f57d5",
+  "cat": "Market / Outlook",
+  "cos": [
+   "Shell"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczhGc2N2eks3NjBTeTliZTg0Y3VmMk9xbGJhREhQSkV3SEQ4QnFaVnplRjB2UjlTQ2t4MjVkS21ZMGxHZXBjcm9aQU1PTnBFaHZ4V0Item1CUzJpTE9KX05Pbm94ZEdUWTMwTExhQVp4SnVHXy1XX0VhSVBHay01UTJ3RS1HeWVCQVE?oc=5",
+    "source": "Nasdaq"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Borgland Dolphin starts Repsol work offshore Spain, on contract through 2031 - World Oil",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUYyWXE1SHlkUHM1VldkWHdZdWc4TkZMUmQzdU5HTUVPV2lueUVGc3p1RFR5ZGdCUWZTWmVwYU5pbU5nNTRpSUgxNndyZk5UdGxhWVlsWHpXLWowUE5nWmotZmR2LURFWHR1aGJUZFNxZ2xmc3VWbUZSU29LeVBqNnc4ZE1xbXNwVEh6N0NvOHhFdjk3c1BSTFFfSVBYU2g2UmZ3X2IyVkp3OHBENXgzOTFnWQ?oc=5",
+  "date": "2026-12-28",
+  "source": "World Oil",
+  "id": "744fcb9b20cf",
+  "cat": "Contract",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUYyWXE1SHlkUHM1VldkWHdZdWc4TkZMUmQzdU5HTUVPV2lueUVGc3p1RFR5ZGdCUWZTWmVwYU5pbU5nNTRpSUgxNndyZk5UdGxhWVlsWHpXLWowUE5nWmotZmR2LURFWHR1aGJUZFNxZ2xmc3VWbUZSU29LeVBqNnc4ZE1xbXNwVEh6N0NvOHhFdjk3c1BSTFFfSVBYU2g2UmZ3X2IyVkp3OHBENXgzOTFnWQ?oc=5",
+    "source": "World Oil"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Seagems wins conditional $30m award for pipelayer offshore Brazil - Baird Maritime",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXdZaVBCWk1Yd2owOHg4a2QtWF9qbVhjdHhvUnREclhjc1NrTnNZcDdXVEZ3ZktpelZjeF9LdkJ3VEZaSGRsNGhEWHFEWVByNXBSUmQxVHBqWVBDaG12SThUSkhmRDdsYWlLVFVLa3VHTThzT2o4Y1luY2NrcUhSbEQzR09ialZTSGFtUjdRbmtpaHlYVHVRTzFuTm80WF8yNDMtYkdqc0RfRC1SRUY2ejRYcnZub2pQ0gHGAUFVX3lxTFAtYlZtLXJjbVR2alJnTlFxX2RnREFGR0xvQ3NMNXFLbVdBSThMUm5HdUxuSmZvaXZCTkNxQ1JnQW5uay1LcGhjV1U2Vkpzc3R2OWpuTk5PeHFka1dzWHFfZzU5RDRFeHREMi1vcWNfNS1jdUh6RzY4N3FVeVFhN1pDbGdLaUZETGRMVi1OdzQzandQTnlvaERWRFVZY3dHaWRTMDlhTGhHd1doUi1OdGh0QTRnVlZOUldOYWlLQ1M0UXNPY014dw?oc=5",
+  "date": "2026-12-28",
+  "source": "Baird Maritime",
+  "id": "f07362817380",
+  "cat": "Contract",
+  "cos": [],
+  "region": "Brazil / Deepwater Americas",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXdZaVBCWk1Yd2owOHg4a2QtWF9qbVhjdHhvUnREclhjc1NrTnNZcDdXVEZ3ZktpelZjeF9LdkJ3VEZaSGRsNGhEWHFEWVByNXBSUmQxVHBqWVBDaG12SThUSkhmRDdsYWlLVFVLa3VHTThzT2o4Y1luY2NrcUhSbEQzR09ialZTSGFtUjdRbmtpaHlYVHVRTzFuTm80WF8yNDMtYkdqc0RfRC1SRUY2ejRYcnZub2pQ0gHGAUFVX3lxTFAtYlZtLXJjbVR2alJnTlFxX2RnREFGR0xvQ3NMNXFLbVdBSThMUm5HdUxuSmZvaXZCTkNxQ1JnQW5uay1LcGhjV1U2Vkpzc3R2OWpuTk5PeHFka1dzWHFfZzU5RDRFeHREMi1vcWNfNS1jdUh6RzY4N3FVeVFhN1pDbGdLaUZETGRMVi1OdzQzandQTnlvaERWRFVZY3dHaWRTMDlhTGhHd1doUi1OdGh0QTRnVlZOUldOYWlLQ1M0UXNPY014dw?oc=5",
+    "source": "Baird Maritime"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Seagems Jade Wins Conditional Brazil Subsea Work - News and Statistics - IndexBox",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS29NYmdWajg2MmhMMGdjc2FCT0dudGZVRmFGaXp6U3ZNclRCOTJQTmNUdUVpaTFYYV9zandhbm1WV3JaMngzcE1vc3N5aUs2VnlWcDI5TWlBc3BkcG1PM1VqM2NjUlFleTRoTU82ck9KUWRydXZXWDczR2twVWRUX0pnUUhUUjVYVUhQVnZ4eGpSVC0xaERuVGFDWWtJUjktZExTQVh0WQ?oc=5",
+  "date": "2026-12-28",
+  "source": "IndexBox",
+  "id": "c9d2d872adcd",
+  "cat": "Contract",
+  "cos": [],
+  "region": "Brazil / Deepwater Americas",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS29NYmdWajg2MmhMMGdjc2FCT0dudGZVRmFGaXp6U3ZNclRCOTJQTmNUdUVpaTFYYV9zandhbm1WV3JaMngzcE1vc3N5aUs2VnlWcDI5TWlBc3BkcG1PM1VqM2NjUlFleTRoTU82ck9KUWRydXZXWDczR2twVWRUX0pnUUhUUjVYVUhQVnZ4eGpSVC0xaERuVGFDWWtJUjktZExTQVh0WQ?oc=5",
+    "source": "IndexBox"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Offshore readers see AI and oil and gas investment driving 2027 activity - Offshore Magazine",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQmNGZlBmcHF4cU9lZk5oblNHbDJlVHoxT2RvMC00N0l5aG14UnhON0Z6XzRZcGJISjlUcE40RW1HUkhyaVEzUW54TXp6ZGROc1c1MXhpSVU5d2E2b21wN19UMEZaZjRoQ0pVUGwzb2tVNmRIb0sxZVdxckJfU2kwZkU1aXgtb0RsLVhyV0JjMEFfVkR4WmlUblE5TVJsSU9PUnUtVnZxWmZ2aHVfWjhqYXdmVkkwbXc4bXRacE9EVnk4OGtWZmtqY2pwZzFPUWs?oc=5",
+  "date": "2026-12-28",
+  "source": "Offshore Magazine",
+  "id": "2d8829168a37",
+  "cat": "Technology",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQmNGZlBmcHF4cU9lZk5oblNHbDJlVHoxT2RvMC00N0l5aG14UnhON0Z6XzRZcGJISjlUcE40RW1HUkhyaVEzUW54TXp6ZGROc1c1MXhpSVU5d2E2b21wN19UMEZaZjRoQ0pVUGwzb2tVNmRIb0sxZVdxckJfU2kwZkU1aXgtb0RsLVhyV0JjMEFfVkR4WmlUblE5TVJsSU9PUnUtVnZxWmZ2aHVfWjhqYXdmVkkwbXc4bXRacE9EVnk4OGtWZmtqY2pwZzFPUWs?oc=5",
+    "source": "Offshore Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Two UK-sanctioned tankers loiter near subsea cable off Faroe Islands - Baird Maritime",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHdhOF82MFkwemJpMlp2MW9XMFhwVmZyMGdjN1VhNGYweVBJSm5sSS03U2ViS25UaUd4ZFFDVE5vVmNKOFhtelpjcW9ZdU9teWJKOW9UUnNRUWh3TzJjczVlbFk3VGhaWEVaWUdOdGpqSVZyWGdnUHBHM0tlMjhZa3I3UkFMLWZVT3c0enpDWVlBMTTSAaABQVVfeXFMUEQzVWphUVlUeC1RTkttaGc1NGY4dkJZczdjU3VxMFlIU1RaRjRNRkRZVExrLWNHZHB3ZTdmMTJjZnJ5RjQ3bzBpTHRQRGd6UXQ1WVdIejQyRGRmSTM1Wi1sOWZaY1pDWUFqMVEwWmU0cHFxM2FUTm5ZS0NELWM1WU1QMndKWjN5NUpaLVB0Ykt2UXRubDgydnhTWlN2MXdwOA?oc=5",
+  "date": "2026-12-28",
+  "source": "Baird Maritime",
+  "id": "54b965231f5a",
+  "cat": "FID / Project",
+  "cos": [],
+  "region": "Norway / North Sea",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHdhOF82MFkwemJpMlp2MW9XMFhwVmZyMGdjN1VhNGYweVBJSm5sSS03U2ViS25UaUd4ZFFDVE5vVmNKOFhtelpjcW9ZdU9teWJKOW9UUnNRUWh3TzJjczVlbFk3VGhaWEVaWUdOdGpqSVZyWGdnUHBHM0tlMjhZa3I3UkFMLWZVT3c0enpDWVlBMTTSAaABQVVfeXFMUEQzVWphUVlUeC1RTkttaGc1NGY4dkJZczdjU3VxMFlIU1RaRjRNRkRZVExrLWNHZHB3ZTdmMTJjZnJ5RjQ3bzBpTHRQRGd6UXQ1WVdIejQyRGRmSTM1Wi1sOWZaY1pDWUFqMVEwWmU0cHFxM2FUTm5ZS0NELWM1WU1QMndKWjN5NUpaLVB0Ykt2UXRubDgydnhTWlN2MXdwOA?oc=5",
+    "source": "Baird Maritime"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Allseas Acquires Subsea7's Seven Borealis for $260 Million - Data Portuaria",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONzFBODlFLUIwVHNNUEtrc1pEVkJTZGZBekl2S0pTZHRqM0lfZ0VFVDZiNXQ0ckNBVHo3OGVpLUFwTURaLWtnZEJfQnNQbXJsejgybEFyLUZmd0pHcV9yT253NHBaZkFWejFEcFRRTTZCMmwxcmVZSWk0REc3bzc2ZnhfQ1NzMWhINnM1bTI4ZmpGa3lzVklJX0s2M1FOTXZMM2ZfX1d1bw?oc=5",
+  "date": "2026-12-28",
+  "source": "Data Portuaria",
+  "id": "229b4885d915",
+  "cat": "M&A",
+  "cos": [
+   "Subsea7",
+   "Allseas"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONzFBODlFLUIwVHNNUEtrc1pEVkJTZGZBekl2S0pTZHRqM0lfZ0VFVDZiNXQ0ckNBVHo3OGVpLUFwTURaLWtnZEJfQnNQbXJsejgybEFyLUZmd0pHcV9yT253NHBaZkFWejFEcFRRTTZCMmwxcmVZSWk0REc3bzc2ZnhfQ1NzMWhINnM1bTI4ZmpGa3lzVklJX0s2M1FOTXZMM2ZfX1d1bw?oc=5",
+    "source": "Data Portuaria"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Interconnector switched back on after installation of second interconnector's switchgear module - TVMnews.mt",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWnlvS21OeXdTU1g5UGdVdmtSMlJ2VVdEbkxIUGNicU0tdm4zT0RvcVVNczhqZkFITVRtbUJjbjZIRjhsa3V4MGV4SHRjVGlna0NhZGpDRTBLT0NJdzNuWlFpU01sX1FLWHdyd0JHUG44cFZTU1JLUkFTSVJrN21wTTd1bXI0WGRTZVE5Ql8yaGY2SlBkbWFOdVJUY000Z25uQmtyWFRzeUtuOHhMV3NPSGxEZjF5d2QtbjhjS1FGOA?oc=5",
+  "date": "2026-12-28",
+  "source": "TVMnews.mt",
+  "id": "aa9119a152b8",
+  "cat": "Cables & Power",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWnlvS21OeXdTU1g5UGdVdmtSMlJ2VVdEbkxIUGNicU0tdm4zT0RvcVVNczhqZkFITVRtbUJjbjZIRjhsa3V4MGV4SHRjVGlna0NhZGpDRTBLT0NJdzNuWlFpU01sX1FLWHdyd0JHUG44cFZTU1JLUkFTSVJrN21wTTd1bXI0WGRTZVE5Ql8yaGY2SlBkbWFOdVJUY000Z25uQmtyWFRzeUtuOHhMV3NPSGxEZjF5d2QtbjhjS1FGOA?oc=5",
+    "source": "TVMnews.mt"
+   }
+  ],
+  "n_sources": 1
  },
  {
   "title": "Chinese Research Vessels' Activity Over Subsea Cables in Luzon Strait Up Sixfold in Two Years, Experts Warn of Taiwan Strait War Preparations - VOCO News",
@@ -999,6 +1186,25 @@
   "n_sources": 1
  },
  {
+  "title": "Woodside to Sell Browse Gas Stake to Abu Dhabi's XRG for Up to $400M - Offshore Engineer Magazine",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbXhRTC1oSnNvY0pvaEh1MDVxWF9CZXFUS3NnNXJucjUwUDBUbzhxU0hDZktKbnVZRG5iS2loZ1h3ckY2NEd2OTF3VlFPYm9QS3lyOXJhS05qQUdwN3E0cXJpSllkaTVwX0FpQVZMaDI0SnZQTFBIVkpIS3drVXBuX0d6REJCNEtmRGM1aWlwWDJkcnVFLTBzOE5Dc1hSRnpNODJMVEpidFI?oc=5",
+  "date": "2026-12-24",
+  "source": "Offshore Engineer Magazine",
+  "id": "437381d3de75",
+  "cat": "M&A",
+  "cos": [
+   "Woodside"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbXhRTC1oSnNvY0pvaEh1MDVxWF9CZXFUS3NnNXJucjUwUDBUbzhxU0hDZktKbnVZRG5iS2loZ1h3ckY2NEd2OTF3VlFPYm9QS3lyOXJhS05qQUdwN3E0cXJpSllkaTVwX0FpQVZMaDI0SnZQTFBIVkpIS3drVXBuX0d6REJCNEtmRGM1aWlwWDJkcnVFLTBzOE5Dc1hSRnpNODJMVEpidFI?oc=5",
+    "source": "Offshore Engineer Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
   "title": "Solstad Maritime ASA – Contract extension for CSV Normand Subsea - Solstad",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1RwbjJJRkMzc0t3VmMtczl4cVJtTi05SWNIeGt4MGxGMFZILVgwNGJLQU82N21iV24wZzE3NmstTkxLSkdGN3ZnU3p5dGhnVmM2cFZJOUt1WmZtU25VTFE2Z3owWllPZFlsTm1KQWc2NTR2SnFPc1kwdzN5VEFYSEFSM3NNTmRWajE2TGVrVjM?oc=5",
   "date": "2026-12-23",
@@ -1038,9 +1244,13 @@
    {
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHp5aWlMdHlaY0ttSUZWTHk3dnBueEM0VDhLbHNYSmpoVGtlT3QySXJhcXNCV24tRTRQMnVFTHlWc2VweHcyeWxIcFRjX1VjXy0zNWF5VW9qRktUR0xHMENmbmpiSjM0bXBybGJXazNhWG50VkJrNHRNaXNHbmZSTHo2Y093TVhJaGczRDJROVh4dkU4c2Z4WU9BdUZmOWlLNmdFSzUxUDlCXzEtQU5leXR0WQ?oc=5",
     "source": "PR Newswire"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDlJcWpxd21EclVYLUEzTWYzRnV1VzZWQjZfX2EwYm9vX1pGSGJtWFpjZTdscnlfdFdSS3IwTlZYbVZNNnp0b1hqWmlnXzdQaDM3ajBFeFhLb19wa3Y4V0JFMXpnUkZOd0E4NUZQQ0dBRllpRTJwbTVvT0hJUDQ1ZWl6Q2dVZnF0MTVmZWloU0FSelYtSUprZndnTQ?oc=5",
+    "source": "Yahoo Finance"
    }
   ],
-  "n_sources": 3
+  "n_sources": 4
  },
  {
   "title": "McDermott completes subsea installation campaign for Prio in Brazil's Campos Basin - Baird Maritime",
@@ -1953,6 +2163,40 @@
    {
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVpORms2dnoyN2tNM1ozNEdmT0gxSEVBQzZCYkVNSXZ2amY5U1pVaW5PaGRsczFydVlZbWtGYmRfMVFQQUJmb2FQc0lHTzlWWDQwcE96UzhRN0NNbTVqOGwyNDNfY3VZeldYVWZXdHdDcmhITGxjN1VCT0VjQW9xYm9MMFUtNEE?oc=5",
     "source": "Splash247"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Nigerian gas tycoon Julius Rone approves $2.5 billion floating LNG plant, Nigeria's first - Billionaires.Africa",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWxzTGNBMVNGOHFSM3ZhdmFhUXhmNW1Qc01oM2ZuaU5PRXVzQWx6SWkyS2JMa2RKbFAweTdmdXhvU2VXSVdfaTBEeGZ2Y2RmbWkyYjhwall5ZEpVVE9FckNCcmV5VzdJOWRxNWh0SE04Tmg4SVFwcG00cXNHWE5nWnlFMHZHRVloUE5qc3dKaWszUUFTeE9CMzdMRmdxRGVZb2tyOGFGMHhTQURCYjlQVlotWjg0NVVmcmRCTmNLSUVvSklRUFBxdEpB?oc=5",
+  "date": "2026-12-23",
+  "source": "Billionaires.Africa",
+  "id": "aef56630ba6b",
+  "cat": "Vessel / Fleet",
+  "cos": [],
+  "region": "West Africa",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWxzTGNBMVNGOHFSM3ZhdmFhUXhmNW1Qc01oM2ZuaU5PRXVzQWx6SWkyS2JMa2RKbFAweTdmdXhvU2VXSVdfaTBEeGZ2Y2RmbWkyYjhwall5ZEpVVE9FckNCcmV5VzdJOWRxNWh0SE04Tmg4SVFwcG00cXNHWE5nWnlFMHZHRVloUE5qc3dKaWszUUFTeE9CMzdMRmdxRGVZb2tyOGFGMHhTQURCYjlQVlotWjg0NVVmcmRCTmNLSUVvSklRUFBxdEpB?oc=5",
+    "source": "Billionaires.Africa"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Italy takes back its subsea cables: US clears Sparkle sale to the Treasury - Il Politico Web",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVpYWXpmcGlLaEtiaGxTY3VwZ1BOWWNhSlpLUWhNamhHbWlYSV9VQmo4Ukdhd0xMclFYWFhhenVmWEE3c0dSMzUzam1JZktxeDZ1bWVlQ0ljUnpuUG9ySkFnaW1vaHpQeE9KUjRYUWNuUFJ6TUdibU8zYUwtRy01VzFKMS1SSUlPYlE?oc=5",
+  "date": "2026-12-23",
+  "source": "Il Politico Web",
+  "id": "66e9ffb0abf7",
+  "cat": "Cables & Power",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVpYWXpmcGlLaEtiaGxTY3VwZ1BOWWNhSlpLUWhNamhHbWlYSV9VQmo4Ukdhd0xMclFYWFhhenVmWEE3c0dSMzUzam1JZktxeDZ1bWVlQ0ljUnpuUG9ySkFnaW1vaHpQeE9KUjRYUWNuUFJ6TUdibU8zYUwtRy01VzFKMS1SSUlPYlE?oc=5",
+    "source": "Il Politico Web"
    }
   ],
   "n_sources": 1
@@ -7285,246 +7529,5 @@
    }
   ],
   "n_sources": 2
- },
- {
-  "title": "AGR Wins Well Engineering Contract for Kuda Tasi and Jahal Drilling Campaign Offshore Timor-Leste - IndexBox",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVnRzYllVa2g2RVYzUkxlRFExLW9VbkNJUFlCMERBd01UWXlQYmhoQW91UE5IZTl4VnRuekR0M084bnkyZnF0SVNfeHo3blJhbEZTNEZEUzhJMVk1MGM1M1haa2N3QUtyQU40blNIYVlUUTc4UFJfNGZKbEVKQm56ZnhoVVRqdk1zS2llWHRGUEhFNk5pMVZMbnBUYUpTd2otVl9EZ2pXZEEtNU03aWFFdHlYX0k4bDF3Q3JfUjZ1LUtkM3k5Umc?oc=5",
-  "date": "2026-12-14",
-  "source": "IndexBox",
-  "id": "c8cc777cbb0d",
-  "cat": "Contract",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVnRzYllVa2g2RVYzUkxlRFExLW9VbkNJUFlCMERBd01UWXlQYmhoQW91UE5IZTl4VnRuekR0M084bnkyZnF0SVNfeHo3blJhbEZTNEZEUzhJMVk1MGM1M1haa2N3QUtyQU40blNIYVlUUTc4UFJfNGZKbEVKQm56ZnhoVVRqdk1zS2llWHRGUEhFNk5pMVZMbnBUYUpTd2otVl9EZ2pXZEEtNU03aWFFdHlYX0k4bDF3Q3JfUjZ1LUtkM3k5Umc?oc=5",
-    "source": "IndexBox"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "ONGC spuds first deepwater well in Mahanadi Basin for energy security - scanx.trade",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOEZvbGxidFBpTmhPb21YR0FaY0tnTWxRUWdNVkZfQzBlVGFpakdGRElxWkZqSU9ucDZNUVk3NUU3SVpyS3R2eDRrd1YwdnowUUtEM0lOOGFjUmc3OGRDZUJBOXdmeDB2eUhRQ242ZnlvM1BwOU50WHk0VElpT3ZMRF9HX3lFQzdwenJrNnVwNk1fd0lubVBmOUtSc1ozV2lIT3J4dzgzalJRQQ?oc=5",
-  "date": "2026-12-14",
-  "source": "scanx.trade",
-  "id": "a9a111b33069",
-  "cat": "Discovery / E&P",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOEZvbGxidFBpTmhPb21YR0FaY0tnTWxRUWdNVkZfQzBlVGFpakdGRElxWkZqSU9ucDZNUVk3NUU3SVpyS3R2eDRrd1YwdnowUUtEM0lOOGFjUmc3OGRDZUJBOXdmeDB2eUhRQ242ZnlvM1BwOU50WHk0VElpT3ZMRF9HX3lFQzdwenJrNnVwNk1fd0lubVBmOUtSc1ozV2lIT3J4dzgzalJRQQ?oc=5",
-    "source": "scanx.trade"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Orcadian taps YC startup risercloud for 200MW offshore AI data centre - Dealroom",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGxQX1VPSjVrVEVuSzdIaTROMW5TNEowRDNNYWt1eFFROWI5UzlKczBCa2duaF9rcGJFcklmdzV3ZEdSYmN0VGRXd2QtSFNmT0VVeFhJSTQzRHZ0bi1VVUtjbjlEbWhyOWZVeGpHUUxQa1ByYWgtUzFMUWduSVRkUW5pNVR6SEh2NHlHV2FjdWtHRFFITV9UZ2l1NG5pczZYSW1uZmt3?oc=5",
-  "date": "2026-12-14",
-  "source": "Dealroom",
-  "id": "0e3823abf7ed",
-  "cat": "FID / Project",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGxQX1VPSjVrVEVuSzdIaTROMW5TNEowRDNNYWt1eFFROWI5UzlKczBCa2duaF9rcGJFcklmdzV3ZEdSYmN0VGRXd2QtSFNmT0VVeFhJSTQzRHZ0bi1VVUtjbjlEbWhyOWZVeGpHUUxQa1ByYWgtUzFMUWduSVRkUW5pNVR6SEh2NHlHV2FjdWtHRFFITV9UZ2l1NG5pczZYSW1uZmt3?oc=5",
-    "source": "Dealroom"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Baker Hughes Sheds Subsea Assets in $3.5B Deal but Keeps Deepwater Upside - Hart Energy",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXJDU2VGSm53b3hfQzJuMzVzb2FDemRWaURCMGZUYnZpMXV6UTJLUFZnRFRONGUxS2tYNy1qbUdSZl8yM3JvMnZlM0RfTjBoMGU5emxhMHlvSXFCSmwwLUx6ckJmS1VRaVpzZ1hIa3lvdk9DZVdETDdQMHRuT1RWZDNHeTBkT2lqODdYM2lwS19maklCV3RR?oc=5",
-  "date": "2026-12-14",
-  "source": "Hart Energy",
-  "id": "18c3d93f8219",
-  "cat": "Market / Outlook",
-  "cos": [
-   "Baker Hughes"
-  ],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXJDU2VGSm53b3hfQzJuMzVzb2FDemRWaURCMGZUYnZpMXV6UTJLUFZnRFRONGUxS2tYNy1qbUdSZl8yM3JvMnZlM0RfTjBoMGU5emxhMHlvSXFCSmwwLUx6ckJmS1VRaVpzZ1hIa3lvdk9DZVdETDdQMHRuT1RWZDNHeTBkT2lqODdYM2lwS19maklCV3RR?oc=5",
-    "source": "Hart Energy"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Expro eyes growth with $3.5bn Baker Hughes subsea acquisition - Quantum Commodity Intelligence",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjd4eGJGcGVpR25GblhDa1JIZkM5aFE0V0pZTFpmS0pUNW1pZ01OdElObmRpelA4Z1pGcFFMMzNFWTNBYzhDZzBZcTNqV0cxRmNBRktDUDFlenJkOVk0OEhuT0hEVUdfN2NPSHhiQVVRNGo0OHlvOW5FNWFaOVp5c0RmZ2lTeDB4b1BRTndJN3BIUGlSaUlzRU1WbzMxdWFwaGFqdFR3?oc=5",
-  "date": "2026-12-14",
-  "source": "Quantum Commodity Intelligence",
-  "id": "85999d862962",
-  "cat": "M&A",
-  "cos": [
-   "Baker Hughes"
-  ],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjd4eGJGcGVpR25GblhDa1JIZkM5aFE0V0pZTFpmS0pUNW1pZ01OdElObmRpelA4Z1pGcFFMMzNFWTNBYzhDZzBZcTNqV0cxRmNBRktDUDFlenJkOVk0OEhuT0hEVUdfN2NPSHhiQVVRNGo0OHlvOW5FNWFaOVp5c0RmZ2lTeDB4b1BRTndJN3BIUGlSaUlzRU1WbzMxdWFwaGFqdFR3?oc=5",
-    "source": "Quantum Commodity Intelligence"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Serica Energy Strikes Up to $3.6B Deal for BP's North Sea Business - Offshore Engineer Magazine",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1lZdkdCTWRNNlo0WmdiakFJZXNuV29kLTgzS0VqV0YzU2NlS0x3Z3lRRWhZeUxnSTlIWUhBSGJzNXQtX0pFR29sRGJjNzZ6UlpyR2REbFF6UW5JTlN2Wkc4NkNXblNzU2NEODFrS09JVlJidm83WDZBV01vaE90YjJEelFvdWlEOEVlY24wOVZHWE9KNGFYclZyenctajE0UU9hYVV3?oc=5",
-  "date": "2026-12-14",
-  "source": "Offshore Engineer Magazine",
-  "id": "1f4c375c673a",
-  "cat": "Market / Outlook",
-  "cos": [
-   "bp"
-  ],
-  "region": "Norway / North Sea",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1lZdkdCTWRNNlo0WmdiakFJZXNuV29kLTgzS0VqV0YzU2NlS0x3Z3lRRWhZeUxnSTlIWUhBSGJzNXQtX0pFR29sRGJjNzZ6UlpyR2REbFF6UW5JTlN2Wkc4NkNXblNzU2NEODFrS09JVlJidm83WDZBV01vaE90YjJEelFvdWlEOEVlY24wOVZHWE9KNGFYclZyenctajE0UU9hYVV3?oc=5",
-    "source": "Offshore Engineer Magazine"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNng5VjdXUlBKYUZma014blB3V3JTNjJaQ2dyT051SnhKbmMzbTd4N19lbV9kWFFMV0hscHFQbE9WMTgzMEY1ZWR0MUM5Ykk0Wnd2cXAwNFJyYk9aVFBwR0RvejUwcDB5U3pNVjUzS0RGU25ILWEtNC1vb3EyTE5Tc0c2WC0zMzJmelhmbXpHOUdoUElRamExQjktYXU0VmZsUUJzR1p4YUZCUkRaTmJFRmZRVEgyWndvR0RuNWtjSDNpdw?oc=5",
-    "source": "Offshore Energy"
-   }
-  ],
-  "n_sources": 2
- },
- {
-  "title": "Uruguayan offshore block enters second round of seismic acquisition - Offshore Energy",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnQ2OWJXTDZjVDh6NFNFeVlETEttZ2I5OFhSNzZOZzZqdEhTT3IzLXhqa3R1azVxNjktMjNBSjJtMGRzSWRTVDZPM2RTUlBycW9CRGEybUlhMTE4cTJtby1RYzdHTmkzbUtNR2VGWE13djhSaWZNWE80N3lkZU9HczQtbDA2ZFpiUFdnYWMzWTJsWTZqYVlDRkdJRWVMYmdhR0xlYnR3RURod2JrbzZF?oc=5",
-  "date": "2026-12-14",
-  "source": "Offshore Energy",
-  "id": "99ff7ff837c2",
-  "cat": "M&A",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnQ2OWJXTDZjVDh6NFNFeVlETEttZ2I5OFhSNzZOZzZqdEhTT3IzLXhqa3R1azVxNjktMjNBSjJtMGRzSWRTVDZPM2RTUlBycW9CRGEybUlhMTE4cTJtby1RYzdHTmkzbUtNR2VGWE13djhSaWZNWE80N3lkZU9HczQtbDA2ZFpiUFdnYWMzWTJsWTZqYVlDRkdJRWVMYmdhR0xlYnR3RURod2JrbzZF?oc=5",
-    "source": "Offshore Energy"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Expro to Acquire Baker Hughes’ Subsea & Flexibles Businesses, Creating a New Global Leader in Integrated Offshore and Subsea Solutions - Business Wire",
-  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQR0NhT2p6dUVZN2NZc2U4dUxLWE12aGYxbXRiYjJISGJtWkVGSm82MzRpMTVPNkl5aG1VdjdJTnBraWtoNFQ2TTc2Xzl4cVU0TGwtYU55R0FfcS02WGtYT1FvRHpWTUR0RzFDTU51eW9GTzZQVlRlaW1VQnFKRHZoTmQ5RnM2aHkwQ0t1dFhDbk04a1RLb3ZqMjY5U2NYRF94TnpGcUpNWlRiYWtKMnZoVGFLRFRWMFAya3FEU3lmaWpUaVU0U2VyWFNrX3ZtZE9uVUE2MmJBSTlKTHdqNlpieC0wdTU4VXJtSzY4MURsRGV1c0hkeFRlSUQ3bEw4d2sxMFlVbU1LX096NUVqMUdGQ0RfWW42QQ?oc=5",
-  "date": "2026-12-14",
-  "source": "Business Wire",
-  "id": "b6dc740dc5d5",
-  "cat": "M&A",
-  "cos": [
-   "Baker Hughes"
-  ],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQR0NhT2p6dUVZN2NZc2U4dUxLWE12aGYxbXRiYjJISGJtWkVGSm82MzRpMTVPNkl5aG1VdjdJTnBraWtoNFQ2TTc2Xzl4cVU0TGwtYU55R0FfcS02WGtYT1FvRHpWTUR0RzFDTU51eW9GTzZQVlRlaW1VQnFKRHZoTmQ5RnM2aHkwQ0t1dFhDbk04a1RLb3ZqMjY5U2NYRF94TnpGcUpNWlRiYWtKMnZoVGFLRFRWMFAya3FEU3lmaWpUaVU0U2VyWFNrX3ZtZE9uVUE2MmJBSTlKTHdqNlpieC0wdTU4VXJtSzY4MURsRGV1c0hkeFRlSUQ3bEw4d2sxMFlVbU1LX096NUVqMUdGQ0RfWW42QQ?oc=5",
-    "source": "Business Wire"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Expro Goes Big on Deepwater With $3.5 Billion Baker Hughes Deal - Benzinga",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaGI1V1o2T0dfVEp0ODdRRGhMUHRneFFUZjRIR3Y4dmtxRElRSTdra3NSckh5Nm9na3hDbFNjcWNsY3JWcDd2Sl9tenAtTmN3NjZfMjY2OVJWT1pmX2E0Mm1CTmc4dllienUtTHhvN1NJYzVTbnc0YXprOTVEOUktLW85ZjNRWUZpb05pYksyMjB3OW1kYk53SWNRRW1SblA2dDE3eVdXYmlMZw?oc=5",
-  "date": "2026-12-14",
-  "source": "Benzinga",
-  "id": "dc2d8be4d968",
-  "cat": "Market / Outlook",
-  "cos": [
-   "Baker Hughes"
-  ],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaGI1V1o2T0dfVEp0ODdRRGhMUHRneFFUZjRIR3Y4dmtxRElRSTdra3NSckh5Nm9na3hDbFNjcWNsY3JWcDd2Sl9tenAtTmN3NjZfMjY2OVJWT1pmX2E0Mm1CTmc4dllienUtTHhvN1NJYzVTbnc0YXprOTVEOUktLW85ZjNRWUZpb05pYksyMjB3OW1kYk53SWNRRW1SblA2dDE3eVdXYmlMZw?oc=5",
-    "source": "Benzinga"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Expro makes $3.5bn move for Baker Hughes subsea operations - Splash247",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1RFTFpjU0RUZEFqNVJUQ1ZTRGwybDhMRkp1ODlHVWxZRWtLNGswX2QxWU5CeHhRaVFZWEw4WDlfQ29DSGlLcFprcHFNYUNqYS1pOGRIeHFmc1ZXeVlLRjk3NFdJblpLbmF0NnRtZUJrM1Q1ZXhzTW5sSWpMQjRDRHZ2VjBsVjg?oc=5",
-  "date": "2026-12-14",
-  "source": "Splash247",
-  "id": "d6ca7bdf1348",
-  "cat": "Market / Outlook",
-  "cos": [
-   "Baker Hughes"
-  ],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1RFTFpjU0RUZEFqNVJUQ1ZTRGwybDhMRkp1ODlHVWxZRWtLNGswX2QxWU5CeHhRaVFZWEw4WDlfQ29DSGlLcFprcHFNYUNqYS1pOGRIeHFmc1ZXeVlLRjk3NFdJblpLbmF0NnRtZUJrM1Q1ZXhzTW5sSWpMQjRDRHZ2VjBsVjg?oc=5",
-    "source": "Splash247"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmxKVVg2YUl2SHpOQnd5NC1tTU9Wc3BmUTA3M1ZqN1M0a3JQd1FwSlhIQXk2M1pnaVNuNE1JWi1pMGxIMlo3djRrcGNMcjkxMm9yU3lQMnJtQ1FrbDdqNlZVUW9rdG93ZWV6V0duTVRRWjFsdW05MDJMa2x0RnZTMVVIRmJjMm5UbWdJS3dn?oc=5",
-    "source": "Offshore Technology"
-   }
-  ],
-  "n_sources": 2
- },
- {
-  "title": "PRE-GO Wins Bureau Veritas Approval For ROV-Based In-Water Surveys - Ocean News & Technology",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0x3VGQycmRsN0ZwVzNIN1haaEIwV2ttUFQ5cWwxWV9BYnc3YV8tNVpqWVJ4MGVOMHMtMzRHbUZHLUlNX3BVSm9aT2gwSkdqNG1IS2FCWlBmZUhqdUpVNi1ITm9HZ1JkMVg2VDJCOENTaUdqUVEwWTUzVDNER1pFS20tZHpldjhoY1EwVW1PYzhHNEpFOTBMVzBKV0tLVG5tWC1kSW9lektuS2hBRUJmUW53?oc=5",
-  "date": "2026-12-14",
-  "source": "Ocean News & Technology",
-  "id": "f80773130cd0",
-  "cat": "Contract",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0x3VGQycmRsN0ZwVzNIN1haaEIwV2ttUFQ5cWwxWV9BYnc3YV8tNVpqWVJ4MGVOMHMtMzRHbUZHLUlNX3BVSm9aT2gwSkdqNG1IS2FCWlBmZUhqdUpVNi1ITm9HZ1JkMVg2VDJCOENTaUdqUVEwWTUzVDNER1pFS20tZHpldjhoY1EwVW1PYzhHNEpFOTBMVzBKV0tLVG5tWC1kSW9lektuS2hBRUJmUW53?oc=5",
-    "source": "Ocean News & Technology"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Norway's Hybrid Offshore Vessel REM Pioneer Features 250-Tonne Crane That Recharges Its Batteries - Marine Insight",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlJvc0g2NURqejZsVmRaUlVsZFdjd18tTmJJSUxpaUtLMWNVaTBVb2tZanJVYlMzMldHMXdNRXhiWTFLUGFLX0tOT0Q5RWFZREZGMUROdU1QOG1ob1lnaWJuazRWSlNDWlNieHVCVEVuQ3oxam9kMGpBT0FoSzZIbXlPS3JsLWJBWjVXSlQ3RVBUSHRQVU9waXJ6Qk8yTFA2UjhoMDBxV2RDaG9WeG1jaA?oc=5",
-  "date": "2026-12-14",
-  "source": "Marine Insight",
-  "id": "2202bd2a9ca8",
-  "cat": "Vessel / Fleet",
-  "cos": [],
-  "region": "Norway / North Sea",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlJvc0g2NURqejZsVmRaUlVsZFdjd18tTmJJSUxpaUtLMWNVaTBVb2tZanJVYlMzMldHMXdNRXhiWTFLUGFLX0tOT0Q5RWFZREZGMUROdU1QOG1ob1lnaWJuazRWSlNDWlNieHVCVEVuQ3oxam9kMGpBT0FoSzZIbXlPS3JsLWJBWjVXSlQ3RVBUSHRQVU9waXJ6Qk8yTFA2UjhoMDBxV2RDaG9WeG1jaA?oc=5",
-    "source": "Marine Insight"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Uncrewed 180-ton ship can bring electric ROV underwater, hit 15 knots - Interesting Engineering",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWJ4WEgzd2lOd3lZWmthWjB6V2g1d3VLWF9xOUltb3BvLVE5eXpBdllZWUdkalFXQV9oOC1iZHd5QXU0c2NGLUZjLTFSTVk2bHFkUnhCZ1BzSktmOU1Yb2ZGa2w2WGJtZmx6d1E4WXZGMThpRktUSU5vS1gxM0luV2VZeF9Kem81Znc?oc=5",
-  "date": "2026-12-14",
-  "source": "Interesting Engineering",
-  "id": "e49da1b92919",
-  "cat": "Vessel / Fleet",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcWJ4WEgzd2lOd3lZWmthWjB6V2g1d3VLWF9xOUltb3BvLVE5eXpBdllZWUdkalFXQV9oOC1iZHd5QXU0c2NGLUZjLTFSTVk2bHFkUnhCZ1BzSktmOU1Yb2ZGa2w2WGJtZmx6d1E4WXZGMThpRktUSU5vS1gxM0luV2VZeF9Kem81Znc?oc=5",
-    "source": "Interesting Engineering"
-   }
-  ],
-  "n_sources": 1
  }
 ]
