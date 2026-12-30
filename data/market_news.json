@@ -145,9 +145,13 @@
    {
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWFqRnppa2hLVWd4SG5OOGlUVWJOY3lKMVA0d2t3TW4wSTE2VzFvdlYzcFhwYVphRTZGcnh2QlhRaDU4Mnc2bXZsSEVSd1k0bHdiRnVXNUVyZDZsMk9mdmJ6eUZmYUowZ3VwVTBBR1B1a2I2WVc2VHQ3QVZXb3pmcVJyVE1yRUVaSURyX2dqSQ?oc=5",
     "source": "NewsGhana"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVVA0TThHNEJXQ0lHNTFKeUNhUURTRkZtTHh3aDFCenlYdUJacVRsQ3hYcXVIMXBKal93YUd1RWFOSm4wV0tuNWdIQmZwZUstTXN2YndublFjWHBVWHdZekkzaGVKcVJTdWN0OFlWdTZVazVUVVU4N2ZtZDAxb1dnVm1ZaWREWWFyUEhKRFZsckF1d0VoR2hr?oc=5",
+    "source": "Egypt Oil & Gas"
    }
   ],
-  "n_sources": 1
+  "n_sources": 2
  },
  {
   "title": "TGS Lines Up 120-Day OBN Seismic Campaign in Latin America - Offshore Engineer Magazine",
@@ -291,6 +295,78 @@
    {
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGVTWUJLbjkyNENIZFZtLXJja00ybjZVcWxicjFJUGdCOGNvUkpnbE5NUGJEb21nbjBCNm1pYUFkMDBFd3hDMzhhRmZOUXFab0Y5SzFDYi11dVBNaklqeDFsTEsxSHp3MzduMF91THFyRVowTzdiNzFRTlI2ZzFjMUlIMWtkcXVMcURqZVJYTDl1ang5ZzlWS0czVHlld2g2WkpaMExjWDg0Y1VVN3lYbXVFM1Nwdw?oc=5",
     "source": "Telecom Review Asia"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Vard and NCT Offshore sign contract - Maritimt Magasin",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1d3dTVi1oTk1CZTM5Z3VtV0NIemxUVUZ5bmJFeXBnQzZRaWgzSW9CaV9MbWtZZjQ0aGFuckxCWG0wdFFzVG1CQTRucTJUZVpJUHNIRzRYWjNld3FsZ3EwMm1nU0gyM00?oc=5",
+  "date": "2026-12-30",
+  "source": "Maritimt Magasin",
+  "id": "68f5eb79d021",
+  "cat": "Contract",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1d3dTVi1oTk1CZTM5Z3VtV0NIemxUVUZ5bmJFeXBnQzZRaWgzSW9CaV9MbWtZZjQ0aGFuckxCWG0wdFFzVG1CQTRucTJUZVpJUHNIRzRYWjNld3FsZ3EwMm1nU0gyM00?oc=5",
+    "source": "Maritimt Magasin"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "PRESIDENT TINUBU PRAISES FINAL INVESTMENT DECISION ON $2.5BN NNPC-UTM FLNG, RESTATES COMMITMENT TO GROWTH - Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4MDIwTk9Zc2Rzd0JIMHlWblBRbkZ1VkNzUWtEc2FiZHNTdjl3MExERFpSYUV1b0RVSmR3?oc=5",
+  "date": "2026-12-30",
+  "source": "Howl.Link",
+  "id": "8d7a73a118e8",
+  "cat": "FID / Project",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4MDIwTk9Zc2Rzd0JIMHlWblBRbkZ1VkNzUWtEc2FiZHNTdjl3MExERFpSYUV1b0RVSmR3?oc=5",
+    "source": "Howl.Link"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnM4NzhBYnJNTkJyclFaWGxLcmctWUdXSUZ3U2oyeThuVlE1Q096MHVpemFqU3FFSW1vamVlaTZTUGk4ZXNLRnFudTVmbjRIUUNnd0VaZkVHUWdlaTRuUTVEUzNPTU5QOTUzT28tZjdrRWY4M0FPTExKcTN0T3pCRlpkT3FUYTFzTlBEbDVHYnZJUkpuampoSHBiVU9FTzdnWjZNLUVCb1BYV2hkOW42R29Tbw?oc=5",
+    "source": "QED.NG"
+   }
+  ],
+  "n_sources": 2
+ },
+ {
+  "title": "OMS Group Advances Subsea Cable Capacity with Second Ulstein Vessel - Sea News",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1BjS0U1ajRKbnJlRVB0LV9wZW53aHRlcWktaUhUd3JFcmtwWXgwN09tUzYzTXpyM2NpLWNrdUhEdnJBZ3hndjN0bkRSLUFWTllna2VIMVEtM2NYV0lCdHlUaExBTlY2R0hlN1l2UThHZEt1VXd5M21mWVJCcTdkVE9CLWRBaVVRRFJv?oc=5",
+  "date": "2026-12-30",
+  "source": "Sea News",
+  "id": "b4423b79814f",
+  "cat": "Vessel / Fleet",
+  "cos": [],
+  "region": "Middle East and Asia Pacific",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc1BjS0U1ajRKbnJlRVB0LV9wZW53aHRlcWktaUhUd3JFcmtwWXgwN09tUzYzTXpyM2NpLWNrdUhEdnJBZ3hndjN0bkRSLUFWTllna2VIMVEtM2NYV0lCdHlUaExBTlY2R0hlN1l2UThHZEt1VXd5M21mWVJCcTdkVE9CLWRBaVVRRFJv?oc=5",
+    "source": "Sea News"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Award for pipelay support vessel Jade - Ocean Energy Resources",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVdXVXhQTkpaM0hGYkIyYWhqSUxtMUxPc2JrWG1SV3VGcTZKZ0RTUUNTcE92LS01clBZYVBYdHJDQ25OUEZETGJWeDJoRTJtcTl2dkpvZnNpR2FydmRlVGRpYUVSeGJxeEJ4RzhXN2JhMUNBQ2lSSjIxU05rX3hIQVR6Z2JxWGVhY1lr?oc=5",
+  "date": "2026-12-30",
+  "source": "Ocean Energy Resources",
+  "id": "bee9c7910071",
+  "cat": "Contract",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVdXVXhQTkpaM0hGYkIyYWhqSUxtMUxPc2JrWG1SV3VGcTZKZ0RTUUNTcE92LS01clBZYVBYdHJDQ25OUEZETGJWeDJoRTJtcTl2dkpvZnNpR2FydmRlVGRpYUVSeGJxeEJ4RzhXN2JhMUNBQ2lSSjIxU05rX3hIQVR6Z2JxWGVhY1lr?oc=5",
+    "source": "Ocean Energy Resources"
    }
   ],
   "n_sources": 1
@@ -760,6 +836,23 @@
    {
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZzFQLUlaX3NGYWtlR0kyQURSMEI5X2JlZVRnYWZ3M184bXZockprbmZsNU5TZnJFTTZKZl9NVW45VFpSNmxzcXZ0Q3M0Y0E1VXpTWEZSMHByUVlLY1BGUmpjcFJWQTM0aXBWaG9XblhsVGhqNmJHRHUxR01lZkFDRlppV0ZCNDlNdW1teV9KZlRja3BrVW5tSkdnU3A?oc=5",
     "source": "Offshore Engineer Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Russian shadow-fleet tankers spent Christmas loitering near Shetland's Shefa-2 subsea cable - Trending Now Sustainable Construction",
+  "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOc2EtN3dMcjRFcDhodkUxelpRd3JkUW5sOHoxbXdqUGFvZThrS08xWExiaGJzTlRHM3YyTFRVdGo5UkZIanpLbE1VTDNVNWNsaS16X2J4Y2I2UVpsWnZBNnljYmw3S3B4Z0lhbEdJWHJjT1ZqcDFYY3Vuck9UUm9GWHdUc2ZkZHB6d0NnQXoxSWlhTU9fODkzdWg3bVozNmdkSHFKMl85YWpoMFY1Vi1yaU9EWTBwRkdmT0RVR1VYbFlCaWtQS3p5TDVzUGtna0ZCRE5qMmFCZllDVkJoMjZndVp6blhUQ3lVUW1tM2xCMHhYcV9iSHFWOTlxeWphSmxTVGIxa1VOS29lTVFZMmtrZVhrekFqUUtsaXZSRmJmLVJHbmxiVU9nWGZsT3huVzRaR3poSTRaNnZsYlVybThtLVE5RUR3YnduQzRqbDU3aDJfUEFNN1ZlX1haeVI?oc=5",
+  "date": "2026-12-29",
+  "source": "Trending Now Sustainable Construction",
+  "id": "790490842a14",
+  "cat": "Contract",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOc2EtN3dMcjRFcDhodkUxelpRd3JkUW5sOHoxbXdqUGFvZThrS08xWExiaGJzTlRHM3YyTFRVdGo5UkZIanpLbE1VTDNVNWNsaS16X2J4Y2I2UVpsWnZBNnljYmw3S3B4Z0lhbEdJWHJjT1ZqcDFYY3Vuck9UUm9GWHdUc2ZkZHB6d0NnQXoxSWlhTU9fODkzdWg3bVozNmdkSHFKMl85YWpoMFY1Vi1yaU9EWTBwRkdmT0RVR1VYbFlCaWtQS3p5TDVzUGtna0ZCRE5qMmFCZllDVkJoMjZndVp6blhUQ3lVUW1tM2xCMHhYcV9iSHFWOTlxeWphSmxTVGIxa1VOS29lTVFZMmtrZVhrekFqUUtsaXZSRmJmLVJHbmxiVU9nWGZsT3huVzRaR3poSTRaNnZsYlVybThtLVE5RUR3YnduQzRqbDU3aDJfUEFNN1ZlX1haeVI?oc=5",
+    "source": "Trending Now Sustainable Construction"
    }
   ],
   "n_sources": 1
@@ -2219,6 +2312,23 @@
    }
   ],
   "n_sources": 3
+ },
+ {
+  "title": "Consumer confidence improves in Finland despite economic concerns - Helsinki Times",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ3F5V1p3d0lfWERoSWRqVVN0bzhBWWl2SlUtVXUwYXRVREthbWlGSGY0enZTVDVIaFBJdVFtZ3RZdm5Fd25RdFgyRTZnODZER1d2YkRVX2xXU0NSWUZGSjh0SDg3Y3JMa2xKS3N3cmRvYUk4VVlzWWJqQ2dQUy1tX1B0VUk3ODMxclB4aVEtTFRsS1lmcEpnUGNKWUxtdHE0ZzZWbUhaWTR0d2hEd1pXVFJrQVRyTWJOd3lZaWZEcURIZnd0NlVwQnVaT1ROMUh3SUlOd3l6X1M1Rjd5aVNVbVNKRXVBQQ?oc=5",
+  "date": "2026-12-24",
+  "source": "Helsinki Times",
+  "id": "f91fd9ba68a7",
+  "cat": "Vessel / Fleet",
+  "cos": [],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ3F5V1p3d0lfWERoSWRqVVN0bzhBWWl2SlUtVXUwYXRVREthbWlGSGY0enZTVDVIaFBJdVFtZ3RZdm5Fd25RdFgyRTZnODZER1d2YkRVX2xXU0NSWUZGSjh0SDg3Y3JMa2xKS3N3cmRvYUk4VVlzWWJqQ2dQUy1tX1B0VUk3ODMxclB4aVEtTFRsS1lmcEpnUGNKWUxtdHE0ZzZWbUhaWTR0d2hEd1pXVFJrQVRyTWJOd3lZaWZEcURIZnd0NlVwQnVaT1ROMUh3SUlOd3l6X1M1Rjd5aVNVbVNKRXVBQQ?oc=5",
+    "source": "Helsinki Times"
+   }
+  ],
+  "n_sources": 1
  },
  {
   "title": "Solstad Maritime ASA – Contract extension for CSV Normand Subsea - Solstad",
@@ -7390,122 +7500,6 @@
    {
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNODhkNDd5dUNXdmt1SFN1WVMxN2lpTld6N1g0bVAxUUVPOElpOVc0QWlndW11cTVWWjhON1ppLW9ENXgzeWxabTVncGVqVFdValU0UnoxMkVYNFpYNWhOQmRNbklELUlua3dhTDh4X19aQjIwRU9vb2cyWFpVeVY0cC1hcHlwSUhvOEtKTHVXUVRZWXRjNS1GcWxIZTZZSEFJVXZSSWthOHYwTnJOUkZDb3czTmtianc4cEhFTy14Uk9kV3VkV1FUVVRUanA?oc=5",
     "source": "Oilfield Technology"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "DeepOcean targets Asia Pacific market with subsea/DSV vessel charter - Riviera Maritime Media",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYTlCckF5YkJaUXZfVlIxNlZ6cnljQXlZU3RTcUZSc21wemsxMFRqYU9HbVZNMERqbTlzRmFoQ1RlX1owVTZSc05yNTZ3QkdxTTI3VEJpWTJRNHk0YkJMOEZFQ09SSmlNNV9Sbzg3RlEwMHpQSGpRLVROdWtNZ09XVkdDTHpxakZRNnZCSEtiWGdIZC11Wks0SVlQa2twd0F3emg5aDl2a1FUSEtBakxWeUJzclR1MGxRWDBheWRXQ1gzdw?oc=5",
-  "date": "2026-12-16",
-  "source": "Riviera Maritime Media",
-  "id": "723fdec72450",
-  "cat": "Vessel / Fleet",
-  "cos": [],
-  "region": "Middle East and Asia Pacific",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYTlCckF5YkJaUXZfVlIxNlZ6cnljQXlZU3RTcUZSc21wemsxMFRqYU9HbVZNMERqbTlzRmFoQ1RlX1owVTZSc05yNTZ3QkdxTTI3VEJpWTJRNHk0YkJMOEZFQ09SSmlNNV9Sbzg3RlEwMHpQSGpRLVROdWtNZ09XVkdDTHpxakZRNnZCSEtiWGdIZC11Wks0SVlQa2twd0F3emg5aDl2a1FUSEtBakxWeUJzclR1MGxRWDBheWRXQ1gzdw?oc=5",
-    "source": "Riviera Maritime Media"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "ACUA Ocean's USV Weathers Heavy-Sea Trials in the Atlantic - Offshore Engineer Magazine",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFlJTThMMHlDM2psWGhGa29vY3kzTmtxNDVpVFdHdHFjeXJNMk9kLWJ3OXZMMWJQb1hTRmJwNDlKd2VqVzZfU2dNcWxVenR2OExwZ3R3bV9Gd2pxNDE1YV81WW9VREp2TXBITzVIcWMyNlUzWTNGZElDQ2oyenFtb0Z5RjRBWlNUMlMwNTE1bFpJZlkxcVpBWHluclI?oc=5",
-  "date": "2026-12-16",
-  "source": "Offshore Engineer Magazine",
-  "id": "633ce7b9f195",
-  "cat": "Market / Outlook",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFlJTThMMHlDM2psWGhGa29vY3kzTmtxNDVpVFdHdHFjeXJNMk9kLWJ3OXZMMWJQb1hTRmJwNDlKd2VqVzZfU2dNcWxVenR2OExwZ3R3bV9Gd2pxNDE1YV81WW9VREp2TXBITzVIcWMyNlUzWTNGZElDQ2oyenFtb0Z5RjRBWlNUMlMwNTE1bFpJZlkxcVpBWHluclI?oc=5",
-    "source": "Offshore Engineer Magazine"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Sri Lanka’s Dockyard starts second subsea telco cable, vessel construction for French firm - EconomyNext",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUy0tNzhNV3Z4Z1JVR2dXWWJtbko5NWxnZWFWa3RLeVdxS3pMZURkd1Q5QkhBb0lCXzkzRzNzTW51YTJmaDVEbjNES1ptN3JVT2pQVHBINUItZ0wtUmhvN2dJNU95NXBPaHdGYmJ0UnI4RkdhUlY0bW9pWGc2bk5IMWJCd3hWN3dtUFUwWnRmZ3BOQWtXeUFrbnhOQ2VRM2Jhek4wUlRxd1VobWl6d3Z3SDM5VGlvazVlbFZ3cA?oc=5",
-  "date": "2026-12-16",
-  "source": "EconomyNext",
-  "id": "47f003f6c462",
-  "cat": "Vessel / Fleet",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUy0tNzhNV3Z4Z1JVR2dXWWJtbko5NWxnZWFWa3RLeVdxS3pMZURkd1Q5QkhBb0lCXzkzRzNzTW51YTJmaDVEbjNES1ptN3JVT2pQVHBINUItZ0wtUmhvN2dJNU95NXBPaHdGYmJ0UnI4RkdhUlY0bW9pWGc2bk5IMWJCd3hWN3dtUFUwWnRmZ3BOQWtXeUFrbnhOQ2VRM2Jhek4wUlRxd1VobWl6d3Z3SDM5VGlvazVlbFZ3cA?oc=5",
-    "source": "EconomyNext"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Cameroon/Chad: Major international interconnector development eyes financing milestone - African Energy",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjJMMVBpSlNKWTVkaEpPamlmNkJCbGJGYjBVOENjNVlOQlI2WlJNNndsdkE5R245dnAtcFdqUXB6ZEFtZFItekV0Z0NnMElfUGJXTFNfTlA1R1J4Vml5QURrQ3ZSSGpwUWpwVUxsLTRURlFsY19hVVdUR3FQdmt0aXY3TjRJeldQTmZVVlpXVTVfaU9NZWhOYjBaTzhlb2FTRlRvQXZCSGxPUVY4RDBhbFpxTTc?oc=5",
-  "date": "2026-12-16",
-  "source": "African Energy",
-  "id": "9b75e82b1ca7",
-  "cat": "Cables & Power",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjJMMVBpSlNKWTVkaEpPamlmNkJCbGJGYjBVOENjNVlOQlI2WlJNNndsdkE5R245dnAtcFdqUXB6ZEFtZFItekV0Z0NnMElfUGJXTFNfTlA1R1J4Vml5QURrQ3ZSSGpwUWpwVUxsLTRURlFsY19hVVdUR3FQdmt0aXY3TjRJeldQTmZVVlpXVTVfaU9NZWhOYjBaTzhlb2FTRlRvQXZCSGxPUVY4RDBhbFpxTTc?oc=5",
-    "source": "African Energy"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQemRVdjZzLWJxdEt2WmR2ejNLTFU1dmdSTEJKdER5QlV0MnRNNW83VDRJWkRPeE92MjFwdnVSNkZ5WFozS0lqaXN6QnhUSjBQNnlSYjRMNUlvNGY5eV9xcEVxSDE0dU5YWHB4R3BzLUZvMXhOclRqT0JabzBtWkI4cTB3Wm5SNjc5NTdBY2NaTklFR19KcGlHTlB6bjd6bDFxOUgxbi0wVnBPX2ZNTWhN?oc=5",
-    "source": "African Energy"
-   }
-  ],
-  "n_sources": 2
- },
- {
-  "title": "Bezeq, Telecom Italia sign NIS 240M subsea cable deal - Communications Today",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajNFd0VlenAyTi1GSVJjWEJvcmlhbFhhekpFckJDMGdQMW1jM2Y5cXoyRFlfdS1RbDhYN0VrektVTEw0QW9BREgxaUlwYkE1Z1ItRWxOQXI0RExzT2lmQXpoSWs4RXFzWWFlSWpTdXFiVXVnU3Z0eGdZcXpZZFQ5VzloY0swbURhZVRtdHpnT1JReUxSMmc?oc=5",
-  "date": "2026-12-16",
-  "source": "Communications Today",
-  "id": "3958573df287",
-  "cat": "Cables & Power",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNajNFd0VlenAyTi1GSVJjWEJvcmlhbFhhekpFckJDMGdQMW1jM2Y5cXoyRFlfdS1RbDhYN0VrektVTEw0QW9BREgxaUlwYkE1Z1ItRWxOQXI0RExzT2lmQXpoSWs4RXFzWWFlSWpTdXFiVXVnU3Z0eGdZcXpZZFQ5VzloY0swbURhZVRtdHpnT1JReUxSMmc?oc=5",
-    "source": "Communications Today"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNE84RUpfQUt1QTlXNDBVODVRWkUxX0YxWkxCeEkxTllEbkFMbUtQMDFDNEU5YUhqQmk4NWNSSm96d20tSkxFWi1yc0tDNGZsZlh0RG9tZDN2RElnYkFSa2dmckNMSXlhR3VLY3d2QUVyQlZ6X2dDVWlGRmxZU2NIVkxsWGltWi1HNFRQeEp4ajNMdVdJY3lqMmlKdnlVWWNwc01aM1N3SFQ2TXRrdW1pZ29FM2JGQjgw?oc=5",
-    "source": "marketscreener.com"
-   },
-   {
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOHYycHNGM1RzRWk1ZHY0NjUzdUhrT0pIWXd6elRJcDduM2F0WHFMaE5FbW5Rd2pxbGJzTi1rSjJ3U2plcEN3bmI0cW1NZEVlMHhRdllETm1aaXhfaUUwaC05WHlsTlB1M0JlX01RaERybld0TWxvUU54TUdfMUE5V3dQdmVlRlRldWtSbEFuZ0ZxaTdXMVk4UzVUai1jVlA2QUJyUHpWVDE4Nmhn?oc=5",
-    "source": "Globes - Israel Business News"
-   }
-  ],
-  "n_sources": 3
- },
- {
-  "title": "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System? - Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVFDNC1jei1nVGwtQzFYOF9jdXFqcFdndWV5cFlyZWltVmZ3b1VtT3ZpNHFDNmRjZklKc01lTkFmdFREdUgwN2lLMUJfekY4WEJHYkZZUTdodWQtOGFOQWdUMXpJRmxFNl9IWUtSSWpQa1dad1hiNzFCSVVaelRrZFJXVXJHcHE2VkVaTlJSbC1Scmg5?oc=5",
-  "date": "2026-12-16",
-  "source": "Yahoo Finance",
-  "id": "ff2cb952e3a5",
-  "cat": "Market / Outlook",
-  "cos": [
-   "SLB / OneSubsea"
-  ],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVFDNC1jei1nVGwtQzFYOF9jdXFqcFdndWV5cFlyZWltVmZ3b1VtT3ZpNHFDNmRjZklKc01lTkFmdFREdUgwN2lLMUJfekY4WEJHYkZZUTdodWQtOGFOQWdUMXpJRmxFNl9IWUtSSWpQa1dad1hiNzFCSVVaelRrZFJXVXJHcHE2VkVaTlJSbC1Scmg5?oc=5",
-    "source": "Yahoo Finance"
    }
   ],
   "n_sources": 1
