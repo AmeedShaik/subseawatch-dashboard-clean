@@ -116,7 +116,7 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWVNEM3hvblFQaFhlc2NQMlFOZkFCUGx5a2E0YzF4d1llRWhoQVBMaW9Sd1Z5dXRTX2JoSlNmMWx0TUhETGprTTZlRUVQNGY4Skd6V3AxNVZ3SWNrb2xRNTkzZnhuclpGNlBma0RRTDd0X1ppR25KaTg2MEZycXhxYWpIbjhUbmc2b19UdVNwUGlZT0RQV1dTeXA0RTg2Yi1ybXJidW1JQ1BobzVHQXkwM1JZc09zYlR0VVRsaDRFcEpPNjVBM1E?oc=5",
     "source": "SLB Newsroom (Google News RSS)",
     "kind": "corporate",
-    "confidence": 0.9,
+    "confidence": 0.95,
     "scope_type": "Umbilicals",
     "value_usd_m": null,
     "quarter": "2026-Q4",
@@ -421,7 +421,7 @@
     "operator": "—",
     "project": "Saipem and Subsea7 still await a European decision date on merger",
     "region": "Global",
-    "scope": "Saipem and Subsea7 still await a European decision date on merger - energynews.pro",
+    "scope": "Saipem and Subsea7 still await a European decision date on merger - Energynews.pro",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "merger",
@@ -579,32 +579,6 @@
       {
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd29tLTZjRFplbVczSUNFSklVSFRYSXQxV0FIOFhLRmJLRGtJajhVNmZBSGZLb3BVVUtaQTVqM3VaVUxTVWd0bEVUWkRMbTFSWFkzaHo0Y0Myb2hSWjJYWFpMdGpfTVMwZkRZT2doQ2pyXzNPNVhnVXRnYjNaSzlodm1kbGtMVHhwUEdabUJuWm9zRGd6czlPZDVVbmloMnZ0cjhoUmE0SVIySW12eGJGMzRQcDMwdkVkbW01LTZqWVNtUQ?oc=5",
         "source": "TechnipFMC (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-21",
-    "co": "BH",
-    "operator": "—",
-    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
-    "region": "Global",
-    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
-    "source": "Baker Hughes Subsea (Google News RSS)",
-    "kind": "corporate",
-    "confidence": 0.5,
-    "scope_type": "Other",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": true,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
-        "source": "Baker Hughes Subsea (Google News RSS)"
       }
     ],
     "n_sources": 1
@@ -829,6 +803,32 @@
     "date": "2026-11-19",
     "co": "BH",
     "operator": "—",
+    "project": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion",
+    "region": "Global",
+    "scope": "INPEX commissions McDermott, Baker Hughes for Ichthys subsea expansion - Offshore Magazine",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "award",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+    "source": "Baker Hughes Subsea (Google News RSS)",
+    "kind": "corporate",
+    "confidence": 0.5,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q4",
+    "review": true,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQVBsSEFyTW9fOTZWTzhXVHpfU0ExbnAwQUtqUXh0QjBWdlRtU0xZQXQ3UEhBOHV2RmEwQVpRM3lxb290OWtiZEg3dnU1a3czTnVmSHhYcUpTUEtHTXc5RXR0NXc3WDJwZzFfN2dNSl9uZnItTVpvM21WRktoNl9hdVc2QlF5bGo2cmNWa0NkemtwMjc2WXBWanpDUVplWEV3SWxSeDBIN3otR3RjRzQ5bldoMmNqYVl2WW9WWlRLWXZQSkFQNjdKVDZsaEFlNExzMWQ4NzV4dFZRYWl3NEh2OExtelJiZw?oc=5",
+        "source": "Baker Hughes Subsea (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-11-19",
+    "co": "BH",
+    "operator": "—",
     "project": "McDermott and Baker Hughes win subsea role at Australian gas megaproject",
     "region": "Asia Pacific",
     "scope": "McDermott and Baker Hughes win subsea role at Australian gas megaproject - Upstream Online",
@@ -857,11 +857,11 @@
     "operator": "—",
     "project": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname",
     "region": "Guyana / Suriname",
-    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Nasdaq",
+    "scope": "Saipem Wins New Offshore Drilling Contracts in Egypt and Suriname - Yahoo Finance",
     "value": "Undisclosed",
     "band": "n/a",
     "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
     "source": "Saipem (Google News RSS)",
     "kind": "award",
     "confidence": 0.75,
@@ -871,7 +871,7 @@
     "review": false,
     "sources": [
       {
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzNLY1lLSmlNTUJQMl81V28tOS1iUDJ5OURYMjBYcmNaTzFKMU94bFE4OXFqWDJQLXVsVE54aDhJd3oxd2xseFgwOEFZSWlFbjJVLVBTZk5MWmNEVlBPOTVudkFhN0JMVUZCUm9pb1g2Q0xYSE1LN0ZqaDFiQW14U01FaXQ4YVpnMjJENVdRTzhaUnc5VjY1RFVR?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMDUxTFZURWNjWkdldjA4RGFzaHpCMEc0RTVXbDQ0SE9Td3JaeXk2ank4Um9Wbi0zNDBHUjE2Zm1qc1NZVmRROTN0dEJHT0NySEhfU1hCbWJJT3RjNG1VWVFtbm5VZ0k3UzVfa2ZtbUdnZnprSGxrbXVyWGpzV1FZWWlSUEdhTUpEZ1ZGSlRsVFBQSDRMY2FGa3RCUlA?oc=5",
         "source": "Saipem (Google News RSS)"
       }
     ],
@@ -1141,32 +1141,6 @@
       {
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZkNlckt6ZU5Ydklwd2d4bXEwS05KTFZGX2RkUEMwUnZHR1VQcldmUHNZYlQtMXdLS01yQlJSZThjWGMzVXZiVlpYWWNBMjRzVUlOZXQxZXR4UFdyTm01VVpYTHVCc2o0VE5GVGRpVEQ2VW0yOXVCM01pQ0lVd2xtRG9ER01nSmhsU21RbVhGQlJXLTZQbFUxVHQyMm9Scl9JNEx2QTE3XzgydEZYdnJGTnlZNU04QQ?oc=5",
         "source": "Subsea7 (Google News RSS)"
-      }
-    ],
-    "n_sources": 1
-  },
-  {
-    "date": "2026-11-05",
-    "co": "SLB",
-    "operator": "—",
-    "project": "SLB OneSubsea Awarded Contract for Lyra Field Development Offshore Norway",
-    "region": "North Sea",
-    "scope": "SLB OneSubsea Awarded Contract for Lyra Field Development Offshore Norway - Business Wire",
-    "value": "Undisclosed",
-    "band": "n/a",
-    "tag": "award",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmQyZXhYQ0llT2pZTkJVS21KSVJWTU1NbzM5czg3ajV4WkpEVHhlbFN2dXFrcEpKc1o1TUtodThpQjVpOTdYNUtaSW1lOGw5NTJ4cWllcjgwN19mbFR3c2xnZ3N2c3dLY3ZIRENnRVl1Nm9DalpqVTI4c1R5ZTFWMTZnMmRnWlBRZ2o0LTZkOGRFSmdManpVR0lNREIwZXlId3N1MW5jc2xNSWI0WldlYnFmdk0yd0taMXQ1bW8yRjl6RVN2UFFyaUFB?oc=5",
-    "source": "SLB Newsroom (Google News RSS)",
-    "kind": "award",
-    "confidence": 0.75,
-    "scope_type": "SPS",
-    "value_usd_m": null,
-    "quarter": "2026-Q4",
-    "review": false,
-    "sources": [
-      {
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmQyZXhYQ0llT2pZTkJVS21KSVJWTU1NbzM5czg3ajV4WkpEVHhlbFN2dXFrcEpKc1o1TUtodThpQjVpOTdYNUtaSW1lOGw5NTJ4cWllcjgwN19mbFR3c2xnZ3N2c3dLY3ZIRENnRVl1Nm9DalpqVTI4c1R5ZTFWMTZnMmRnWlBRZ2o0LTZkOGRFSmdManpVR0lNREIwZXlId3N1MW5jc2xNSWI0WldlYnFmdk0yd0taMXQ1bW8yRjl6RVN2UFFyaUFB?oc=5",
-        "source": "SLB Newsroom (Google News RSS)"
       }
     ],
     "n_sources": 1
@@ -2924,6 +2898,32 @@
     "sources": [
       {
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEFZTXpaZE1nRzlVVy1Udnh4V2ZDZDRqcmdsa0xhY1E4ZXAycEc5LTZLVWVXQTZBVVZueGRYOEtpSFdhd01SREhfa3FscE5Hd3lFUy1lSGxKZTBmWjBlZXBkREpTR0gzWEx6MUVkSzNEeXpPQUEwdy0yZGhGMkRaSFUzdnVVTlQxdEJNZ19pMUI0OUJp?oc=5",
+        "source": "Subsea7 (Google News RSS)"
+      }
+    ],
+    "n_sources": 1
+  },
+  {
+    "date": "2026-07-23",
+    "co": "S7",
+    "operator": "—",
+    "project": "EC launches detailed investigation into Saipem and Subsea 7 merger",
+    "region": "Global",
+    "scope": "EC launches detailed investigation into Saipem and Subsea 7 merger - Yahoo Finance",
+    "value": "Undisclosed",
+    "band": "n/a",
+    "tag": "merger",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkVEV1JtZEVUWjB4cXR1dDMzUzdOS3dwdHJXaW9nc2tsODFvS1dCYzJKRjdZYWVtWktYXzlEWTBiWEdrOG9rV3JCb29ZY2RMdUc5LWE2RUNiWkdXb2RxVW80dzR5WlB2am5YRXBSOGdiMG5DYjFzWDQ3azB5OVRUdGtxcldiQl92SmdsQUozQ3htRDF4Mi1KUU1HR0FOclRna1ZoTGo5ZmxJdw?oc=5",
+    "source": "Subsea7 (Google News RSS)",
+    "kind": "merger",
+    "confidence": 0.75,
+    "scope_type": "Other",
+    "value_usd_m": null,
+    "quarter": "2026-Q3",
+    "review": false,
+    "sources": [
+      {
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkVEV1JtZEVUWjB4cXR1dDMzUzdOS3dwdHJXaW9nc2tsODFvS1dCYzJKRjdZYWVtWktYXzlEWTBiWEdrOG9rV3JCb29ZY2RMdUc5LWE2RUNiWkdXb2RxVW80dzR5WlB2am5YRXBSOGdiMG5DYjFzWDQ3azB5OVRUdGtxcldiQl92SmdsQUozQ3htRDF4Mi1KUU1HR0FOclRna1ZoTGo5ZmxJdw?oc=5",
         "source": "Subsea7 (Google News RSS)"
       }
     ],
