@@ -318,9 +318,13 @@
    {
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWFqRnppa2hLVWd4SG5OOGlUVWJOY3lKMVA0d2t3TW4wSTE2VzFvdlYzcFhwYVphRTZGcnh2QlhRaDU4Mnc2bXZsSEVSd1k0bHdiRnVXNUVyZDZsMk9mdmJ6eUZmYUowZ3VwVTBBR1B1a2I2WVc2VHQ3QVZXb3pmcVJyVE1yRUVaSURyX2dqSQ?oc=5",
     "source": "NewsGhana"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdWtaelMtR3U4eDJFckRwalRncmtjTGF4X1E4cHljSk5nUWhnVWtkQUZDeVlpRHA5Nm96YnRkVWJyb00ta1NTam5Yc2RDWnQ0c3FoeXhQZldUcDlnTGJ1T2h3TVp3OE9UQ2Nnal9Ldmx6UERRcGJDVldRei1VUGI0NnRpZTBjM2RaY21CSg?oc=5",
+    "source": "energynews.pro"
    }
   ],
-  "n_sources": 4
+  "n_sources": 5
  },
  {
   "title": "Petrobras expands its offshore oil & gas acreage in Brazilian waters - Offshore Energy",
@@ -441,6 +445,42 @@
    {
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEJ2MHRZSUk0M1MtZFZLSExJMlRBNWlFQVBOb1FwYVZvbUNUNVMyaG1yWHBJemRSNjFfMXN3TjBxM0x2Vkh4Y3dRQ0YxNFU0SVpjTXc0ZFlDSS1pLWtsS3ZyM3M5NDJoZDNJWjBLZ250cVFuZVM2c0hhcE9LVXV3RGdpMjFja1BGZDlfcXExOFFzZ1ltZFVKNlQ2UTZudlpTNWh3RmZRWGloYVlmSlhsVXljOEJUYy1S?oc=5",
     "source": "Offshore Engineer Magazine"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Subsea7 lands $50–150-million Sakarya IRM extension offshore Türkiye - World Oil",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkdYVnRyU1l5REhQTXptSjZDdHdWTTU2bEZxOVVKWjFqVk1QY0dxRjNGVXpIUS00Nm04b2JPQW8zWDhqU2ZRMW1UZmxGeEZKOGtVVENWeEo4NTF6dzNYSGJkTWJJZjNRbnhmWXd2Z0xkSWhXMlRFRy1JRFRHYUpZOFAwY0VYdC03cTdZWlBSVjJYVUVUcnlXS0tRWmhoQVg0SVRvZ2NJQm5OUFpuLVE?oc=5",
+  "date": "2026-12-31",
+  "source": "World Oil",
+  "id": "2e3f66b84fe4",
+  "cat": "Market / Outlook",
+  "cos": [
+   "Subsea7"
+  ],
+  "region": "Global",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdkdYVnRyU1l5REhQTXptSjZDdHdWTTU2bEZxOVVKWjFqVk1QY0dxRjNGVXpIUS00Nm04b2JPQW8zWDhqU2ZRMW1UZmxGeEZKOGtVVENWeEo4NTF6dzNYSGJkTWJJZjNRbnhmWXd2Z0xkSWhXMlRFRy1JRFRHYUpZOFAwY0VYdC03cTdZWlBSVjJYVUVUcnlXS0tRWmhoQVg0SVRvZ2NJQm5OUFpuLVE?oc=5",
+    "source": "World Oil"
+   }
+  ],
+  "n_sources": 1
+ },
+ {
+  "title": "Searah brings Indonesia’s offshore Maha gas field online just 21 months after investment approval - Energies Media",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KcGN1cVRMUm1HaW5BWmR4RERsT2ZkR3dZMEFCOWZnUWs0MHIwbGo2bFZhU2RGRUlqWWhwb2xxQjhIR1JzVXVTVERDc3F3WXAxTnd1aHczNXN5SXRBTUtRYlZWNDdRQXpnWlRr?oc=5",
+  "date": "2026-12-31",
+  "source": "Energies Media",
+  "id": "fd8755cc53bb",
+  "cat": "Vessel / Fleet",
+  "cos": [],
+  "region": "Middle East and Asia Pacific",
+  "sources": [
+   {
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KcGN1cVRMUm1HaW5BWmR4RERsT2ZkR3dZMEFCOWZnUWs0MHIwbGo2bFZhU2RGRUlqWWhwb2xxQjhIR1JzVXVTVERDc3F3WXAxTnd1aHczNXN5SXRBTUtRYlZWNDdRQXpnWlRr?oc=5",
+    "source": "Energies Media"
    }
   ],
   "n_sources": 1
@@ -1496,16 +1536,21 @@
   "id": "b246da2df931",
   "cat": "Market / Outlook",
   "cos": [
-   "Aker Solutions"
+   "Aker Solutions",
+   "Equinor"
   ],
   "region": "Norway / North Sea",
   "sources": [
    {
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnF2U3ZmVmgtbzNPd3NXWnVxb3pILWhlLW9SR0dhQ1A1X0pKYWM1YzRMSTZPUXJKZnZOc0VNNnpodktBUUhiN2d5RmlwLU1MZnhqTEZrT0FmeDk2MTJwV2c4OWE1QXRxdkxIeXU3a0tNdFZleVI3ekk0LVBLRnJ4WWNJM3ZZOTNzdWtrYUpHdTdxSVNTQ0tYWnptdHhxUQ?oc=5",
     "source": "Offshore Energy"
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVpwRUM0M3VYeXkwc0ZFZm9GT01hNV9wZVE0M0VPYXp5dFd6MGh5MXdUN2htcG1zSDNHckdwZ2lnWHJpVDZWMEZ5dzZLU245UWd0Ynp3UnFEVWhlMzlURW5XLXNDd2w4anVTa0VsTHlfcmlURHpLczh2cWZyRERhRWdqN25qYk1EMElYQjZ6MTNaQQ?oc=5",
+    "source": "Yahoo Finance"
    }
   ],
-  "n_sources": 1
+  "n_sources": 2
  },
  {
   "title": "Dolphin Drilling’s 49-year-old rig kicks off its assignment with Repsol - Offshore Energy",
@@ -7391,40 +7436,6 @@
    {
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40QXFRRDkzZEVUREFmSHZnMkdKREJXNW9fNGdnQkx1alNMZ0oxTDZmd0ZOOFZyeFltVVpDRENPcGc5ZHRQR2NmZFV2WEhFQUNXUHV4MXUzbmtmdXc?oc=5",
     "source": "BBC"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Bezeq signs NIS 240m. deal with Italian provider for new undersea cable - The Jerusalem Post",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FNUd3OHctWXMtNGhJNFY1Q1JmMjYwSzNBZHcxUm90clBiQnlwVkZZOUhXSTU2X2lhNks2TlNaWVFqSC1wNjcyUWtOelpBQmZFVEZ3TlJXZm4tY2J2Zk9OajlVVTRad1B4ZkdaZg?oc=5",
-  "date": "2026-12-17",
-  "source": "The Jerusalem Post",
-  "id": "af227077ea6c",
-  "cat": "Vessel / Fleet",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FNUd3OHctWXMtNGhJNFY1Q1JmMjYwSzNBZHcxUm90clBiQnlwVkZZOUhXSTU2X2lhNks2TlNaWVFqSC1wNjcyUWtOelpBQmZFVEZ3TlJXZm4tY2J2Zk9OajlVVTRad1B4ZkdaZg?oc=5",
-    "source": "The Jerusalem Post"
-   }
-  ],
-  "n_sources": 1
- },
- {
-  "title": "Global Wind Energy Market Confidence Falls in 2026 as German Offshore Sentiment Hits Seven-Year Low - GreentechLead",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMGdHYUFHTjhDS09LZFBaYXVINWZoUDdtMHlscko2NmNzVnBBVVF6cFFCeEZTcXJ2cG1mNGFGcW1oenN1TmlBSzY5SlBVdXc4d0drd01adWhCejFKODdvajQ3YmtiTkQtMF9BalNFVXVpd0tSbUFJcnRSaEdTT0VSbnJYVWJMN0ZmbU5yTTZqVzdmWkU?oc=5",
-  "date": "2026-12-17",
-  "source": "GreentechLead",
-  "id": "0390d3afeaed",
-  "cat": "Market / Outlook",
-  "cos": [],
-  "region": "Global",
-  "sources": [
-   {
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMGdHYUFHTjhDS09LZFBaYXVINWZoUDdtMHlscko2NmNzVnBBVVF6cFFCeEZTcXJ2cG1mNGFGcW1oenN1TmlBSzY5SlBVdXc4d0drd01adWhCejFKODdvajQ3YmtiTkQtMF9BalNFVXVpd0tSbUFJcnRSaEdTT0VSbnJYVWJMN0ZmbU5yTTZqVzdmWkU?oc=5",
-    "source": "GreentechLead"
    }
   ],
   "n_sources": 1
